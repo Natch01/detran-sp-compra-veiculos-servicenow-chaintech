@@ -1,0 +1,133 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="situacao" table="x_1863045_detran_0_oferta" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>situacao</element>
+            <name>x_1863045_detran_0_oferta</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-02 13:47:56</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>situacao</sys_name>
+            <sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+            <sys_update_name>sys_choice_x_1863045_detran_0_oferta_situacao</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-02 13:47:56</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>situacao</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Aguardando o vendedor</label>
+            <language>en</language>
+            <name>x_1863045_detran_0_oferta</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-02 13:47:56</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-02 13:47:56</sys_updated_on>
+            <value>aguardando_vendedor</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>situacao</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Em análise pela regional</label>
+            <language>en</language>
+            <name>x_1863045_detran_0_oferta</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-02 13:47:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-02 13:47:57</sys_updated_on>
+            <value>aguardando_regional</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>situacao</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Concluída: veículo transferido</label>
+            <language>en</language>
+            <name>x_1863045_detran_0_oferta</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-02 13:47:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-02 13:47:57</sys_updated_on>
+            <value>concluida</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>situacao</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Recusada pelo vendedor</label>
+            <language>en</language>
+            <name>x_1863045_detran_0_oferta</name>
+            <sequence>3</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-02 13:47:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-02 13:47:57</sys_updated_on>
+            <value>recusada_vendedor</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>situacao</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Reprovada pela regional</label>
+            <language>en</language>
+            <name>x_1863045_detran_0_oferta</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-02 13:47:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-02 13:47:57</sys_updated_on>
+            <value>reprovada_regional</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>situacao</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Cancelada</label>
+            <language>en</language>
+            <name>x_1863045_detran_0_oferta</name>
+            <sequence>5</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-02 13:47:57</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-02 13:47:57</sys_updated_on>
+            <value>cancelada</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>
