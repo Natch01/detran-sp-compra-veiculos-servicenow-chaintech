@@ -1,6 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="1de040eb3b7c1750c0cdb10f23e45a58" extends="task" label="Oferta de Compra" max_length="40" name="x_1863045_detran_0_oferta" type="collection">
-        <element label="Combustível" max_length="40" name="combustivel" type="string"/>
         <element label="Consultado em" max_length="255" name="consultado_em" type="glide_date_time"/>
         <element choice="3" label="Situação" max_length="255" name="situacao" type="choice">
             <choice>
@@ -12,26 +11,8 @@
                 <element inactive_on_update="false" label="Cancelada" sequence="5" value="cancelada"/>
             </choice>
         </element>
-        <element label="Marca" max_length="60" name="marca" type="string"/>
         <element label="Comprador" max_length="32" name="comprador" reference="sys_user" type="reference"/>
-        <element label="Regional" max_length="32" name="regional" reference="x_1863045_detran_0_regional" type="reference"/>
-        <element label="Situação no Detran" max_length="100" name="situacao_detran" type="string"/>
-        <element label="Valor da oferta" max_length="38" name="valor_oferta" type="decimal"/>
-        <element label="Quilometragem" max_length="255" name="quilometragem" type="integer"/>
         <element label="Valor FIPE" max_length="38" name="valor_fipe" type="decimal"/>
-        <element label="Débitos" max_length="38" name="debitos_total" type="decimal"/>
-        <element label="Modelo" max_length="100" name="modelo" type="string"/>
-        <element label="Veículo" max_length="32" name="veiculo" reference="x_1863045_detran_0_veiculo" type="reference"/>
-        <element label="Placa" max_length="10" name="placa" type="string"/>
-        <element choice="1" label="Forma de pagamento" max_length="255" name="forma_pagamento" type="choice">
-            <choice>
-                <element inactive_on_update="false" label="Financiado" sequence="1" value="financiado"/>
-                <element inactive_on_update="false" label="À vista" sequence="0" value="a_vista"/>
-                <element inactive_on_update="false" label="Consórcio" sequence="2" value="consorcio"/>
-            </choice>
-        </element>
         <element label="Vendedor" max_length="32" name="vendedor" reference="sys_user" type="reference"/>
-        <element label="Ano" max_length="10" name="ano" type="string"/>
-        <element label="Cor" max_length="40" name="cor" type="string"/>
     </element>
 </database>

@@ -1,0 +1,75 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl">
+    <sys_security_acl action="DELETE">
+        <active>true</active>
+        <admin_overrides>true</admin_overrides>
+        <advanced>false</advanced>
+        <applies_to/>
+        <condition/>
+        <controlled_by_refs/>
+        <decision_type>allow</decision_type>
+        <description/>
+        <local_or_existing>Existing</local_or_existing>
+        <name>x_1863045_detran_0_veiculo</name>
+        <operation display_value="write">write</operation>
+        <script/>
+        <security_attribute/>
+        <sys_class_name>sys_security_acl</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:08:27</sys_created_on>
+        <sys_id>c8df335b3b7c1750c0cdb10f23e45ae8</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1863045_detran_0_veiculo</sys_name>
+        <sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name>sys_security_acl_c8df335b3b7c1750c0cdb10f23e45ae8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:08:27</sys_updated_on>
+        <type display_value="record">record</type>
+    </sys_security_acl>
+    <sys_update_version action="INSERT_OR_UPDATE">
+        <action>DELETE</action>
+        <application display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</application>
+        <file_path/>
+        <instance_id>a963ec8793c08750611eddd548373ca9</instance_id>
+        <instance_name>dev376815</instance_name>
+        <name>sys_security_acl_c8df335b3b7c1750c0cdb10f23e45ae8</name>
+        <payload><![CDATA[<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_security_acl"><sys_security_acl action="INSERT_OR_UPDATE"><active>true</active><admin_overrides>true</admin_overrides><advanced>false</advanced><applies_to/><condition/><controlled_by_refs/><decision_type>allow</decision_type><description/><local_or_existing>Existing</local_or_existing><name>x_1863045_detran_0_veiculo</name><operation display_value="write">write</operation><script/><security_attribute/><sys_class_name>sys_security_acl</sys_class_name><sys_created_by>admin</sys_created_by><sys_created_on>2026-12-02 13:08:27</sys_created_on><sys_id>c8df335b3b7c1750c0cdb10f23e45ae8</sys_id><sys_mod_count>0</sys_mod_count><sys_name>x_1863045_detran_0_veiculo</sys_name><sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package><sys_policy/><sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope><sys_update_name>sys_security_acl_c8df335b3b7c1750c0cdb10f23e45ae8</sys_update_name><sys_updated_by>admin</sys_updated_by><sys_updated_on>2026-12-02 13:08:27</sys_updated_on><type display_value="record">record</type></sys_security_acl></record_update>]]></payload>
+        <payload_hash>1862048987</payload_hash>
+        <record_name>x_1863045_detran_0_veiculo</record_name>
+        <reverted_from/>
+        <source>fd84bb933b3c1750c0cdb10f23e45a0f</source>
+        <source_table>sys_update_set</source_table>
+        <state>previous</state>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 13:08:27</sys_created_on>
+        <sys_id>c8df335b3b7c1750c0cdb10f23e45aef</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_recorded_at>1a236dee7760000001</sys_recorded_at>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 13:08:27</sys_updated_on>
+        <type>Access Control</type>
+        <update_guid>88df335bc97c17505562749aea55feee</update_guid>
+        <update_guid_history>88df335bc97c17505562749aea55feee:1862048987</update_guid_history>
+    </sys_update_version>
+    <sys_metadata_delete action="INSERT_OR_UPDATE">
+        <sys_audit_delete/>
+        <sys_class_name>sys_metadata_delete</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-02 14:46:28</sys_created_on>
+        <sys_db_object display_value="" name="sys_security_acl">sys_security_acl</sys_db_object>
+        <sys_id>17beab19da6644048b6dcacbc1ea5cc4</sys_id>
+        <sys_metadata>c8df335b3b7c1750c0cdb10f23e45ae8</sys_metadata>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>x_1863045_detran_0_veiculo</sys_name>
+        <sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package>
+        <sys_parent display_value="">7ecfff1b3b7c1750c0cdb10f23e45a0f</sys_parent>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_scope_delete display_value="">13b10094b8554b50a9cc701bed2dfdb1</sys_scope_delete>
+        <sys_update_name>sys_security_acl_c8df335b3b7c1750c0cdb10f23e45ae8</sys_update_name>
+        <sys_update_version display_value="sys_security_acl_c8df335b3b7c1750c0cdb10f23e45ae8">c8df335b3b7c1750c0cdb10f23e45aef</sys_update_version>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-02 14:46:28</sys_updated_on>
+    </sys_metadata_delete>
+</record_update>
