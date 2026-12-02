@@ -1,18 +1,36 @@
 <?xml version="1.0" encoding="UTF-8"?><database>
     <element attributes="enforce_dot_walk_cross_scope_access=true" db_object_id="1de040eb3b7c1750c0cdb10f23e45a58" extends="task" label="Oferta de Compra" max_length="40" name="x_1863045_detran_0_oferta" type="collection">
         <element label="Consultado em" max_length="255" name="consultado_em" type="glide_date_time"/>
-        <element choice="3" label="Situação" max_length="255" name="situacao" type="choice">
+        <element choice="3" default="aguardando_vendedor" label="Situação" max_length="255" name="situacao" type="choice">
             <choice>
-                <element inactive_on_update="false" label="Em análise pela regional" sequence="1" value="aguardando_regional"/>
-                <element inactive_on_update="false" label="Concluída: veículo transferido" sequence="2" value="concluida"/>
-                <element inactive_on_update="false" label="Recusada pelo vendedor" sequence="3" value="recusada_vendedor"/>
-                <element inactive_on_update="false" label="Reprovada pela regional" sequence="4" value="reprovada_regional"/>
+                <element inactive_on_update="false" label="Reprovada pelo gerente do estado" sequence="4" value="reprovada_gerente"/>
+                <element inactive_on_update="false" label="Em análise pelo gerente do estado" sequence="1" value="aguardando_gerente"/>
+                <element inactive_on_update="false" label="Concluída: veículo transferido" sequence="3" value="concluida"/>
+                <element inactive_on_update="false" label="Contraproposta enviada ao comprador" sequence="2" value="contraproposta"/>
+                <element inactive_on_update="false" label="Recusada pelo vendedor" sequence="5" value="recusada_vendedor"/>
                 <element inactive_on_update="false" label="Aguardando o vendedor" sequence="0" value="aguardando_vendedor"/>
-                <element inactive_on_update="false" label="Cancelada" sequence="5" value="cancelada"/>
+                <element inactive_on_update="false" label="Cancelada" sequence="6" value="cancelada"/>
             </choice>
         </element>
         <element label="Comprador" max_length="32" name="comprador" reference="sys_user" type="reference"/>
+        <element label="Nome do carro" max_length="100" name="nome_carro" type="string"/>
+        <element label="Dados do carro" max_length="4000" name="info_carro" type="string"/>
         <element label="Valor FIPE" max_length="38" name="valor_fipe" type="decimal"/>
+        <element label="UF" max_length="2" name="uf" type="string"/>
+        <element choice="1" label="Decisão do proprietário" max_length="255" name="decisao_vendedor" type="choice">
+            <choice>
+                <element inactive_on_update="false" label="Recusar a oferta" sequence="1" value="recusar"/>
+                <element inactive_on_update="false" label="Aceitar a oferta" sequence="0" value="aceitar"/>
+                <element inactive_on_update="false" label="Fazer contraproposta" sequence="2" value="contraproposta"/>
+            </choice>
+        </element>
+        <element label="Agência" max_length="10" name="agencia" type="string"/>
+        <element label="Banco" max_length="60" name="banco" type="string"/>
+        <element label="Conta" max_length="20" name="conta" type="string"/>
+        <element label="Valor da contraproposta" max_length="40" name="valor_contraproposta" type="currency"/>
+        <element label="Valor da oferta" max_length="40" name="valor_oferta" type="currency"/>
+        <element label="Chassi" max_length="17" name="chassi" type="string"/>
         <element label="Vendedor" max_length="32" name="vendedor" reference="sys_user" type="reference"/>
+        <element label="Gerente do estado" max_length="32" name="gerente_estado" reference="sys_user" type="reference"/>
     </element>
 </database>

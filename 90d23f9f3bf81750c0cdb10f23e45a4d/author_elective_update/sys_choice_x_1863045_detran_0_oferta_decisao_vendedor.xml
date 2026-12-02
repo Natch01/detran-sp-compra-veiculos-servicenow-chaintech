@@ -1,0 +1,76 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_choice action="INSERT_OR_UPDATE" field="decisao_vendedor" table="x_1863045_detran_0_oferta" version="3">
+        <sys_choice_set action="INSERT_OR_UPDATE">
+            <element>decisao_vendedor</element>
+            <name>x_1863045_detran_0_oferta</name>
+            <sys_class_name>sys_choice_set</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-02 15:24:00</sys_created_on>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>decisao_vendedor</sys_name>
+            <sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+            <sys_update_name>sys_choice_x_1863045_detran_0_oferta_decisao_vendedor</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-02 15:24:00</sys_updated_on>
+        </sys_choice_set>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>decisao_vendedor</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Aceitar a oferta</label>
+            <language>en</language>
+            <name>x_1863045_detran_0_oferta</name>
+            <sequence>0</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-02 15:24:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-02 15:24:00</sys_updated_on>
+            <value>aceitar</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>decisao_vendedor</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Recusar a oferta</label>
+            <language>en</language>
+            <name>x_1863045_detran_0_oferta</name>
+            <sequence>1</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-02 15:24:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-02 15:24:00</sys_updated_on>
+            <value>recusar</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>decisao_vendedor</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Fazer contraproposta</label>
+            <language>en</language>
+            <name>x_1863045_detran_0_oferta</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-02 15:24:00</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-02 15:24:00</sys_updated_on>
+            <value>contraproposta</value>
+        </sys_choice>
+    </sys_choice>
+</record_update>

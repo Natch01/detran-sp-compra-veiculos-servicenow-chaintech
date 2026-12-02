@@ -39,19 +39,38 @@
             <element>situacao</element>
             <hint/>
             <inactive>false</inactive>
-            <label>Em análise pela regional</label>
+            <label>Em análise pelo gerente do estado</label>
             <language>en</language>
             <name>x_1863045_detran_0_oferta</name>
             <sequence>1</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-02 13:47:57</sys_created_on>
+            <sys_created_on>2026-12-02 15:31:34</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-02 13:47:57</sys_updated_on>
-            <value>aguardando_regional</value>
+            <sys_updated_on>2026-12-02 15:31:34</sys_updated_on>
+            <value>aguardando_gerente</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>situacao</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Contraproposta enviada ao comprador</label>
+            <language>en</language>
+            <name>x_1863045_detran_0_oferta</name>
+            <sequence>2</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-02 15:31:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-02 15:31:34</sys_updated_on>
+            <value>contraproposta</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
             <dependent_value/>
@@ -61,16 +80,35 @@
             <label>Concluída: veículo transferido</label>
             <language>en</language>
             <name>x_1863045_detran_0_oferta</name>
-            <sequence>2</sequence>
+            <sequence>3</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-02 13:47:57</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
+            <sys_mod_count>1</sys_mod_count>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-02 15:31:34</sys_updated_on>
+            <value>concluida</value>
+        </sys_choice>
+        <sys_choice action="INSERT_OR_UPDATE">
+            <dependent_value/>
+            <element>situacao</element>
+            <hint/>
+            <inactive>false</inactive>
+            <label>Reprovada pelo gerente do estado</label>
+            <language>en</language>
+            <name>x_1863045_detran_0_oferta</name>
+            <sequence>4</sequence>
+            <synonyms/>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-02 15:31:34</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
             <sys_mod_count>0</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-02 13:47:57</sys_updated_on>
-            <value>concluida</value>
+            <sys_updated_on>2026-12-02 15:31:34</sys_updated_on>
+            <value>reprovada_gerente</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
             <dependent_value/>
@@ -80,35 +118,16 @@
             <label>Recusada pelo vendedor</label>
             <language>en</language>
             <name>x_1863045_detran_0_oferta</name>
-            <sequence>3</sequence>
+            <sequence>5</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-02 13:47:57</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_mod_count>0</sys_mod_count>
+            <sys_mod_count>1</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-02 13:47:57</sys_updated_on>
+            <sys_updated_on>2026-12-02 15:31:34</sys_updated_on>
             <value>recusada_vendedor</value>
-        </sys_choice>
-        <sys_choice action="INSERT_OR_UPDATE">
-            <dependent_value/>
-            <element>situacao</element>
-            <hint/>
-            <inactive>false</inactive>
-            <label>Reprovada pela regional</label>
-            <language>en</language>
-            <name>x_1863045_detran_0_oferta</name>
-            <sequence>4</sequence>
-            <synonyms/>
-            <sys_created_by>admin</sys_created_by>
-            <sys_created_on>2026-12-02 13:47:57</sys_created_on>
-            <sys_domain>global</sys_domain>
-            <sys_domain_path>/</sys_domain_path>
-            <sys_mod_count>0</sys_mod_count>
-            <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-02 13:47:57</sys_updated_on>
-            <value>reprovada_regional</value>
         </sys_choice>
         <sys_choice action="INSERT_OR_UPDATE">
             <dependent_value/>
@@ -118,15 +137,15 @@
             <label>Cancelada</label>
             <language>en</language>
             <name>x_1863045_detran_0_oferta</name>
-            <sequence>5</sequence>
+            <sequence>6</sequence>
             <synonyms/>
             <sys_created_by>admin</sys_created_by>
             <sys_created_on>2026-12-02 13:47:57</sys_created_on>
             <sys_domain>global</sys_domain>
             <sys_domain_path>/</sys_domain_path>
-            <sys_mod_count>0</sys_mod_count>
+            <sys_mod_count>1</sys_mod_count>
             <sys_updated_by>admin</sys_updated_by>
-            <sys_updated_on>2026-12-02 13:47:57</sys_updated_on>
+            <sys_updated_on>2026-12-02 15:31:34</sys_updated_on>
             <value>cancelada</value>
         </sys_choice>
     </sys_choice>
