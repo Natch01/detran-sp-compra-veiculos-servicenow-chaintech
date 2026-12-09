@@ -1,0 +1,206 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1863045_detran_0.DetranVeiculoService</api_name>
+        <caller_access/>
+        <client_callable>false</client_callable>
+        <description>Consulta a base de veículos da ChainTech via REST e aplica as regras da oferta de compra.</description>
+        <mobile_callable>false</mobile_callable>
+        <name>DetranVeiculoService</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var DetranVeiculoService = Class.create();
+DetranVeiculoService.prototype = {
+
+    REST_MESSAGE: 'ChainTech - Consulta Carro',
+    REST_METHOD: 'ChainTech - Api',
+    TABELA_OFERTA: 'x_1863045_detran_0_oferta',
+
+    // O nome vai para dentro do filtro da Table API. Sem esta regra, alguém poderia
+    // digitar "Beta 1^ORu_chassiISNOTEMPTY" e mudar a consulta (injeção no sysparm_query).
+    REGEX_NOME: /^[A-Za-z0-9À-ÿ .\-]{1,100}$/,
+    // A lista do desafio usa I, O e Q (um chassi real não usa), então aceita qualquer letra.
+    REGEX_CHASSI: /^[A-Z0-9]{17}$/,
+
+    initialize: function() {},
+
+    normalizarNome: function(nome) {
+        return String(nome || '').replace(/\s+/g, ' ').trim();
+    },
+
+    normalizarChassi: function(chassi) {
+        return String(chassi || '').replace(/\s+/g, '').toUpperCase();
+    },
+
+    /**
+     * Consulta a base de veículos da ChainTech por nome + chassi.
+     * ok = a API respondeu; encontrado = o carro existe com esse nome e chassi.
+     */
+    consultar: function(nome, chassi) {
+        var r = { ok: false, encontrado: false, status: 0, mensagem: '', veiculo: null };
+        nome = this.normalizarNome(nome);
+        chassi = this.normalizarChassi(chassi);
+
+        if (!this.REGEX_NOME.test(nome)) {
+            r.mensagem = 'Informe o nome do carro como está na lista (letras, números e espaços).';
+            return r;
+        }
+        if (!this.REGEX_CHASSI.test(chassi)) {
+            r.mensagem = 'O chassi deve ter 17 letras ou números.';
+            return r;
+        }
+
+        try {
+            var rm = new sn_ws.RESTMessageV2(this.REST_MESSAGE, this.REST_METHOD);
+            rm.setStringParameterNoEscape('name', nome);
+            rm.setStringParameterNoEscape('chassi', chassi);
+            rm.setHttpTimeout(parseInt(gs.getProperty('x_1863045_detran_0.api.timeout_ms', '8000'), 10));
+
+            var resp = rm.execute();
+            r.status = resp.getStatusCode();
+
+            if (r.status != 200) {
+                r.mensagem = 'Não foi possível consultar a base de veículos agora. Tente novamente em instantes.';
+                gs.warn('[DetranVeiculoService] Status ' + r.status + ' ao consultar ' + chassi + ': ' + resp.getErrorMessage());
+                return r;
+            }
+
+            r.ok = true;
+            var corpo = JSON.parse(resp.getBody());
+            var lista = (corpo && corpo.result) ? corpo.result : [];
+
+            // Confere o retorno: só vale se nome e chassi forem exatamente os digitados
+            var achado = null;
+            for (var i = 0; i < lista.length; i++) {
+                if (this.normalizarChassi(lista[i].u_chassi) == chassi &&
+                    this.normalizarNome(lista[i].u_car_name).toLowerCase() == nome.toLowerCase()) {
+                    achado = lista[i];
+                    break;
+                }
+            }
+            if (!achado) {
+                r.mensagem = 'Veículo não encontrado. Confira se o nome e o chassi estão exatamente como na lista.';
+                return r;
+            }
+
+            r.encontrado = true;
+            r.veiculo = this._normalizar(achado);
+        } catch (e) {
+            r.ok = false;
+            r.mensagem = 'Não foi possível consultar a base de veículos agora. Tente novamente em instantes.';
+            gs.error('[DetranVeiculoService] Falha ao consultar ' + chassi + ': ' + e);
+        }
+        return r;
+    },
+
+    /** Texto do Car Info, no formato do Challenge Guide. */
+    montarInfo: function(v) {
+        return [
+            'Dados do Carro',
+            'Nome do Carro: ' + v.nome,
+            'Modelo: ' + v.modelo,
+            'Marca: ' + v.marca,
+            'Cor: ' + v.cor,
+            'Chassi: ' + v.chassi,
+            'Ano: ' + v.ano,
+            'Ano de Fabricação: ' + v.anoFabricacao,
+            'Valor atual da tabela FIPE: ' + this.formatarReais(v.fipe),
+            'UF: ' + v.uf
+        ].join('\n');
+    },
+
+    /** Consulta + regras de negócio. Usado pelo formulário (Ajax) e pelo Record Producer. */
+    analisarParaOferta: function(nome, chassi, compradorId) {
+        var r = { ok: false, podeOfertar: false, bloqueios: [], mensagem: '', veiculo: null, info: '', vendedorId: '' };
+
+        var c = this.consultar(nome, chassi);
+        r.ok = c.ok && c.encontrado;
+        r.mensagem = c.mensagem;
+        if (!r.ok) return r;
+
+        var v = c.veiculo;
+        r.veiculo = v;
+        r.info = this.montarInfo(v);
+        r.vendedorId = this._localizarProprietario(v);
+
+        if (!r.vendedorId)
+            r.bloqueios.push('O proprietário deste veículo não foi encontrado no cadastro. A oferta não pode ser encaminhada.');
+        else if (r.vendedorId == compradorId)
+            r.bloqueios.push('Você é o proprietário deste veículo.');
+        if (!v.uf)
+            r.bloqueios.push('A base não informa a UF do veículo, então não há gerente para aprovar.');
+        if (this._temOfertaAberta(v.chassi, compradorId))
+            r.bloqueios.push('Você já tem uma oferta em andamento para este veículo.');
+
+        r.podeOfertar = r.bloqueios.length === 0;
+        return r;
+    },
+
+    /** "R$ 180.000,00", "180000" ou "180000.50" → 180000 / 180000.5. Inválido → NaN. */
+    converterValor: function(texto) {
+        var s = String(texto || '').replace(/[^\d,.\-]/g, '');
+        if (s.indexOf(',') > -1) s = s.replace(/\./g, '').replace(',', '.');
+        else if (/^\d{1,3}(\.\d{3})+$/.test(s)) s = s.replace(/\./g, '');
+        var n = parseFloat(s);
+        return isNaN(n) ? NaN : Math.round(n * 100) / 100;
+    },
+
+    /** 194795 → "R$ 194.795,00" */
+    formatarReais: function(valor) {
+        var partes = Number(valor || 0).toFixed(2).split('.');
+        partes[0] = partes[0].replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+        return 'R$ ' + partes[0] + ',' + partes[1];
+    },
+
+    _normalizar: function(d) {
+        var prop = d.u_proprietario || '';
+        return {
+            nome: this.normalizarNome(d.u_car_name),
+            chassi: this.normalizarChassi(d.u_chassi),
+            modelo: d.u_modelo || '',
+            marca: d.u_marca || '',
+            cor: d.u_cor || '',
+            ano: d.u_ano_modelo || '',
+            anoFabricacao: d.u_ano_fabricacao || '',
+            fipe: parseFloat(d.u_valor_tabela_fipe) || 0,
+            uf: String(d.u_uf || '').toUpperCase(),
+            proprietarioLogin: d['u_proprietario.user_name'] || '',
+            proprietarioSysId: (typeof prop == 'object') ? (prop.value || '') : String(prop)
+        };
+    },
+
+    // Procura o dono pelo login (o ID do guia). O sys_id da outra instância é só reserva.
+    _localizarProprietario: function(v) {
+        var u = new GlideRecord('sys_user');
+        if (v.proprietarioLogin && u.get('user_name', v.proprietarioLogin)) return u.getUniqueValue();
+        u = new GlideRecord('sys_user');
+        if (v.proprietarioSysId && u.get(v.proprietarioSysId)) return u.getUniqueValue();
+        return '';
+    },
+
+    _temOfertaAberta: function(chassi, compradorId) {
+        var gr = new GlideRecord(this.TABELA_OFERTA);
+        gr.addQuery('chassi', chassi);
+        gr.addQuery('comprador', compradorId);
+        gr.addActiveQuery();
+        gr.setLimit(1);
+        gr.query();
+        return gr.hasNext();
+    },
+
+    type: 'DetranVeiculoService'
+};]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 22:36:47</sys_created_on>
+        <sys_id>a5b346fd3b459790c0cdb10f23e45ae8</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name>DetranVeiculoService</sys_name>
+        <sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name>sys_script_include_a5b346fd3b459790c0cdb10f23e45ae8</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 22:50:22</sys_updated_on>
+    </sys_script_include>
+</record_update>
