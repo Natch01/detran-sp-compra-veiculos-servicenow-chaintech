@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_script_include">
+    <sys_script_include action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <active>true</active>
+        <api_name>x_1863045_detran_0.DetranVeiculoAjax</api_name>
+        <caller_access/>
+        <client_callable>true</client_callable>
+        <description>Ponte entre o formulário de oferta (GlideAjax) e o DetranVeiculoService.</description>
+        <mobile_callable>false</mobile_callable>
+        <name>DetranVeiculoAjax</name>
+        <sandbox_callable>false</sandbox_callable>
+        <script><![CDATA[var DetranVeiculoAjax = Class.create();
+DetranVeiculoAjax.prototype = Object.extendsObject(global.AbstractAjaxProcessor, {
+
+    consultarCarro: function() {
+        var servico = new DetranVeiculoService();
+        // O comprador é sempre o usuário logado: o navegador não escolhe isso.
+        var a = servico.analisarParaOferta(this.getParameter('sysparm_nome'),
+                                           this.getParameter('sysparm_chassi'),
+                                           gs.getUserID());
+        return JSON.stringify({
+            ok: a.ok,
+            podeOfertar: a.podeOfertar,
+            mensagem: a.mensagem,
+            bloqueios: a.bloqueios,
+            info: a.info,
+            fipe: a.veiculo ? a.veiculo.fipe : 0
+        });
+    },
+
+    type: 'DetranVeiculoAjax'
+});]]></script>
+        <sys_class_name>sys_script_include</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-09 23:04:21</sys_created_on>
+        <sys_id>ac8a8af93b859790c0cdb10f23e45ad4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>DetranVeiculoAjax</sys_name>
+        <sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name>sys_script_include_ac8a8af93b859790c0cdb10f23e45ad4</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-09 23:04:21</sys_updated_on>
+    </sys_script_include>
+</record_update>
