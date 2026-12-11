@@ -5,7 +5,7 @@
         <active>true</active>
         <allow_high_security_roles>false</allow_high_security_roles>
         <annotation/>
-        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=3200000,viewActivatedIn=naturalLanguage</attributes>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=12181000,viewActivatedIn=naturalLanguage</attributes>
         <authored_on_release_version>29000</authored_on_release_version>
         <callable_by_client_api>false</callable_by_client_api>
         <category/>
@@ -16,14 +16,14 @@
         <flow_priority>MEDIUM</flow_priority>
         <generation_source/>
         <internal_name>oferta_de_compra_de_veculo</internal_name>
-        <label_cache>[{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.info_carro","label":"3 - Look Up Record➛Oferta de Compra Record➛Dados do carro","reference":"","reference_display":"Dados do carro","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"info_carro","usedInstances":{"72d9a192-b0d0-4fed-a8ce-de865f1bfef1":[null]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.number","label":"3 - Look Up Record➛Oferta de Compra Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"number","usedInstances":{"72d9a192-b0d0-4fed-a8ce-de865f1bfef1":["ah_subject",null]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.vendedor.email","label":"3 - Look Up Record➛Oferta de Compra Record➛Vendedor➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"72d9a192-b0d0-4fed-a8ce-de865f1bfef1":["ah_cc"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.comprador.email","label":"3 - Look Up Record➛Oferta de Compra Record➛Comprador➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"72d9a192-b0d0-4fed-a8ce-de865f1bfef1":["ah_to"]}},{"name":"ebe4bc8e-cb97-474b-ab1a-ce1c9098a8b6.approval_state","label":"19 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"265d7571-6ac5-47da-bbd8-fbc766943636":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.chassi","label":"3 - Look Up Record➛Oferta de Compra Record➛Chassi","reference":"","reference_display":"Chassi","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"chassi","usedInstances":{"ebe4bc8e-cb97-474b-ab1a-ce1c9098a8b6":["approval_reason"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.nome_carro","label":"3 - Look Up Record➛Oferta de Compra Record➛Nome do carro","reference":"","reference_display":"Nome do carro","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"nome_carro","usedInstances":{"ebe4bc8e-cb97-474b-ab1a-ce1c9098a8b6":["approval_reason"]}},{"name":"8709da66-9049-484b-91bd-199de80227a6.approval_state","label":"9 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"629ecbd5-1247-4e29-9e24-1829067024c8":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record","label":"3 - Look Up Record➛Oferta de Compra Record","reference":"x_1863045_detran_0_oferta","reference_display":"Oferta de Compra","type":"reference","base_type":"reference","usedInstances":{"197b6f1a-746d-4561-bc93-a33c9530a47a":["oferta"],"d4fba822-39ad-4318-afa6-71eb5c2b5f26":["record"],"8709da66-9049-484b-91bd-199de80227a6":["record"],"5ac38a92-f98e-4b7f-9fc9-7d56fadd75d1":["oferta"],"e48ce409-bcdc-411f-a752-16b6aa8e6f76":["record"],"ddf75b16-57dc-4013-864a-d95118505d9b":["record"],"5a37471c-5bf8-4642-b9e5-eeafc4c45752":["record"],"ebe4bc8e-cb97-474b-ab1a-ce1c9098a8b6":["record"],"ccaaf4f0-205a-4d30-81d7-6241194e8612":["oferta"],"e1e336ef-c9e9-4a03-b88e-6f1b40a908f5":["record"],"72d9a192-b0d0-4fed-a8ce-de865f1bfef1":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.decisao_vendedor","label":"3 - Look Up Record➛Oferta de Compra Record➛Decisão do proprietário","reference":"","reference_display":"Decisão do proprietário","type":"choice","base_type":"choice","parent_table_name":"x_1863045_detran_0_oferta","column_name":"decisao_vendedor","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"image":"","rawLabel":"-- None --","missing":false,"reference":false,"value":""},{"parameters":{"name":"x_1863045_detran_0_oferta","dependent_values":[""],"dependent_values_map":{"":"Aceitar a oferta"}},"sequence":0.0,"label":"Aceitar a oferta","used":false,"selected":false,"image":"","rawLabel":"Aceitar a oferta","missing":false,"reference":false,"value":"aceitar"},{"parameters":{"name":"x_1863045_detran_0_oferta","dependent_values":[""],"dependent_values_map":{"":"Recusar a oferta"}},"sequence":1.0,"label":"Recusar a oferta","used":false,"selected":false,"image":"","rawLabel":"Recusar a oferta","missing":false,"reference":false,"value":"recusar"},{"parameters":{"name":"x_1863045_detran_0_oferta","dependent_values":[""],"dependent_values_map":{"":"Fazer contraproposta"}},"sequence":2.0,"label":"Fazer contraproposta","used":false,"selected":false,"image":"","rawLabel":"Fazer contraproposta","missing":false,"reference":false,"value":"contraproposta"}],"usedInstances":{"42617b2e-a36d-4721-a546-fb93a5352019":["condition"],"03cc7726-e95d-4997-a234-6d74353a4d46":["condition"]}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Oferta de Compra Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1863045_detran_0_oferta","column_name":"sys_id","usedInstances":{"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f":[null,"conditions"]}},{"name":"undefined","label":" - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email","usedInstances":{"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f":[null]},"attributes":{}},{"name":"Created_1.current.valor_oferta","label":"Trigger - Record Created➛Oferta de Compra Record➛Valor da oferta","reference":"","reference_display":"Valor da oferta","type":"currency","base_type":"currency","parent_table_name":"x_1863045_detran_0_oferta","column_name":"valor_oferta","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":[null]}},{"name":"Created_1.current.comprador","label":"Trigger - Record Created➛Oferta de Compra Record➛Comprador","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1863045_detran_0_oferta","column_name":"comprador","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":[null]}},{"name":"Created_1.current.info_carro","label":"Trigger - Record Created➛Oferta de Compra Record➛Dados do carro","reference":"","reference_display":"Dados do carro","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"info_carro","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":[null]}},{"name":"Created_1.current.number","label":"Trigger - Record Created➛Oferta de Compra Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"number","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":["ah_subject",null]}},{"name":"Created_1.current.vendedor.email","label":"Trigger - Record Created➛Oferta de Compra Record➛Vendedor➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":["ah_to"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Oferta de Compra Record","reference":"x_1863045_detran_0_oferta","reference_display":"Oferta de Compra","type":"reference","base_type":"reference","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":["record"],"9c397ac8-481a-433c-aa0d-f1d9f613f1ed":["record"]},"attributes":{}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.valor_contraproposta","label":"3 - Look Up Record➛Oferta de Compra Record➛Valor da contraproposta","reference":"","reference_display":"Valor da contraproposta","type":"currency","base_type":"currency","parent_table_name":"x_1863045_detran_0_oferta","column_name":"valor_contraproposta","usedInstances":{"d4fba822-39ad-4318-afa6-71eb5c2b5f26":["work_notes"],"8709da66-9049-484b-91bd-199de80227a6":["approval_reason"],"e48ce409-bcdc-411f-a752-16b6aa8e6f76":["valor_oferta","work_notes"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.comprador","label":"3 - Look Up Record➛Oferta de Compra Record➛Comprador","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1863045_detran_0_oferta","column_name":"comprador","usedInstances":{"8709da66-9049-484b-91bd-199de80227a6":["approval_conditions"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.uf","label":"3 - Look Up Record➛Oferta de Compra Record➛UF","reference":"","reference_display":"UF","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"uf","usedInstances":{"1a3c5d75-221f-4527-b6e1-164166b945d0":["u_uf"]}},{"name":"1a3c5d75-221f-4527-b6e1-164166b945d0.answer.result_elements.u_gerente_do_estado","label":"14➛sys_decision_multi_result Record➛Result elements➛Gerente do estado","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"var__m_sys_decision_multi_result_element_d03737063b415b90c0cdb10f23e45ab1","column_name":"u_gerente_do_estado","usedInstances":{"4e60a1a2-9bb1-4023-b3fd-c05f86f6ff12":["condition"],"5a37471c-5bf8-4642-b9e5-eeafc4c45752":["gerente_estado"],"ebe4bc8e-cb97-474b-ab1a-ce1c9098a8b6":["approval_conditions"]}}]</label_cache>
+        <label_cache>[{"name":"1a3c5d75-221f-4527-b6e1-164166b945d0.answer.result_elements.u_gerente_do_estado","label":"14➛sys_decision_multi_result Record➛Result elements➛Gerente do estado","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"var__m_sys_decision_multi_result_element_d03737063b415b90c0cdb10f23e45ab1","column_name":"u_gerente_do_estado","usedInstances":{"4e60a1a2-9bb1-4023-b3fd-c05f86f6ff12":["condition"],"5a37471c-5bf8-4642-b9e5-eeafc4c45752":["gerente_estado"],"ebe4bc8e-cb97-474b-ab1a-ce1c9098a8b6":["approval_conditions"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.uf","label":"3 - Look Up Record➛Oferta de Compra Record➛UF","reference":"","reference_display":"UF","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"uf","usedInstances":{"1a3c5d75-221f-4527-b6e1-164166b945d0":["u_uf"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.comprador","label":"3 - Look Up Record➛Oferta de Compra Record➛Comprador","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1863045_detran_0_oferta","column_name":"comprador","usedInstances":{"8709da66-9049-484b-91bd-199de80227a6":["approval_conditions"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.valor_contraproposta","label":"3 - Look Up Record➛Oferta de Compra Record➛Valor da contraproposta","reference":"","reference_display":"Valor da contraproposta","type":"currency","base_type":"currency","parent_table_name":"x_1863045_detran_0_oferta","column_name":"valor_contraproposta","usedInstances":{"d4fba822-39ad-4318-afa6-71eb5c2b5f26":["work_notes"],"8709da66-9049-484b-91bd-199de80227a6":["approval_reason"],"e48ce409-bcdc-411f-a752-16b6aa8e6f76":["valor_oferta","work_notes"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Oferta de Compra Record","reference":"x_1863045_detran_0_oferta","reference_display":"Oferta de Compra","type":"reference","base_type":"reference","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":["record"],"9c397ac8-481a-433c-aa0d-f1d9f613f1ed":["record"]},"attributes":{}},{"name":"Created_1.current.vendedor.email","label":"Trigger - Record Created➛Oferta de Compra Record➛Vendedor➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":["ah_to"]}},{"name":"Created_1.current.number","label":"Trigger - Record Created➛Oferta de Compra Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"number","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":["ah_subject",null]}},{"name":"Created_1.current.info_carro","label":"Trigger - Record Created➛Oferta de Compra Record➛Dados do carro","reference":"","reference_display":"Dados do carro","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"info_carro","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":[null]}},{"name":"Created_1.current.comprador","label":"Trigger - Record Created➛Oferta de Compra Record➛Comprador","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1863045_detran_0_oferta","column_name":"comprador","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":[null]}},{"name":"Created_1.current.valor_oferta","label":"Trigger - Record Created➛Oferta de Compra Record➛Valor da oferta","reference":"","reference_display":"Valor da oferta","type":"currency","base_type":"currency","parent_table_name":"x_1863045_detran_0_oferta","column_name":"valor_oferta","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":[null]}},{"name":"undefined","label":" - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email","usedInstances":{"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f":[null]},"attributes":{}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Oferta de Compra Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1863045_detran_0_oferta","column_name":"sys_id","usedInstances":{"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f":[null,"conditions"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.decisao_vendedor","label":"3 - Look Up Record➛Oferta de Compra Record➛Decisão do proprietário","reference":"","reference_display":"Decisão do proprietário","type":"choice","base_type":"choice","parent_table_name":"x_1863045_detran_0_oferta","column_name":"decisao_vendedor","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"image":"","rawLabel":"-- None --","missing":false,"reference":false,"value":""},{"parameters":{"name":"x_1863045_detran_0_oferta","dependent_values":[""],"dependent_values_map":{"":"Aceitar a oferta"}},"sequence":0.0,"label":"Aceitar a oferta","used":false,"selected":false,"image":"","rawLabel":"Aceitar a oferta","missing":false,"reference":false,"value":"aceitar"},{"parameters":{"name":"x_1863045_detran_0_oferta","dependent_values":[""],"dependent_values_map":{"":"Recusar a oferta"}},"sequence":1.0,"label":"Recusar a oferta","used":false,"selected":false,"image":"","rawLabel":"Recusar a oferta","missing":false,"reference":false,"value":"recusar"},{"parameters":{"name":"x_1863045_detran_0_oferta","dependent_values":[""],"dependent_values_map":{"":"Fazer contraproposta"}},"sequence":2.0,"label":"Fazer contraproposta","used":false,"selected":false,"image":"","rawLabel":"Fazer contraproposta","missing":false,"reference":false,"value":"contraproposta"}],"usedInstances":{"42617b2e-a36d-4721-a546-fb93a5352019":["condition"],"03cc7726-e95d-4997-a234-6d74353a4d46":["condition"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record","label":"3 - Look Up Record➛Oferta de Compra Record","reference":"x_1863045_detran_0_oferta","reference_display":"Oferta de Compra","type":"reference","base_type":"reference","usedInstances":{"197b6f1a-746d-4561-bc93-a33c9530a47a":["oferta"],"d4fba822-39ad-4318-afa6-71eb5c2b5f26":["record"],"8709da66-9049-484b-91bd-199de80227a6":["record"],"5ac38a92-f98e-4b7f-9fc9-7d56fadd75d1":["oferta"],"e48ce409-bcdc-411f-a752-16b6aa8e6f76":["record"],"ddf75b16-57dc-4013-864a-d95118505d9b":["record"],"5a37471c-5bf8-4642-b9e5-eeafc4c45752":["record"],"ebe4bc8e-cb97-474b-ab1a-ce1c9098a8b6":["record"],"ccaaf4f0-205a-4d30-81d7-6241194e8612":["oferta"],"e1e336ef-c9e9-4a03-b88e-6f1b40a908f5":["record"],"72d9a192-b0d0-4fed-a8ce-de865f1bfef1":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"8709da66-9049-484b-91bd-199de80227a6.approval_state","label":"9 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"629ecbd5-1247-4e29-9e24-1829067024c8":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.nome_carro","label":"3 - Look Up Record➛Oferta de Compra Record➛Nome do carro","reference":"","reference_display":"Nome do carro","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"nome_carro","usedInstances":{"ebe4bc8e-cb97-474b-ab1a-ce1c9098a8b6":["approval_reason"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.chassi","label":"3 - Look Up Record➛Oferta de Compra Record➛Chassi","reference":"","reference_display":"Chassi","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"chassi","usedInstances":{"ebe4bc8e-cb97-474b-ab1a-ce1c9098a8b6":["approval_reason"]}},{"name":"ebe4bc8e-cb97-474b-ab1a-ce1c9098a8b6.approval_state","label":"19 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"265d7571-6ac5-47da-bbd8-fbc766943636":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.comprador.email","label":"3 - Look Up Record➛Oferta de Compra Record➛Comprador➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"72d9a192-b0d0-4fed-a8ce-de865f1bfef1":["ah_to"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.vendedor.email","label":"3 - Look Up Record➛Oferta de Compra Record➛Vendedor➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"72d9a192-b0d0-4fed-a8ce-de865f1bfef1":["ah_cc"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.number","label":"3 - Look Up Record➛Oferta de Compra Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"number","usedInstances":{"72d9a192-b0d0-4fed-a8ce-de865f1bfef1":["ah_subject",null]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.info_carro","label":"3 - Look Up Record➛Oferta de Compra Record➛Dados do carro","reference":"","reference_display":"Dados do carro","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"info_carro","usedInstances":{"72d9a192-b0d0-4fed-a8ce-de865f1bfef1":[null]}}]</label_cache>
         <master_snapshot>973e48523b055b90c0cdb10f23e45a71</master_snapshot>
         <master_snapshot_digest/>
         <name>Oferta de Compra de Veículo</name>
         <natlang/>
         <outputs/>
         <pre_compiled>false</pre_compiled>
-        <remote_trigger_id>c04e88523b055b90c0cdb10f23e45a63</remote_trigger_id>
+        <remote_trigger_id>1580f8563b095b90c0cdb10f23e45aed</remote_trigger_id>
         <run_as>system</run_as>
         <run_with_roles/>
         <sc_callable>false</sc_callable>
@@ -37,7 +37,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>a90244de3b415b90c0cdb10f23e45ad8</sys_id>
-        <sys_mod_count>79</sys_mod_count>
+        <sys_mod_count>96</sys_mod_count>
         <sys_name>Oferta de Compra de Veículo</sys_name>
         <sys_overrides/>
         <sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package>
@@ -45,11 +45,11 @@
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_update_name>sys_hub_flow_a90244de3b415b90c0cdb10f23e45ad8</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:49</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:32</sys_updated_on>
         <type>flow</type>
         <updation_source/>
         <version>2</version>
-        <version_record>fc4ec8523b055b90c0cdb10f23e45afe</version_record>
+        <version_record>86803c563b095b90c0cdb10f23e45afc</version_record>
     </sys_hub_flow>
     <sys_translated_text action="delete_multiple" query="documentkey=a90244de3b415b90c0cdb10f23e45ad8"/>
     <sys_variable_value action="delete_multiple" query="document_key=a90244de3b415b90c0cdb10f23e45ad8"/>
@@ -69,15 +69,15 @@
         <run_when_user_setting>any</run_when_user_setting>
         <sys_class_name>sys_flow_record_trigger</sys_class_name>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-11 03:14:49</sys_created_on>
+        <sys_created_on>2026-12-11 05:44:32</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
-        <sys_id>c04e88523b055b90c0cdb10f23e45a63</sys_id>
+        <sys_id>1580f8563b095b90c0cdb10f23e45aed</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_overrides/>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:49</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:32</sys_updated_on>
         <table>x_1863045_detran_0_oferta</table>
         <trigger_definition/>
     </sys_flow_record_trigger>
@@ -88,14 +88,14 @@
         <identifier_type>flow</identifier_type>
         <runner>FDTriggerRunner</runner>
         <sys_created_by>admin</sys_created_by>
-        <sys_created_on>2026-12-11 03:14:49</sys_created_on>
-        <sys_id>0c4e88523b055b90c0cdb10f23e45a64</sys_id>
+        <sys_created_on>2026-12-11 05:44:32</sys_created_on>
+        <sys_id>5980f8563b095b90c0cdb10f23e45aee</sys_id>
         <sys_mod_count>0</sys_mod_count>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:49</sys_updated_on>
-        <trigger display_value="">c04e88523b055b90c0cdb10f23e45a63</trigger>
+        <sys_updated_on>2026-12-11 05:44:32</sys_updated_on>
+        <trigger display_value="">1580f8563b095b90c0cdb10f23e45aed</trigger>
     </sys_trigger_runner_mapping>
-    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=a90244de3b415b90c0cdb10f23e45ad8^sys_idNOT IN0c4e88523b055b90c0cdb10f23e45a64"/>
+    <sys_trigger_runner_mapping action="delete_multiple" query="identifier=a90244de3b415b90c0cdb10f23e45ad8^sys_idNOT IN5980f8563b095b90c0cdb10f23e45aee"/>
     <sys_hub_flow_stage action="delete_multiple" query="flow=a90244de3b415b90c0cdb10f23e45ad8"/>
     <sys_flow_cat_variable_model action="delete_multiple" query="id=a90244de3b415b90c0cdb10f23e45ad8^sys_idNOT IN650244de3b415b90c0cdb10f23e45ad9"/>
     <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
@@ -311,7 +311,7 @@
         <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
         <attributes/>
         <comment/>
-        <compiled_snapshot/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
         <display_text/>
         <flow display_value="Oferta de Compra de Veículo">a90244de3b415b90c0cdb10f23e45ad8</flow>
         <generation_source/>
@@ -321,13 +321,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 02:35:47</sys_created_on>
         <sys_id>0855c8de3b815b90c0cdb10f23e45a7d</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>12</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 02:45:05</sys_updated_on>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-11 05:46:05</sys_updated_on>
         <ui_id>d4fba822-39ad-4318-afa6-71eb5c2b5f26</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+1Vy27bMBD8FUHo0Rb0sB3bt6JBgB4aA26RS5sIK3GVEKVIlaKcOIY/pt/SH+tSohw7TdM0CFAEqAEfuOTOzuwOxc8bnzN/7o+QhdEsmuRJlCRxGMbTUZRNkiyKWQKIkT/wJZRIJzXmSjNar0A0NrDZxMURGyOMhzhj+XAUZ8lwFkXJ8KiYslE0wTg8KoJlm7fdUibjdSVgfeYAKJJfccE0Sn/++XzgV6CplkHtzzf3tsy6wlRAhoISj1XelCiN9/6YMJ6qo89e9kLuC7M1aM0cesptkLYsnygc+HhjUDKkcgWIGgd+CZKBUXrtz41uKKAR2EKK9e7EFZemU1rCTc1vCX8U2nMFkrTcdWG3TF2H+uYonuOiMlzJLmIgE33nlGhKedpJsL3FAhph9nrb1ISHlaVsSXQMi49X6nrZ1zvhslXn2AqVg9itwBjNs8ZgbceBAtumlFBVXF6mlVYr3iYTlTK4FLQICqGuqWbNL2UAueUdUIMgOKH4cRs+A82tiA8EQ8nbVnz6rbF1OxmOcNpqbgWn7aDoaJ1rXpm3BLxCR3M7cEbOxo8ZIJ/dzXsP887MN2k0nSThaEz0jQaZhqmiJhn41baLNu4x9N6pstLwbBt/skS8047IU0UcJP9GlDPyQcz5ePxiPp7+Ix87Rq/MyH+ybxg/+v3am3Tr2HrPujU3DeSgvjRhmLBcSfIviapUbeCC/ga7nfjiWumvqVTUiC6y8Ow5zdH8+K658gq89ZoSvEMM6/TlG++vPvcBkVM6PQR66A14XeSfec+xJMkGvU704MkT7wFOOApWP2CB/qK7AunKFdg9Wi9226NJ2P7+v10v+Had/wRFQa9ghgkAAA==</values>
+        <values>H4sIAAAAAAAA/+VV207jMBD9lSjPbZRLW9q+raiQVmKpBCteWIgm9gSsdeys4wCl6sfst+yP7SRxSrmIBYmXaiPlwTOe8ZnjOeOLtS+4P/dHyMNoFk1YEiVJHIbxdBRlkySLYp4AYuQPfAUF0k6DTBtO61uQdWNYr+P8gI8RxkOccTYcxVkynEVRMjzIp3wUTTAOD/LgtI3bbCiSi6qUsDp3CcjCboTkBpU/v7gc+CUYOsui8efrZ673gpWQoaStpz3a5+jtqmzWXLO6QGVT0RuPXeTCebyvC/JQUAMnCgc+3ltUHAlIDrLCgV+A4mC1Wflza2oyGAS+VHK13XEjlO0KLeC+Eg908ihs9uVIlTFHwnaZOoI6c74AC2eUmdnabPnSgmHVccIxh1raw11bt2FZWqFVF2Ihk320lnWhTjpG/G2CnfuoKwKBZVNng7wrKz+70XenPcgjoVpKXIlSM5DbFVhrRFbbBs7aR4ktxwWUpVDXaWn0rWiDCUoRXEtaBLnUd3RmJa5VAKzBHRCrEByRfdGaz8GIpohvlIaCNwO/WlWHEqrqsRTiMP1VN0i6wlwJactCS0HadkITzIwo7Rc66hYd8M3AySEbv9VhbPbYUDs5HyVxn0bTSRKOxlSQNaDSMNVEm4WXzb9s7R5H71AXpYEPi+EdUHsxfG9b4HXoTg8vbMe7sd5J53BqGH+aGqb7pAZXxt7L4V8iCOM3x+xOJ7V9X+0IoBK2Bgb6Rx2GCWdakQqozFJXFq7ot9h54qs7bX6mShM1nWXpNfuMQPvntxHay/HBqwvwnuZo9PKhdycgZNqkT7O89hjtEfKPzYl33GY/J44ESl69cr39kMCCKLOYdtf9bFA4p3funNun89OmRTQJ22+PZsb/8oL2RgK92Vz+BRyvGhheCgAA</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=0855c8de3b815b90c0cdb10f23e45a7d"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -335,7 +335,7 @@
         <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
         <attributes/>
         <comment/>
-        <compiled_snapshot/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
         <display_text/>
         <flow display_value="Oferta de Compra de Veículo">a90244de3b415b90c0cdb10f23e45ad8</flow>
         <generation_source/>
@@ -345,13 +345,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:10:36</sys_created_on>
         <sys_id>1e4d845a3b815b90c0cdb10f23e45a2e</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:13:07</sys_updated_on>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-11 05:46:05</sys_updated_on>
         <ui_id>72d9a192-b0d0-4fed-a8ce-de865f1bfef1</ui_id>
         <updation_source/>
-        <values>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</values>
+        <values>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</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=1e4d845a3b815b90c0cdb10f23e45a2e"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -359,7 +359,7 @@
         <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
         <attributes/>
         <comment/>
-        <compiled_snapshot/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
         <display_text/>
         <flow display_value="Oferta de Compra de Veículo">a90244de3b415b90c0cdb10f23e45ad8</flow>
         <generation_source/>
@@ -369,13 +369,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:02:26</sys_created_on>
         <sys_id>226b08da3bc15b90c0cdb10f23e45a90</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:13:07</sys_updated_on>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-11 05:46:05</sys_updated_on>
         <ui_id>5a37471c-5bf8-4642-b9e5-eeafc4c45752</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+1VXU/bMBT9K1WemyjOVz/e0CqkPQwkNvHCILqJb4olJ84cp9BV/e+7SZxSYGMIIW2Tljdf349zjo/jq50juLN0IuQ+W7AkD1kYBr4fzCOWJWHGAh4CInOmTgUlUqbGXGlO6w3ItgvsdkEx4zFC7OKC524UZKG7YCx0Z8WcRyzBwJ8V3kVft99TJRdNLWF7aRtQJL8VkmusnOXV9dSpQdMsg9pZ7p5smW2NqYQMJRWuVN6WWJnJxxX1eC2PsfpiJPKUWDeD1tx2T0UXpK0OD/OnDt4brDjSuAJkg1OnhIqDUXrrLI1uKaAR+Hklt4eMW1GZgWkJ9434Tv0jv8srkKjlVoXDMrUKjeIokeN5bYSqhoiBTI7KKdmW1dlAodMWC2ilOdK2bagf1h3kDsSAsPh8q+4uxnmnourZWbRS5SAPKzBGi6w12HTHgRJ7UUqoa1Gt01qrjeiLCUrprSUtvEKqO5rZiHXlQd7h9kgg8E4pvurDl6BFR+ITtaHifU8+/dZ2cwcaFnDac+4Jp/1BUWqTa1GbE2q8QQtzP7VGzuKXDJAvHs77qOeDme9TNk9CP4oJvtFQpX6qSCQDz2173scnHCcfVFlreLONv3RAJmcDkNeSeFT8C1LWyI9i1sfxu/l4/od8bBH9Y0b+nX394MX/19FJ945tjqy77iQwmGJjgKuvre+HfLdjEOYxn8VuELDCjeJg5mYJMpcl9GdOskVEVvOgau5Qexobkjy1yjRem449ubJt9/ubRpgWcrATYN2C5mQcNSbfUKLBYTd4fm3+VphvvLtYEjmDk4He9NWnODY4FSh585NjHS+vHZBu7IDDQ/RuN5glfv/9f4/e8T26/gEUsEXyWgkAAA==</values>
+        <values>H4sIAAAAAAAA/+VV207cMBD9lVWeN1Gc217eECukShQkqHihEE3iyWLJudR2gO1q/72TxFlWgChIPBQ1b56bzxzPmVxvHcGdpRMh99mCJXnIwjDw/WAesSwJMxbwEBCZM3UqKJEiFea14nS+B9l2hu02KGY8RohdXPDcjYIsdBeMhe6smPOIJRj4s8K76PN2O8rkQjcSNle2AFnyOyG5wspZXt9MnQYU3WVQOcvtM9d7wUrIUFLoxYj2OXqzabozr/O2xMqkYjSe2syV9Uy+rchDSR0c5k8dfDRYcSQgBUiNU6eEioOp1cZZGtWSQSHw80pu9hF3ojJDoyU8avGbbo78Lq5A6iy3JOyPqSVoMBcrMHBJlXPTqj1ftchRD5xwLKCV5vjQNgScN0bU1ZBiIJNjdi3bsjobGHH2BQ7eo9UEApuuzw750FZxeVc/XIwgT0TVU2JblHUOcn8CY5TIWtPB2Toosee4hKYR1TptVH0v+mSCUnprSQevkPUD3anFuvIg73B7xCp4J2Rf9eYrUKJr4juVoeTd1NEbfSxB66dWiMP0V9shGRqzLaQ9Cz0FaT8JXXKuRGOO6Kp7tMB3UyuHLH5rwvLF00Ad1HySxGPK5knoRzE1ZBRUqZ/WRJuBl8N/3tsnHCfHddko+LAY3gF1FMOPfgReh2718MJ2epg7ORscVg3xp6lh/pXUYNv48nL4mwj84M01ezBJ/dzrAwGsO1IMpqgN8Ppn6/sh324ZhHnMZ7EbBKxwoziYuVmCzGUJ/SWSbBHRKHtQ6QdUnkJNj5BarrTXpmNNXtuyu92tFqaFHOwNsG5BcZq/egy+pUCDgzd4Kb5/FebHNsA73mncACcCJdevPNwofyyJH0I/POSzFWCdkyvr3P8UP20PsMTvvy+0Df6bf+PNHxFq1VssCgAA</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=226b08da3bc15b90c0cdb10f23e45a90"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -383,7 +383,7 @@
         <action_type_parent display_value="Wait For Condition">8bb9a8160b10030085c083eb37673aec</action_type_parent>
         <attributes/>
         <comment/>
-        <compiled_snapshot/>
+        <compiled_snapshot>89ce8a4187120010663ca1bb36cb0be3</compiled_snapshot>
         <display_text/>
         <flow display_value="Oferta de Compra de Veículo">a90244de3b415b90c0cdb10f23e45ad8</flow>
         <generation_source/>
@@ -393,13 +393,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 02:25:47</sys_created_on>
         <sys_id>3103c0da3b815b90c0cdb10f23e45af8</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>8</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 02:45:05</sys_updated_on>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-11 05:46:05</sys_updated_on>
         <ui_id>9c397ac8-481a-433c-aa0d-f1d9f613f1ed</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+2XXW+bSBSG/0rEtcfLwIAhd5XtaCPtJpLj7V5UFRqGM/FIGCgfabxR/nsPeIjBdlzLcdNW2ivEGc7hPR8Pw3x6MlRkXBrMF+BxRr0RtUyTmq5rC07D0HZFaIbAjIGR8CXgkzmINI/w/oHHVW14ehrnwEuIAjoUVZ5DUj4/43qkiizmq4/6MbSIhYojXDcuP30eGBnPMWIJuXH5tLVUrjIIYh5CjI6TVFRLDHpxPcEYx6ptvWet3G359TvwPtLRA1UbcanWQwcGPJaQRIBvkzwuYGAseRLxMs1XxmWZV2jApKPbJF69PLFQSblOdMkfC/Ufhret+jkJmJnQRXi5DXSB2tqkSsBtVqo0WVtKHsZt4dK4WiY36wzq0oLkVVx2SlsVGA+yWnItYq1Q3i3Sr7P2fVcqaZLTauNU8PjljpdlrsKqhKLuRqXm+6qzNv+1ty9SxdjKoBEdFGmVN/nOpuPb2ST498N8/Od0Fsymd/PZ9Xg+rT0ghib0kmeZSu6DLE8fVKMQ810O72O8Gco4/YqJFeo+GXJRF2eIXeDDK7RPGvNHnqv6pX9jGHSuVf6TqC8VXDeTIiW1qesSSk2bMBq6xPfAISY4nDkWcx3XMp6brgRfqrog6/rqSgZNM9ZJNQOEjxYiV1n5AcU8gK7f86DFyDk4mHwzh52YG5QeA+q5tskcTLnMeRKYQYrdK/kuTreN/SKCi3G6zHJ+Ml7zWsjFzVrIsUn0nF9JSgPWs2m+rMN8acsxgHnmzwFMK3o7Yb3y9AHrd6YI1oOnRTdR34sii3q+x0Kb2CFzCPOlJJ7pMcKAm8KxohGj4rsUfZedwx91uRkzkSaRqrMoOuxEIFTB0+ChGas0v77hAlTJ8wF+8qsCr+iGUGGBsrTYh9QJEU5DbtzVf2zue533FURz17Np7uxz7WvMNH8SeOfa2Xrl6XPXq/C78AWR54aO6RGQnkeYPfKITy2LuC6PKGUikuY5dykzOjRtsvOzV6olpFUZyJjfd1gzd+Fpv0cnbkLY1T+udIhjNbbO06T5UGqtr4rXXIRpGgNPNlCws21G7HffjDa12dqJuu15FyKE4B5uLZz4tgDC3FAQTwpJbAgdaTuhF47MN+844vCM+bujFFU5b3q2YeGcJ51N9GP17XF9XbImoOlQ165BcP4HoQVhp0RbR5/Nwo+iYYF+E74q6k4ifbt8AOUjJ6xPM5wwy6eE+8wivgsjYBJPEdx/Mx8ePTh/cnfYCrGAqIrhx/Dx0tIWkCMEtr53G2Wva9aA5J33aDbcM55Ytn+dxDLpithHSkf9L0pMt2Z9WLpde5+9w7KojT/zhEb4S8Us1yKezUZk5HuhyXAuQhtOZuPzN21RokMyEwAA</values>
+        <values>H4sIAAAAAAAA/+2XXW+jOBSG/0rFdZzFYIjp3ShptZW6rZR2Zy9GI3QwdmPJAQZMZ7JV//sacAr5aKadSStV2quI4w/e8/o8OfjLgyNT59QhEeMUCKYT7LkudsPQZ4CTxA9Z4iacOCMngyU3M0vO8jI1z/eg6ibw8DAtOWiexnjM6rLkmX58NOOprAoFq892momwhVSpGXdOv3wdOQWUZkfNS+f0YWvopZIUJFyZqfO1pm2NelU0z2nO6qXRFct18NKunNmRk4uZGTGLGjl45PAfmmcpNzoEqIqPnCVkKei8XDmnuqxNwOScXmdq9TRjITPd5bmEH5X817zY95p5gpvEmPXg6TG2/nRhMQMNN2Znpuvyya5cMl51lqRcQK30dBjrJlwXWuZZt0RDotarc1Uvs6vOEOdpg8Fx1JURwYsmz0Z5l5a4WeTf52uR5zJrHbEpqpyBenoCrUuZ1LqR8+DU8naf2V14v91CKnP8cSs6rvK6bE2an02v57P4n0+30z/P5vH87OZ2fjG9PWtWcMXbrZdQFDK7i4syv5etQpPvcnynzMNYqPy7SaySd9kYWGPO2BwdjM9NfNaGP0Mpm5f+ZbYxixuVf2fyW80v2sITAvs4DBHGro8ITkIUUR4glwdAAo+EQeg5jyOnWlVTBVXVe2wON/5WNxZ1jltv4/Z4ujTbCm0Ws1IW+pORd8+to4+jNYzBwcqHvtAHe/ZA/ogxDX2XBMYEXUIWu3FuzlPDLpTXbfwk5SfTfFmU8HpIfy51DeltW5v7pVtOd2KXw7UnV92ApdQ7TKmN9Jh29b2HUup+IEptWr+P6YbXm5RuuC2ruKtVK7rd9b1Q9DCNKEl85CckQCQSAlGXEkQ4uCzw0gnB7BdQ/CmAh1uP6KuY5Vkqm7yqAYApZ7KCPL5vizMvL66AcamhHJnGVFfm1ywzZBrLirzax+Uv7HDU5ioG3E6HKe5L28K7E7vct4GF1z9WiyWu+5HwPVaT3TB7k94Nu9+FUp7SMAlcirigFBF/QlGEPQ+FIaQYE5YK920bppseqmYx+HrVcsnzWsdCwd2AWHcXwfX/3Ou4eoGSNVdnWfs3axU9K9HSleS54pBt90VTTn+cW6UWLfLKvniIrQ9E1tEaY+/0Vlccev0uXDEG1LQ5QJHPOCJhwhAVTCCfJ4Hwg4QmE/cNuh87XMPRbqmmdQntKfZEHeEC+AIda5ZmvYDnpVmS2rPZjl/ubmRxCv7H6bdw2rF760bYD7wVUwuzbgarqqkKw/AuZRzDJEiaSx4g4kUYQUQ8FIV8wokwVymI3oAyig9Wt9gt5YoteForflzKXqBjTdlNL+B5aZayvtA3AZsP4paw8GiE0Z2PQbbMhuL28TbI6kNyJ244lGxxLrlqztPe6J6hcXgsmyAOD+Z9upvnYd9cdBBOzacj8UIPUZ9M0CSiiUtM6SU+PyJ3X/8DXLvezesUAAA=</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=3103c0da3b815b90c0cdb10f23e45af8"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -407,7 +407,7 @@
         <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
         <attributes/>
         <comment/>
-        <compiled_snapshot/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
         <display_text/>
         <flow display_value="Oferta de Compra de Veículo">a90244de3b415b90c0cdb10f23e45ad8</flow>
         <generation_source/>
@@ -417,13 +417,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 02:21:53</sys_created_on>
         <sys_id>3822885a3b815b90c0cdb10f23e45a47</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 02:31:34</sys_updated_on>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-11 05:46:05</sys_updated_on>
         <ui_id>87dea0d9-adcd-4467-bf47-c59af2da4be7</ui_id>
         <updation_source/>
-        <values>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</values>
+        <values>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</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=3822885a3b815b90c0cdb10f23e45a47"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -431,7 +431,7 @@
         <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
         <attributes/>
         <comment/>
-        <compiled_snapshot/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
         <display_text/>
         <flow display_value="Oferta de Compra de Veículo">a90244de3b415b90c0cdb10f23e45ad8</flow>
         <generation_source/>
@@ -441,13 +441,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 02:50:14</sys_created_on>
         <sys_id>7b98cc563bc15b90c0cdb10f23e45a40</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>11</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 02:53:26</sys_updated_on>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-11 05:46:05</sys_updated_on>
         <ui_id>e48ce409-bcdc-411f-a752-16b6aa8e6f76</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+1Vy27bMBD8FULo0Rb0sB3bt6JBgB4aA26RS5oIFLlKiFKkQlFOXMP/3hVFOc6jaRoYKArEF4NL7u7McLQ83wSCB/NgBDyKZ/GEpXGaJlGUTEdxPknzOOEpBYiDQaBoCXjSANOG43pFZdMGNpukOOJjoOMhzDgbjpI8Hc7iOB0eFVM+iieQREdFuHR52y1mclFXkq7PfAGMsGshuQEVzM8vBkFFDfayYIL55tGWXVeQSZqDxMRjzZoSlCWfj7HGa3n02cueyGNibQ9cc189E20Qt1o8cTQI4M6C4oDtCiprGAQlVZxabdbB3JoGAwYoXyi53p24Fsp2TEt6V4ufWH8UtecKQGrMq7BbZl6hXhwtGCwqK7TqIpbmsldOy6ZUpx2FVlsoaCPtnrZNjfWgaiG3IDqExddrfbvs+50I5dh5tFIzKncraq0ReWOhbq8DJDhRSlpVQl1lldEr4ZIRShleSVyEhdS32LMWVyqkrMUdokA0PMH4sQufUSNaEl+wDCZvHfnspmn7djQ84MxxdoQzd1F4tGZGVPYjFl6Bh7kdeCPn45cMwGb3971X897Md1k8naTRaIzwraEqizKNIln61LYLFyccyCddVoa+2cbfWiDktAPyWhIPkn9Dyhv5Qcz7eHwwH0//kY89ov/MyH+yb5S8OL/2bto5tt6zLv5r4936vYmilP/VZA67fKYV+h7FqHRt6XZ7ibxQGSq7kkpbYuAGO1vgl7fa/MgwBHW3uyDMfQpcG0IZCKsbQsnDkiE51StNXDfCKekAz8nyAzkE3qff6bsuXpc3TicoUU0LpNNz8Gqf9gVOBEheP2Pcfjz5BtnKN9g9tQebUfEkcr/3F/eAL+7FL6W1sME8CgAA</values>
+        <values>H4sIAAAAAAAA/+1VUU/bMBD+K1ae2yhp2lL6NlEhTWJUgokXBtHVvoA1xw6OU+iq/PddEqd0gBhIvKCtL5XvfHfffbnvfLkNpAjmwRhFFB/GU57ESTKKotFsHK+mySoeiQQQ42AQaMiRblrkxgo6r0FVjWG7HWUHYoIwGeKh4MPxaJUMD+M4GR5kMzGOpziKDrLwrI2ra4oUsiwUbC58ArLwW6mERR3ML68GQQGWajm0wXz7xPVWsApWqOjqWY/2KXq3KZqzMLzKUbtU9sYTH7nwHvZ1QR4KauDE0SDAB4daIAHJQJU4CHLQApyxm2DubEUGiyCWWm12N26ldl2jOTyU8hdVHkfNvQypM+5J2B1TT1Bnzhbg4Jwyc1fZHV9Gciw7TgRmUCl3tG/rLiwLJ43uQhysVB9tVJXr046RYJdg73tUJYHAoumzQd61lZ3fmvuzHuSx1C0lvkVlOKjdCZyzclW5Bs42QIUtxzkUhdQ3aWHNWrbBBCUPbxQdwkyZe6pZyhsdAm9wh8QqhMdkX7TmC7CyaeIbpaHgehCUm/JIQVk+tkIcpndVg6RrzLeQtiy0FKTtJDTB3MrCfaFSa/TA64GXw2ry2oTxw8eB2sv5KImHNJ5Nk2g8oYacBZ1GqSHaHDwf/mVrZwLZkckLC+8Wwxug9mL43o7Ay9C9Hp7ZTvZj2Wnn8GqYfJgaZp9JDb6NTy+Hv4kgGr26ZvcmqZ37ck8A9G+sn/kfVRQl4l2vRNjFc6NJPURPYUoHdX1NnRJXoLqU2jhm8Y4qOxTX98b+TMmEZeddMt4KShjLgKN0pmLA/kwZslOzNqytxgSwDvCcfQTY51L/T0r97u32hhnst9uxRCXKF4ayX22Y09dwmHZD+mS9eSe78M7dg/9hOy6eRu3vE226f+Xd740Euq6vfgOuLTmzFAsAAA==</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=7b98cc563bc15b90c0cdb10f23e45a40"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -455,7 +455,7 @@
         <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
         <attributes/>
         <comment/>
-        <compiled_snapshot/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
         <display_text/>
         <flow display_value="Oferta de Compra de Veículo">a90244de3b415b90c0cdb10f23e45ad8</flow>
         <generation_source/>
@@ -465,13 +465,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 02:38:19</sys_created_on>
         <sys_id>99e50c123bc15b90c0cdb10f23e45ae1</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>8</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 02:53:26</sys_updated_on>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-11 05:46:05</sys_updated_on>
         <ui_id>8709da66-9049-484b-91bd-199de80227a6</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+1Y227bOBD9FUHYR9tLWZYs+y3YIEAXuxvASfsSBwJNjhJ2ZVKlpCSu4Y/Zb9kf26FE+V7XdV1kW/TFAIecmTPDc0TSd3NXcHfo9qOkC4NBl0w8QnxCooCRyIeJ3w/7PmXEbbmSTgFXamBKcxw/0bQ0hvm8m/R5ADRow4Czdq878dsDz/Pb/STiPS+ELuknnVHlt1igJxd5ltLZOxsALexRpFyDdId39y03oxpzFaDd4XxrqphlEKd0Aik6XipWTkEWzptLjHFsHY33qClkuzCTA8fcRo+FMeKUwUNaLrwUIDlgtoSmObTcKZWcFkrP3GGhSzRooPxaprPlikchi7rQKX3JxUcM73fNugSwMmabsBzGtkFNb5RgcJ0VQsnaUtBJ2jROpeVU/lVXYFoLCS3TYq21ZY7xIDOQDYgaYXLzqJ5HTb4rIaviLNpUMZouR7QotJiUBeRmNyCFqidTmmVCPsSZVk+ickYo085DioNOkqpnzJmLB9mhzODuYINo5wrtl5X5HdXCFPEnhkHnRVV8/KE0eesyLOC4qrkuGFflTIusuMCYT2ARLlqWwhN2cOvZaqfrcCsGv8ReFPqkFyDoQlMZk1hhawq6y9Xryu5wcH5T00zTk7l7azA41ca1jsa/4bxbjyVuNYxlHdry1jvMW2s5hrgReR3iWkTfGXM/R1rohX6AP/3EJ17XIxGEUcQGhLIoDIOev9pkzIeIaRrjJuUYe0XfawdnMi2g+PcfLZSTwEennFKHKYlsNnMqrzk7+sX5oq91B1MoHW8G2vcJfw0Ip+nuBjkhHxrNHdH+xvHC9t8ZNf3/5MZYHeZNKqvB7tk06IXfqQhLcbvVm9ryx/bufBu1mnRvpfhQwhuz+2F3Eg5IxNs8IZN2L/KDNmVA2hB6AQQ8ZIHnf7XCiXfos86jPURKBKTrN6xmYld3azOnyeHKpNo4ho7AuyOJKwv4U4VYQVTDrYPpfKKICHklVfy4dyp2kAywdjy9V6WWe7j7rPTfsVSm1B32bsydi79HQG6cf68xb9N3u5QD7PV/svd/zN5ecJAKsOeLhfcMLgy+fI3D9XcO8hG8B1bkF3L29u7LLjGseixwpReL+10dnD3+aVpa3XDKtJLksU1cvqit38GmWjWtbk3WySqqd64H9usJ6sd8qbCDPEgGq33nJbaDFusv7PnYrUGO3eHYlUrC2G2NXbMqNoSozLgCwS0nKtt8UY9LTa27tzZc+XI6y6uVOXsEjpSqrBuWmufWfs6/oW5sAucSUf96K9bOos/3bPlfVln7721j86BoKqn7JtZPouBsJ1Hvp2y2ngzx8pqNBw9+gE7W0v1//NCD/G8VAAA=</values>
+        <values>H4sIAAAAAAAA/+1Y0W7iOBT9lSjaR2AdQkLgrSqqNKvdqUQ781KqyNhO69lgZxynLYP4mPmW/bG9cRySQsvCitGq23lB8r2+9rmHc2InNyuXU3fsDqOkz0ajPpp7CPkIRQFBkc/m/jAc+pggt+MKvGAwUzEiFYXxA06LMrBa9ZMhDRgOumxESXfQn/vdkef53WES0YEXsj4aJr2pqVuvoZLyPEvx8rNdACLknqdUMeGOb247boYV7KWZcserrdShYFM8ZylMndZot9HrZVaOqSTFggkd8zr4u62c2IzzYQIZKCrhoI7LnjQTlAGOBKc567gLLCjWUi3dsVYFBBTD9FKky82Mey501ecCP+X8G2zs98t5CYPGiOVgM4wtP1U4mWCNr2Blogu1oUtywvKKEsoSXKT6vB2rJlxmmktRlWg8T+tqmRYL8bEixN0s0Po7ihxAsKzss0RetZVc3cvHaQ3yggvDiG0xlQSnmxHWWvF5oUs4K5elzFC8wFnGxV2cKfnATTFAWfTuUhj0klQ+wp45vxM9TErcPWAV9y4gPjHhz1jxsok/YBkoXnfcfJmfpzjPm1aAw/hrUSKpGrMtxIaFioKyjiie6TPY5YFZzOuONcKc7NUWaaRULdf44Cn2otBHgwDa0AqLGMUSyNJ4V/GXJu5Q5pzLRabw0Q44AGXtgGsLcwu11b8Zxib3XP6mzPlYJaz6vf3qt5FG/pVuXlB/hN6Q+m1bb17+/6R8Ngj9AH6GiY+8vociFkYRGSFMojAMBn6jIUAAPeA0hr86h7UbD1w6kMkUZ/qv74pLJ2HfnGKBHSIFWKLMybwS/vQX56iDowdbSBU/X+il0+S/gHCceQ8gujbvmWXamdZMv/oXWEPnID1xt2Xmqzpojdw/0sivn2Ne+J6sXPDrLZaryA7PP8bz5XafBP9asA+ljsL+PByhiHZpgubdQeQHXUwY6rLQC1hAQxJ4/g94TiBv39lDoxdEmnCWtq+MdWLXva3McaY6ANWOqS4srNfgWkuZ4UtnpKnfOiNPZ60Iobfkrfd0SSR7xcZaR+UXWSjxggMepfozFrJsfscDz3LHueAAYLULfquQbZtgG/C/8YD/0wP/fw8Mgr1Sa71ybJ6rcHOivESct5xQPY1ZPmVfGNH5mVh+ujnuWkbMOxSVar2+3XXTydc/zpEH0LT5VlGkxvJ7abN+bO5/tqjtyebWaJPWl4NTfb14Y7Z8L29wZK/WklGjLVoAQVi3P1+sZm4Fe+aOZ66Qgs3czswtZ8WluEwYZgC4TcLEVutqXChsy73WsKmleJmbmTm5ZxSUaaLPIrGxgo2f4kvhAYzU7psUzJlUlOySVL9c1TgrVvjOaXhlJ5iVfr3m7VMxONmpOPhpvlO8SsWblw048uDZd0JH3v4NlViT2lgXAAA=</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=99e50c123bc15b90c0cdb10f23e45ae1"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -479,7 +479,7 @@
         <action_type_parent display_value="Look Up Record">b93f42810b30030085c083eb37673a63</action_type_parent>
         <attributes/>
         <comment/>
-        <compiled_snapshot/>
+        <compiled_snapshot>9d09f99587003300663ca1bb36cb0ba3</compiled_snapshot>
         <display_text/>
         <flow display_value="Oferta de Compra de Veículo">a90244de3b415b90c0cdb10f23e45ad8</flow>
         <generation_source/>
@@ -489,13 +489,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 02:27:35</sys_created_on>
         <sys_id>cc73001e3b815b90c0cdb10f23e45aaa</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>8</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 02:45:05</sys_updated_on>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-11 05:46:05</sys_updated_on>
         <ui_id>2f7d5ea5-e9dc-42b3-9113-7f8d416e207f</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/9VYXW/aPBT+K1GuKUsIEOjdq1ZIk7ZV2rrd9K0sJ3aKNWNnttOWIv77juMkUL6hTOsufXw+nnPOcw4OdzOfEf/SJ8NgmA2HvUEcBFEUBP1+lOIwSaJ+mgQJ7votX+AJBU2DE07h+Ih5Yc/PKBz0o6DbQ4QahQUKkMyoMhh0CNM5x9MflepNKfcI9a7kJFdWIx0zThQV/uXdfcvPsYIghir/crZyZaY5RRwnlIOjW4vB+2IBtQ7G/8p4PR8boD4i4VxLRSyWoOXTZ0MFoRAqw1zTlj/BgmAj1bSRKIrJjeALwZgJAx59q/ys2Qu4HwRWD8pARUrdXXNEVbWcOB1LltKb3DApnMQBdZeSFxPxxSVg60wzXHBT1xkkhQZ/NLeYLYgKUfZtLJ++1gFHTJTpVZdcppg3J2yMYklhqLa9oJxOwBGa4Dxn4gHlSj6y0hiwTNoPHA7tjMsnCKrZg2jj1AJvQ4lwewTy61L8Aytms/gMbsAYADEO3Uau6FoWqqzKI0p5ocsLIJR2vvx5WSv0q7AoXdZVfsiVCBR0qlhu/gODR1qlMm/VFO/tpMhwQYlUCsJsTL3Ecz3ViJH/CzAms9kVdNtQgsJ2Wiiopmm7+/l8nfZHWJ42DlfLeA/NdaPxpgJUg/FKVg1GeLbB6AbBXxoNo4r3Nxn7uO4S3kP4kOwkAVn0W0tlkKvcEuPXmXwyQ0eMcvJqYR8Arja+sWTzkuk2vBVBMxtjZXN3/vnN/S7pCYAIcvVmgjNR/nAC0PPwtreTGkm4woOy/Ut72sqwTtfZiz0jvZfTt2zZ15q/B4CsDb8BIu/WodwAvN6vtfuKutHZqBt1jqMuEOdu1qBvqrahwPX7yLau1n+x+nhVH9i1ZBDO7xvqX50WMzw2ZsfGXJnN6KjhXGaWu7neQrAzv762DFvrT073GEyreMgNK3pi5IGaRfRai0jzhPnPTfcVu5oZKtN780su3PnYT5ZecixDE+gTy+F5qWgKVNAIK4oyWQiCqoflgja2bxlT2lTK6zvkKzWFEp6EkfPMmHqlttdon2OzHJBdbfgx8+r0Kgzag/S8Mj2vSe+4YmzZR90zvvXeso9GmPGy9PCBkC/1jiol1ZadtKdrO9p/4MI6EFR4VlBv32ib+L5xs+3B+k98bb5166QUJ90O7sdRGAZBGJA4GMRxOOgnWR/H3WwxaAhpkcJaBM8ZEAPco5oIdVeD9dXiduPJf4nAzv0wqlwcirc2vpbCfp52YuNZwNBnrwa8P6VqXyRScorFgp69v7Yw3su/JgW7Xa2NE33a1LQ/9WNesO+C/SroR0uKAQ06g5CkF4M4jC+6GelfDAnuXeBh0osjQtNudvrv8/1vFzSALU4UAAA=</values>
+        <values>H4sIAAAAAAAA/+VYUW/iOBD+K1GeKZcQINC3ExXSSntbadvbl92V5cROsdbYWcdpSxH//caxAxGkQHRUarWPHo/tb2a+b+zk+9pnxL/2yTSYZtPpaBIHQRQFwXgcpThMkmicJkGCh37PF3hJwVPjhFMYPmJemvEzCifjKBiOEKFaYYECJDOqNAYfwoqc49U353pb2T1CvZlc5sp4pAvGiaLCv/7+s+fnWMEhmir/er03dS5KjhPKwfXewdxDrVf5doiqOWv73FzmfbETUhEDJej59FlTQShgyDAvaM9fYkGwlmq1tSiKya3gO8OCCQ07+sb5uWAvcO4kMH6QBSpSaue2Q+SSZc3ZDdb4Tqsy1aVyrulCspQWNh+EZrjketa0WYfbXDMp7BIbtl0tebkUX2w6/O0GdW3AUhYAguYmUIPchZHdLeTT1xrlnIkqJ26SyxTz7QhrrVhSaoNn7VNOl7ARWuI8Z+IB5Uo+smoxYFn2HzgM+hmXT3BowR5EH6cGeB/yivtzsN9U5m9YMRPFP7ANLAZAjANDkC1hIUtVpfIRpbwsqgkgYWH38jc9v1gVM46LYhc5pBz9Lg1umwcXMbJJM0tSxXL9N2zxSF1wm14tlNFRCk53lEulIMygKBpqATSIkR8lLCbr9QxIoylBYT8tFeRX9+38ZnMong4rO4rqdES1qGbNkNrCdPI6sH1u28DJK7yYvIZB8JEEBoe/P311V4xNwQnZhOQoyciOT4VUGtlcNnRzqIfOPD8DQs3zW8NML1m9hsrRPGOUk7ZbZG4m9m6RwZ95i7xLkgMggmz1mOBMVE8CAPpW7B8dpV4S7vGsolfjzjA2XKSHGsCelt5LZyWcAadWwh2c7d1bPC0Q635fUWa/19dGJ4DoYgKIBpcRwHob5jaRLTmvX4GmmrX/i/HH+/5AwcaCcNMmsE5nhl3PHGwOBRx1UnCTbHbm5hXOXfi5+Ioie2/ZAhaw1J2HrH7REyMPVO9Or72I1E+Y/2qbd4xDdaGq8N7g6Rke/fpJGk9PlqElVI7l8EJWNAVyFAgrijJZCoLc23hHJFPJjKlCO+fDRvOVgn6EJ0GYnl5Qr/L2tt4dL+LTcdSp/JR5dSDutMKDQLwqEG8bSLewuzSt4QUfp5duWnPMeFUN+OzJG+WkSkn1SuM6UcgjjDizq50JKrwoqP/f9tok0Nr+TmD9EN/Ql29NKcXJcIDHcRSGQRAGJA4mcRxOxkk2xvEw22kUoUKk0E1h5wyoAtujmhp1nYPD/mNbatdGcwaqmoI3UphP60GsPQML6uvVsE4Ddw0lkZJTLPY6yj3cE3/NHX7H19G76yof4o9Sye73M21Nrbl+q3dDyf4V7HdJPxmKTWgwmIQkvZrEYXw1zMj4akrw6ApPk1EcEZoOs0s+BX7+B5F1go6wFQAA</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=cc73001e3b815b90c0cdb10f23e45aaa"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -503,7 +503,7 @@
         <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
         <attributes/>
         <comment/>
-        <compiled_snapshot/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
         <display_text/>
         <flow display_value="Oferta de Compra de Veículo">a90244de3b415b90c0cdb10f23e45ad8</flow>
         <generation_source/>
@@ -513,13 +513,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:09:31</sys_created_on>
         <sys_id>d20d40de3bc15b90c0cdb10f23e45a72</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:13:07</sys_updated_on>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-11 05:46:05</sys_updated_on>
         <ui_id>e1e336ef-c9e9-4a03-b88e-6f1b40a908f5</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+1Vy27bMBD8FUFnW9DDdmzfigYBemgCpEEuaSKsyJVDlCJVinLiGv6aHvoh+bEs9XCcpE2NIGhRoL5xxZ2dGQ7Ni7UvuD/3R8jDaBZNWBIlSRyG8XQUZZMki2KeAGLkD3wFBdJOg0wbTuslyNoV1us4P+BjhPEQZ5wNR3GWDGdRlAwP8ikfRROMw4M8OG36Nhvq5KIqJazOOwCqsGshuUHlzy8uB34JhmZZNP58/eSTXZWYSshQUuOhZnWBynofDgljXx1992kv5KkwN4PWvENPhSvSJ8cnCgc+3lpUHGlcDrLCgV+A4mC1Wflza2oqGAR+ouRqu+NaKNsqLeC2Et8IfxS6fTmSNNa5sF2mnUO9OVowPCmt0KqtWMhk75yWdaGOWwnOW8yhlnbH27oiPCwdZUeiZZh/utY3p/28I6EadR1bqRnI7QqsNSKrLVbuOFBiY0oBZSnUIi2NXoqmmagUwULSIsilvqGZlVioAJjjHZBBEBxR/bApn4MRTsRHgqHmTSM+/Vq7ua2MjnDaaG4Ep81B0daKGVHadwS8xI7mZtAFORu/FAA2ezjvHcyHMN+m0XSShKMx0bcGVBqmmkyy8Dy2J03d4+i910Vp4NUxPnNEvOOWyL4iHjX/QlQX5Ee1LsfjN8vx9C/luGP0jwX5d/EN4xf/v3ZOuklstRPdStgaGOjPdRgmnGnFZC04XFUWLLbF5OpGmy+p0uRBWzmjjFdw9+Puu/bAWQAcvBKl9hbOUYse1x4SBNfB8yvwJ0a+8k5hQUQJq6U62NvdHuBIoOTVT+zuL1U3IF12A7YPxJvdrGgSNr//78QbvhOX99NSHjfyCAAA</values>
+        <values>H4sIAAAAAAAA/+VV204bMRD9ldU+J6u9JCHJW0WEVImCBIgXCqtZezZY9dpb2wukUb6mD/0QfozZW4gAUZBQJdS8+YxnfM7JnORi7Qvuz/0R8jCaRROWREkSh2E8HUXZJMmimCeAGPkDX0GBdNMg04bT+QZkVQPrdZzv8THCeIgzzoajOEuGsyhKhnv5lI+iCcbhXh6cNH2bDXVyYUsJq/NuACHsWkhuUPnzi8uBX4Khtxwaf75+UnorWQkZSrp60rN9yt6tyvrMNasKVC4VPXjYdS66ivd1QRVqqulE4cDHO4eKIxHJQVoc+AUoDk6blT93piLAIPBjJVfbG9dCuVZoAXdW/KKXR2F9L0dSxjoTtse0M6iF8wU4OKXJzFVm65cWDG3rCcccKun2d7H2wnHphFZti4NM9t1aVoU6ah3xtwN2vo/KEgksa50181ZWfnqtb096kgdCNZZ0EqVmILcncM6IrHI1nbWPEhuPCyhLoZZpafSNaJqJShEsJR2CXOpbetOKpQqA1bwDchWCA8IXDXwORtQivtEYat4MfLuy+xKsfZRCHqY/q5pJK6yTkDYuNBakzSbUzcyI0n2hp26wI74ZdHHIxq9tGJs9LtTOzMdI3KXRdJKEozEJcgZUGqaabHPwfPmPG9zj6O3rojTw7jC8gWofhrNmBV6m3uXhGXa42+sdtYUuDeMPS8P0M6Whk/Hp4/C3EITxqz+zO5vU7L3dCYAVrgIG+nsVhglnWjFZCQ5X1oHDFkyubrX5kSpNrrTIGSXFwv2f+9/ag9oU4OCVKLW3rD126HHtIY3gOngepH/x5PuS+Qb/+mQeCJTcvmBoH0ssSKvDtDX4STS7onfeFbd/Vh+Wz2gSNp9PlNL/5j/r8gExdbsvxAkAAA==</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=d20d40de3bc15b90c0cdb10f23e45a72"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -527,7 +527,7 @@
         <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
         <attributes/>
         <comment/>
-        <compiled_snapshot/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
         <display_text/>
         <flow display_value="Oferta de Compra de Veículo">a90244de3b415b90c0cdb10f23e45ad8</flow>
         <generation_source/>
@@ -537,13 +537,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 02:59:51</sys_created_on>
         <sys_id>e8da409a3bc15b90c0cdb10f23e45aba</sys_id>
-        <sys_mod_count>2</sys_mod_count>
+        <sys_mod_count>7</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:02:09</sys_updated_on>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-11 05:46:05</sys_updated_on>
         <ui_id>ddf75b16-57dc-4013-864a-d95118505d9b</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+1Vy27bMBD8FUJnW9DDdmzfghoGemgMuG0uaSCsxJVDlCJVinLiGv73LvVwnKRNgyBoUaC67ZK7OzMcild7T3Bv7o2QB+EsnGRxGMdREETTUZhO4jSMeAyIoTfwFBRIOw1m2nCKtyBrl9jvo/yMjxHGQ5zxbDiK0ng4C8N4eJZP+SicYBSc5f66qTscqJKLqpSwu+waUCa7EZIbVN786nrglWBolkXjzfePluyuxERCipIKFzqrC1SWvV9Qj5fy6KvXPZHHxNwMinnXPREuSUsOTxgMPLyzqDjSuBxkhQOvAMXBarPz5tbUlDAIfKXk7rjjRijbMi3grhLfqf8ocPtyJGpZp8IxTDqFenG0yHBVWqFVm7GQyl45LetCXbQUnLaYQy3tibZ1Rf2wdJAdiBZh/vFG3677eUuhGnYdWqkzkMcIrDUirS1W7jhQYiNKAWUp1CYpjd6KppigFP5GUuDnUt/SzEpslA+Zw+2TQOAvKb9o0pdghCPxgdpQ8aEhn3yr3dyWRgc4aTg3hJPmoGhrlRlR2nNqvMUO5mHQGTkdP2eAbHZ/3ic97818l4TTSRyMxgTfGlBJkGgSycJT266aPOPI3umiNPBqG39yQNhFC+SlJB4U/4JUZ+QHuc7H4zfz8fQv+bhD9I8Z+Xf2DaJn/18nJ904tjqx7q02XxOlid6XOghi/nnJKizYxiljkWVa5WJTG+CaKWALzERFfFhjIJ+ds9bnDDY1GA6M3G/BKaQZ+YL4+E+vwJ8Y+co7hQUBJQwt1MGL1e0bLAVKXv1E7v5SdQOSbTfg+EC82c0KJ0Hz/X8n3vCduP4Bda3glvIIAAA=</values>
+        <values>H4sIAAAAAAAA/+VVXU/bMBT9K5af2ygfbWn7hqgqTWIgwcYLQ9GNfVOsOXbmOEBX9b/v5qOlAsRAQpPQ8ub75XNO7kmuN1xJPucjlGE0iyYiiZIkDsN4OoqySZJFsUwAMeIDbqBAqnQorJN0vgNdN4HNJs6P5BhhPMSZFMNRnCXDWRQlw6N8KkfRBOPwKA8u2r7tljqlqkoN66t+AEXErdLSoeHz65sBL8HRXR4dn2+epN4KVkOGmkovdmifovfrsjlLK+oCjU/VLnjady76DPuyoAw1NXCicMDxwaORSEBy0BUOeAFGgrduzefe1RRwCPLc6PW+4lYZ3xEt4KFSv+nmUdjU5UjMRC/C/pj2AnXhfAEeLmmy8LXb62WVwKrTRGIOtfYnh7Gu4Lz0ypquxUOmd91W14U56xTh+wEH76OuCASWDc8GeUcrv7y19xc7kEtlWkl6itoK0PsTeO9UVvsGzoajxlbjAspSmVVaOnun2maCUgQrTYcg1/ae7qzUygQgGtwBqQrBkuKLNnwFTjUkvtIYat4OeLWuTjRU1SMV0jD9VTdIOmI9hbRVoZUgbTehaRZOlf6YrrrDHvh20NshG7+2YWL2uFAHMx8t8ZBG00kSjsZEyDswaZhaks3D8+U/b+NMIjuxReng3WZ4A9SdGb61K/Ay9N4Pz2Knh73srEv0bhh/mBumn8kNPY1Pb4e/mSCMX/3MHmxSu/fVgQHurfuZGkuEf9RhmMjvS1ZhwVaNVh6ZsCZXq9qBtMwAW6BQFTFk7ZIF7Jh1bmGwqsFJYOQhD41mltF6EZ/guZH+xZXvc+Yb9Ns5c6lQy+oFQXe2xIK4ekw7gZ9Ys0+yqz65/1l9mD+jSdg+n8il/80/6+YPiQbAAcQJAAA=</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=e8da409a3bc15b90c0cdb10f23e45aba"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -551,7 +551,7 @@
         <action_type_parent display_value="Ask For Approval">bae0a1120b10030085c083eb37673a92</action_type_parent>
         <attributes/>
         <comment/>
-        <compiled_snapshot/>
+        <compiled_snapshot>f8f2e9920b10030085c083eb37673abd</compiled_snapshot>
         <display_text/>
         <flow display_value="Oferta de Compra de Veículo">a90244de3b415b90c0cdb10f23e45ad8</flow>
         <generation_source/>
@@ -561,13 +561,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:03:32</sys_created_on>
         <sys_id>f2ab001e3bc15b90c0cdb10f23e45af6</sys_id>
-        <sys_mod_count>3</sys_mod_count>
+        <sys_mod_count>8</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
-        <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:44</sys_updated_on>
+        <sys_updated_by>system</sys_updated_by>
+        <sys_updated_on>2026-12-11 05:46:05</sys_updated_on>
         <ui_id>ebe4bc8e-cb97-474b-ab1a-ce1c9098a8b6</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+1YzW7jNhB+FUGnFrBc6teyb0GDAFu0DZDN7iUJBJocJdzKpJeSkriGn6aHnvoUebEOJcp27KzXm7pNs9iLYQ45M9/MfENSvJi7grsjd5DmAQyHARn7hISEpDEjaQjjcJAMQsqI23MlnQCu1MCU5ji+pUVtBPN5kA94DDT2YMiZFwXj0Bv6fugN8pRHfgIBGeT9s0ZvsUBNLsppQWfvrQGUsBtRcA3SHV1c9dwp1eirAu2O5htT1WwKWUHHUKDisWL1BGTlvDlGG/vG0WmfdYFsBmZ84Jhb65kwQpwyeEjPhfsKJAf0ltOihJ47oZLTSumZO6p0jQINlJ/KYrZccSNk1QY6ofel+B3Nh4FZlwNGxmwSlsPMJqjLjRIMTqeVULKVVHRcdIlTRT2Rv7YRmNRCTuuiWkttXaI9mBrIBkSLMH97o+7OOn8nQjbBWbSFYrRYjmhVaTGuKyhNNaCAJicTOp0KeZ1NtboVjTJCmfSvCxz080Ldoc9SXMs+ZQZ3HxNE+ycoP27E76kWJohf0AwqL5rgs4+18duGYQFnTcxtwLiqZFpMqyO0eQsW4aJnKTxmO0vPVpVuza0YfJ/5aRKSKEbQlaYyI5nC1FR0m6unjdzh4PyoJlNNn83dc4PBaQrX2xv/I+XteCxxm2EmW9OWt/5u3lrJPsRNycsQ1yJ6Zcz9HGkhSsIYfwZ5SPzAJykkacqGhLI0SeIoXBUZ/SFiWmRYpBJtr+h71ExohzqGvCV9+PPhD2UoyhqKOuDcIiQkrcI/D3+xulDOF23afakmkDGqtVosnO/YDS1LMfpCG63WYvH9dlO9vgCe1/NvkY/yuuv3PUrfKR7Z2jtnXe0/SQq7B5SdK9v/wcH6309e6QZQi/ON3LSSnzer8+/sFMbdOyk+1vDGVD8JxsmQpNzjORl7URrGHmVAPEj8GGKesNgP//HuQvxdRwpPnyBSLqBYv911E9tduzbzvHY4Ma4eHYF74N1qiRML+FOB2IZohhuH4uGaIiXkhbri673PsZ1kgLWj8YOqtXyCu3dK/5ZJZULdYu+juUPxdw/InfJPLeZN+m6GsoO94Tf2/o/ZG8U7qQBP7FhMSS4MvvLR5c7MQnkGH4BV5ZGcvbuYz30aspgPYi8I/NyL4mDgjRPwPT/BW0syHkYxJ328St2B7msosQaZzVXZr7Nrk+gKC6EyKCvK8VJ09dSt7D/z/Lz+W92K6qJp430Tv3wBsHo7C2E7cHXTskq2C6NDPQi8XBN+nV9WbCcP8uGq7rzGdNBq/UVgfum2IC/d0aUrlYRLt3fpmlWZIUQjxhUIbjnRyOaLdlxratX9teFKl9NZ2aws2Q1wpFQjfSRpeW7lh3w2e2sdOMeI+odzsXZ+fT5ny7e3utV/Mo3dR0gXSZs3sX56xQc7vaJvbbPxmZEtr+Z4WOEG9OxeuvobVV0pxh8WAAA=</values>
+        <values>H4sIAAAAAAAA/+1YwW7jNhD9FUGnFrBcSrJk2bcgRoAt2g2QZPcSBwJFjhJuZdJLSUlcw1/TQ0/9ivxYRxJlO3bi2oW3QJq9GOYMh3ozfG9I6XpuC24P7X6UejAYeCRxCfEJiQJGIh8Svx/2fcqI3bElnQDO1MCU5ji+p1lZGeZzL+3zAGjgwIAzp+clvjNwXd/ppxHvuSF4pJ92L+q4xQIjucinGZ19Ngughd2JjGuQ9vD6pmNPqcZnFaDt4XzDtS/YjCaQ4dSLFu0m+mI2rcZcsXICsohFa/zFRI6Mx/owQg8GVXBIx4bHAiQHxJHSLIeOPaGS00LpmT0sdIkGDZSfy2y2nHEnZNHkOaGPufgdH+x71bwUMDFmarAcxqY+jTkd0YJe4sqsKPWyXEowyJuScEhpmRWn67Zmwvm0EEo2IQVNsjZaZeVEfmwKYi8XWNuOMkcQMK3yrJA3aaWXd+rhogV5JmRdEZNiphjNliNaFFokZVHBmduQQV3iCZ1OhbyNp1rdizoYoUy6txkOummmHvCZubiVXcoq3F2sKu2eoX1Umz9TLaokfsVlMHjRsfNZfprRPF+lgjWMv5YVkiYxk0JcV6EpQRXHtJgWJ/iUezCYFx0jhITt5BZbUalZbqWDx9iNQp/0Akyj0FTGJFZYrIJuM/68tlscrFM1mWp6sAL2QNkq4MrA3EBt+F8P49r3nP51mPWxcRj2u7vZbywr+je8eYH9EXlD7DdpvXn6/xPzoRf6Af70U5+4nksiCKOIDQhlURgGPX/FIUSAOdAsxq3Oce2VBk5qh7aoVSkgp09/Pv2hKp6zmucWWPcICZmv8M/TX6zMlHXQ+dGVagIxo1qrxcL6gd1h/mJ44BpN1GLx47Yy314ChzWOPTa5bRwnZpeti3aXX91+00xypL283Wgkl63RNBHvwCby+hnqhu+pjZTiaqPKjWWrzt+m31SP+yTF1xI+VDwKvSQckIg7PCWJ04v8wKEMiAOhG0DAQxa4/jfoUcTdde7x6AWSpgKy9etq69jW/prnMFHtgWpLVGcG1mtwjaTq4Uvncx2/cT4fT1oRIW9JW+/pgsp2kg3WjukvqtTyBQU8KP1bLFWV/JYGnvkOU8EewFoV/Nwg2xTBJuB/owH/uwb+/xroBTuptva6s+yrTEkuKsT5s+tq5YX8Ar4AK/ITOft0PZ+71GcB7weO57mp0wu8vpOE4DpuiPewMBn0Ak66eDl8AN3VkOOuxKZ6ebeMb6vSF7g1Koa8oByveTcv3TP/sycfpuI9Srv8tlJmdZvYWWqj4dWd0QSt63h10zROo+Xesb62vDEpv5c3TraTa+lgxS1eYoFosf65ZT62G9hjezi2pZIwtjtju5oVV+SqzTgDwS0dtW2+aMalpibcXRuuYjmd5fXMnN0BR2bW1meWuJaCsR/jy+YeFWnVNyrBGjUl2S5S+0LW4myqIrZO0EszoV7ppyuxfpIGRztJe9/Fd4zXr3j5goLHJPa+Iyry5m+/BjSICBgAAA==</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=f2ab001e3bc15b90c0cdb10f23e45af6"/>
     <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=a90244de3b415b90c0cdb10f23e45ad8^sys_idNOT IN2dc3c81e3b815b90c0cdb10f23e45aef,9eb7c0163bc15b90c0cdb10f23e45add,c4ecc89e3bc15b90c0cdb10f23e45a89"/>
@@ -659,10 +659,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:09:21</sys_created_on>
         <sys_id>000dcc9e3bc15b90c0cdb10f23e45a89</sys_id>
-        <sys_mod_count>4</sys_mod_count>
+        <sys_mod_count>10</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:44</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:25</sys_updated_on>
         <ui_id>0c30a6b3-27ec-45e6-99fd-265a0b1c6ecd</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
@@ -686,10 +686,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:06:10</sys_created_on>
         <sys_id>114c485e3bc15b90c0cdb10f23e45a2c</sys_id>
-        <sys_mod_count>8</sys_mod_count>
+        <sys_mod_count>14</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:44</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:25</sys_updated_on>
         <ui_id>265d7571-6ac5-47da-bbd8-fbc766943636</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1UTW/bMAz9K4XPjuGPJE1yGYoOHQZsK7AWvWyFQcl0ok2WPElOmgX576P8kQZrug5Dj7tZjxT5HvXoXaAbVzfO3uoLa8VSBYsv92EglMfoexcoqDBYBFyrQjihVd4CYbAG2fjAOzSoHJ4ZrI1e6+YNxQphawnbuz+k8JWQBcFdvxoMVXVogsXut5Db1phLYCip0o0zQi3puijoVMZQJnOe8CydZmkcp7NxwqYZS9IiA4SM8oaLlwP9sw8tEj6ry/cj3A6dtCk8rSQOA3xwqAqk1iVIi2FQgSrAabM9IAahuFbyEVgJ5ahc4JMfrPhJtdPJxCeWfiocu+DhmPez62C+0oLjde0JdogDJvs7XMumUp86HX7qWEIj3TB1QhpL9bD2pD2LnlJ5s9Kbz0PDK6FagX1Qag7ycAJHY2CNQ+sfBiVWVCivoK5pOLl/TdFeJi5VtJR0iEqpN9TUeykC7olHNCOIrgh/28J3YIRX8ZHK0OWOJgMreN76jso5QxL27VjyH40n1AnspeTdNCjBciNqd0F91tiz3odPTXvk190OGY4Zn+GIs/n5aHw+ZiNgCYw4Jnwez2cwY9OIuJE6kLl14HC//9rEcUau/IbckQOeePy1yr7GXsxhUk6SeHJ6L8bTU3txYiOeX4b0hWXwz/eXuxDH8f9lOF4GYfPO1L22tvk/78K9N37XwXa+KZALS0RuPfZ++M/7wJYMIPgxtNHmu5fwiO1/AbBFE4kxBgAA</values>
@@ -713,10 +713,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 02:31:05</sys_created_on>
         <sys_id>1734885e3b815b90c0cdb10f23e45ad6</sys_id>
-        <sys_mod_count>8</sys_mod_count>
+        <sys_mod_count>14</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:43</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:25</sys_updated_on>
         <ui_id>600ca3a2-2eb1-46bd-9490-51064c0e2cff</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
@@ -740,10 +740,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 02:46:44</sys_created_on>
         <sys_id>20d7c4163bc15b90c0cdb10f23e45a52</sys_id>
-        <sys_mod_count>6</sys_mod_count>
+        <sys_mod_count>12</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:44</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:25</sys_updated_on>
         <ui_id>65dabdc5-b9cf-40a5-ac07-e57134526281</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
@@ -767,10 +767,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:01:37</sys_created_on>
         <sys_id>223b40da3bc15b90c0cdb10f23e45a7a</sys_id>
-        <sys_mod_count>5</sys_mod_count>
+        <sys_mod_count>11</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:44</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:25</sys_updated_on>
         <ui_id>3c95c16d-4619-4b99-93e7-2991eb8802b6</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
@@ -794,10 +794,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 02:32:56</sys_created_on>
         <sys_id>56a4849e3b815b90c0cdb10f23e45ac0</sys_id>
-        <sys_mod_count>12</sys_mod_count>
+        <sys_mod_count>18</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:43</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:25</sys_updated_on>
         <ui_id>03cc7726-e95d-4997-a234-6d74353a4d46</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1V2W7TQBT9lcjPjuUlTpq8oApUCQkoaqu+QGVdz1wnI8YeMzNOmkb5GL6FH+OOlzTQVCyCN948527nLkfeeaqxdWPNjTo3Riwrb/HhzvdE5TD63nkVlOgtPKYqLqxQVdYCvrcG2TjDe61qLdB+/aKFGhX4MCJXq6EmXBkLL8iXC1NL2N7+RghbCck19nxq0FTVovYWux9MdltjJiFHSZmvrRbVksIFp1cRQhHNWcSSeJrEYRifTaJ8muRRzBNASMhvCHw5tDd60yL+s327eoSboZLS3NGKQt/De4sVRypdgDToeyVUHKzS2wOiEfhlJR+BlagspfOc870RD5Q7TlPnWCD1yLAzHp5ZP8sOZislGF7WjmCHWMhlH8OUbMrqXdeH2wIW0Eg7bIGQxlA+rB1px6KnVFyv1OZqKHghqrbB3igVA3l4gaUx5I1F4xaDEktKlJVQ1zScjPa5Fm0wcSmDpaRHUEi1oaLu1gJgjnhAM4LggvBXLXwLWrgu3lIaCu5o5mAEy9q7pHRWUwv7dizZ58YR6hrsW8m6aZCDYVrU9pzqrLFnvfefHvXRPe92cTHjKUI6xjln40mcJ+N5FCXjWXHGJ9EU43BWBFfIaPMBRyYMqGzdLl7p/f5jE4YJ//6gn0rgH1X5G6qZQ1qkUZieVs1keko1J/TyvFTin0jFLfcXlRKG4X+pHEtFmKw7+b63tvgfK+XOyaKrYLq7aS+RiNw47PXwl3CGLR2AYMfQRulProVHbP8N6duRWW8GAAA=</values>
@@ -821,10 +821,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 02:28:21</sys_created_on>
         <sys_id>9393441e3b815b90c0cdb10f23e45ac6</sys_id>
-        <sys_mod_count>11</sys_mod_count>
+        <sys_mod_count>17</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:43</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:25</sys_updated_on>
         <ui_id>42617b2e-a36d-4721-a546-fb93a5352019</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1Vy27bMBD8lUBnWdDDsmNfiqBFgAJtUyRBLm0grMiVTZQmVZKy4xr+mH5Lf6xLPRyjcZCiyLE3cXa5O7PcgXaBblzdOHurL6wVCxXMv9yHgVAeo+9doGCFwTxgWnHhhFZFC4TBGmTjA5+Nro1A9+unEfrMIGusbt5QAhe2lrC9eymPLYXkBvvONRiq79AE890fIbetsZBQoqRyN84ItaDrgtOpiqFKZixhWTrJ0jhOz8dJOcnKJOUZIGSUN1x8Owg5+9Ai4bMKfT/C7dBJG+5pJXEY4INDxZFaVyAthsEKFAenzfaAGAR+peQjsBTKUbnAJz9Y8YNqp3nuEyskjQy74OFY9APsYLbUguFV7Ql2iINS9neYls1Kfep0+NFjBY10w+gJaSzVw9qT9ix6StXNUm+uh4aXQrUC+6DUDOThBI7GUDYOrX8YlLiiQsUK6pqGU9RGr0V7mbisooWkQ1RJvaGmfqsiYJ54RDOC6JLwdy18B0Z4FR+pDF3uaJZgBSvaDaRyzpCEfTuW4nvjCXUCeylFNw1KsMyI2l1QnzX2rPfh0/U92tzdLq2mPEfIRzjjbDROy2w0S5JsNK3O+TiZYBpPq+gaGb18xJEJC7pYtw+vzX7/tYnjjLebDObpwr92+dfwyQzyKk/i/LRPxpNTPjnhkOfNkb5gDv+cf+mNOI7/m+PYHMIW3ZL32trm/+yNe2+EroPt9qZdQSJy67H3wx/AB7a0AIIdQxttvnkJj9j+N2kAlWpLBgAA</values>
@@ -848,10 +848,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 02:55:41</sys_created_on>
         <sys_id>bfd9045a3b815b90c0cdb10f23e45a45</sys_id>
-        <sys_mod_count>7</sys_mod_count>
+        <sys_mod_count>14</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:44</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:25</sys_updated_on>
         <ui_id>1a3c5d75-221f-4527-b6e1-164166b945d0</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+WYW1PrNhCA/4rrZwiylcQJL2fogXTOTFvmXF9ajkeW1kRTxXYlmUCZ/PeufElMLpTkpO3QPhHvSqu9fNo1fvTz0halNZ/yC2Pkbeaf/3Jz4svMyfD3o5+xGfjnvgAujcyzWLEElH/i3zFVOsX7kinvFjRkFjyRe2Aswz+s0Pkde4MLhTSFYg9fXrqeT6USqK49KZhGByxo//xxTWUfCmjcOfc/Wi2zW9wuBT6FYshCziKShDSghIwJwcdkTKNhRFma4rp242UTmPdjE9iugN1xKDftQbkWzqvBiQ/3FjIBeHDKlIETf8YywWyuH5YSDUxcZ2olmMrMojXfLb438g80HQ4GbmHqcsOhVi4f4yaNtZhPc8nhurDoYC2xLFHNHp6rcpb9XIfhCgApK5VtC4CS0qA9KJzTzovGpfTjNJ9/aA+cyKyKr1GqnDO1fGIWs5CUFowrCyiYoaF4xooCcxO7UspqM/oy690qfOilKp/joY6xHuPO8R7miPUmKL+sxF+Yli6Kn9AMbl5U0ce/l+7cOo7G47gOGhcYrmVhL9DcHTTOLU42ma2Ts2JWEBrRiAxp0g8GyZhwwkUSkDSk0B+wJNik9ocVsFc1sEWuvc+Tg3ld5rlFlo0ZSXiYbEeWD7ch+6mJa1e8DbK6c1ZDbUCex9bq8oXU0vAptObBxK0jOwDe8P//gDOm/g60xr1xqV0Vz7J8ftZmqrYE+myaz+BNbfDXkhAqZGZAW9zOhIhlFmcwj+cYTD5HG65MqAIh7S6dwSzEuHdNYoBpPl0TalDMgoiVNLZVPb2GrLpqtWdO/dWVmytmTOwg/K7WdBnAH8qyr1fvD7nBcA+8tDVJ7eVNpTauOBbd37inE6f02rM9O2XWq5ZiaQ+9qm8rOtt7OuLDIR2xdPs9pd3RctXxfktAze3krfn2ah5vovTJfgOlnvit+8/ncns5mhiIq+Gy1ZWZx5RaWjIdUx1DusxiXNZJxOJmedvfHte/4Bj+hc6/tdZF9+pdayjXyst9iH4Vre/bJznLzBz0xhx/0mdmmDuJLczg383G8NzSw9pCNby8qrZNa+jzRCTpuM/pYBRiawhH/SDBl4wgFJRB0h3hF1VA6wN8LcymQVSPVXvtzu+/GOB7dInRnl3ivz6n7xASl3EcqKkra3X4ESCeMhMnmmVrDYpswlqfeDCYOJfPJo2JCswoDdNBOg4iSkJCAsKTFPhYhLSfDlk0Tjpgfjbgfb9ycrvrDZhJnitg2d9D5b6z6zAqg519t3kvOi6z3w6RzLgq8R0yt1PQc2ngnyWJ9ocJJYwS7Gubbz8D6JD0rvbUu+54+kwQu5gKXx1Tr6XTHQrjjSOutmRqaNrBWo2zd6tvRzUyw1FEkZsd/2yzFRZlXKYdnB8fwzQSA2CDUxgLftoPE3o6DgJ6GqUj0Q+GEJIo7X0Ajqj0ynSx2OT/IBuHfXN6QZzLJjvZCHrH16XX11H/Jfqffvuoyb/sYnk8+MUDlk7yJecomuf6N3f/VrLFn6jTtdBaFQAA</values>
@@ -875,10 +875,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 02:58:55</sys_created_on>
         <sys_id>c39a005a3bc15b90c0cdb10f23e45af9</sys_id>
-        <sys_mod_count>8</sys_mod_count>
+        <sys_mod_count>14</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:44</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:25</sys_updated_on>
         <ui_id>4e60a1a2-9bb1-4023-b3fd-c05f86f6ff12</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1VUWvbMBD+K8XPibGd2F3zMsq2QmFdx9IVxijiLJ0TMVnyJDlpFvLfe7KdtqwJG2N721vuu9N9353vI9vItL5pvbsx587JhY5mX+9GkdQBo9/bSEON0SziRgvppdGsA0bRClQbEp8vThzWJwu0qD2+poyQrlGwuT1awJdSCYp6rgYsdfRoo9n2p5TfNMgUlKioz9xbqRf0XAqKqgSq9IynfJIVkyxJslfTtCwmZZqJCSBMqG7/8M1e+sn7DhkdnSnwEe72TMaKICtNRhHee9QCiboC5XAU1aAFeGM3j4hFENdaPQFLqT21i0LxvZM/qHeW56GwCsvg2CcfQzZsrof50kiO100Q2CMeSjW84Ua1tf7QzxF2jhW0yu93TkjrqB82QXRQMUiq5kuz/rQnvJC6G3BIKsNBPUbgaQ1l69GFD4MKa2rEamgaWg5rrFnJ7jFpqeOFoiCulFkTabijGHgQHtOOIL4g/G0H34KVYYorakOPe5klOMlZd3PUzlsaYdethX1vg6B+wGEU1m+DChy3svHnxLPCQfVu9PJgn93qdpvChOfiNB9nWVqNp3l2Oi4LTMdpMU2Lojyb5iKJQbs12tiio5WyYXIXt2y4YSYMQ+dBmN3ucv7u6uPNl5dn/0+5/oaDziCv8jTJDztoWhxy0AHvHLdN9gvbhA/9m65JkuS/bZ7bRjrWn/8wW0f+x665CxbpGVx/NwK5dCTkJmCX+3+DkNjQAUj+HFob+y2M8ITtHgCwe/DxVwYAAA==</values>
@@ -902,10 +902,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 02:45:22</sys_created_on>
         <sys_id>e4874cd23bc15b90c0cdb10f23e45a1f</sys_id>
-        <sys_mod_count>10</sys_mod_count>
+        <sys_mod_count>16</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:44</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:25</sys_updated_on>
         <ui_id>629ecbd5-1247-4e29-9e24-1829067024c8</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1Vy27bMBD8FUNn2aBkW7F8KYIUAQq0DdAEubSBsCJXNltKVEnKjmv437vUwzEaB30gx97E4T5mlrPQPtCNqxtn7/SltXJVBcvPD2EgK4/R9z6ooMRgGXBdCemkrrIWCIMNqMZfXOmyNiC0GRnkjdXNCEYU7AzURtfaOnhD0ULaWsHu/q+S+FoqYbDnVIOhzg5NsNz/cuV2NWYKclRU+9YZWa0oXQo6FQyKKOURn8bJNGYsXsyiPJnmUSymgDCluCHxapA4et8i4YvafT/C7dBJG+FpRSwM8NFhJZBaF6AshkEJlQCnze6IGARxU6knYC0rR+UCH/xo5Q+qHc/nPrBA0sixuzwes36aHczXWnK8qT3BDnGQqz6Ha9WU1cdOh38HLKBRbngHQhpL9bD2pD2LnlJxu9bbT0PDa1m1AvtLpTmo4wkcjSFvHFr/MKiwpEJZCXVNw8noPTeyTSYu5WSl6DAplN5SU++3CXBPfEIzgsk14W9b+B6M9Co+UBlK7mjmYCXPWm9SOWdIwqEdS/a98YQ6gb2UrJsGBVhuZO0uqc8Ge9aH8LmxTzy93y8uWCogScYpm6Xj2WKWj9MoF+MoTQUuWBxfQDIhbqQOVEZ+dXg4fGkYm5IrvyJ35IBnrn+tsq+xFynMi3nE5uf3Ypac24szG/HyMsS/WQb/fH+4C4yx/8twugzSZp2pe21t83/ehQdv/K6D7XwjkEtLRO489m74F/iLHRlA8lNoq803L+EJO/wEK8LmnlUGAAA=</values>
@@ -1079,7 +1079,7 @@
         <description>Conduz a oferta: decisão do proprietário, contraproposta, aprovação do gerente do estado</description>
         <flow_priority>MEDIUM</flow_priority>
         <internal_name>oferta_de_compra_de_veculo</internal_name>
-        <label_cache>[{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.info_carro","label":"3 - Look Up Record➛Oferta de Compra Record➛Dados do carro","reference":"","reference_display":"Dados do carro","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"info_carro","usedInstances":{"72d9a192-b0d0-4fed-a8ce-de865f1bfef1":[null]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.number","label":"3 - Look Up Record➛Oferta de Compra Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"number","usedInstances":{"72d9a192-b0d0-4fed-a8ce-de865f1bfef1":["ah_subject",null]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.vendedor.email","label":"3 - Look Up Record➛Oferta de Compra Record➛Vendedor➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"72d9a192-b0d0-4fed-a8ce-de865f1bfef1":["ah_cc"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.comprador.email","label":"3 - Look Up Record➛Oferta de Compra Record➛Comprador➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"72d9a192-b0d0-4fed-a8ce-de865f1bfef1":["ah_to"]}},{"name":"ebe4bc8e-cb97-474b-ab1a-ce1c9098a8b6.approval_state","label":"19 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"265d7571-6ac5-47da-bbd8-fbc766943636":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.chassi","label":"3 - Look Up Record➛Oferta de Compra Record➛Chassi","reference":"","reference_display":"Chassi","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"chassi","usedInstances":{"ebe4bc8e-cb97-474b-ab1a-ce1c9098a8b6":["approval_reason"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.nome_carro","label":"3 - Look Up Record➛Oferta de Compra Record➛Nome do carro","reference":"","reference_display":"Nome do carro","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"nome_carro","usedInstances":{"ebe4bc8e-cb97-474b-ab1a-ce1c9098a8b6":["approval_reason"]}},{"name":"8709da66-9049-484b-91bd-199de80227a6.approval_state","label":"9 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"629ecbd5-1247-4e29-9e24-1829067024c8":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record","label":"3 - Look Up Record➛Oferta de Compra Record","reference":"x_1863045_detran_0_oferta","reference_display":"Oferta de Compra","type":"reference","base_type":"reference","usedInstances":{"197b6f1a-746d-4561-bc93-a33c9530a47a":["oferta"],"d4fba822-39ad-4318-afa6-71eb5c2b5f26":["record"],"8709da66-9049-484b-91bd-199de80227a6":["record"],"5ac38a92-f98e-4b7f-9fc9-7d56fadd75d1":["oferta"],"e48ce409-bcdc-411f-a752-16b6aa8e6f76":["record"],"ddf75b16-57dc-4013-864a-d95118505d9b":["record"],"5a37471c-5bf8-4642-b9e5-eeafc4c45752":["record"],"ebe4bc8e-cb97-474b-ab1a-ce1c9098a8b6":["record"],"ccaaf4f0-205a-4d30-81d7-6241194e8612":["oferta"],"e1e336ef-c9e9-4a03-b88e-6f1b40a908f5":["record"],"72d9a192-b0d0-4fed-a8ce-de865f1bfef1":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.decisao_vendedor","label":"3 - Look Up Record➛Oferta de Compra Record➛Decisão do proprietário","reference":"","reference_display":"Decisão do proprietário","type":"choice","base_type":"choice","parent_table_name":"x_1863045_detran_0_oferta","column_name":"decisao_vendedor","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"image":"","rawLabel":"-- None --","missing":false,"reference":false,"value":""},{"parameters":{"name":"x_1863045_detran_0_oferta","dependent_values":[""],"dependent_values_map":{"":"Aceitar a oferta"}},"sequence":0.0,"label":"Aceitar a oferta","used":false,"selected":false,"image":"","rawLabel":"Aceitar a oferta","missing":false,"reference":false,"value":"aceitar"},{"parameters":{"name":"x_1863045_detran_0_oferta","dependent_values":[""],"dependent_values_map":{"":"Recusar a oferta"}},"sequence":1.0,"label":"Recusar a oferta","used":false,"selected":false,"image":"","rawLabel":"Recusar a oferta","missing":false,"reference":false,"value":"recusar"},{"parameters":{"name":"x_1863045_detran_0_oferta","dependent_values":[""],"dependent_values_map":{"":"Fazer contraproposta"}},"sequence":2.0,"label":"Fazer contraproposta","used":false,"selected":false,"image":"","rawLabel":"Fazer contraproposta","missing":false,"reference":false,"value":"contraproposta"}],"usedInstances":{"42617b2e-a36d-4721-a546-fb93a5352019":["condition"],"03cc7726-e95d-4997-a234-6d74353a4d46":["condition"]}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Oferta de Compra Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1863045_detran_0_oferta","column_name":"sys_id","usedInstances":{"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f":[null,"conditions"]}},{"name":"undefined","label":" - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email","usedInstances":{"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f":[null]},"attributes":{}},{"name":"Created_1.current.valor_oferta","label":"Trigger - Record Created➛Oferta de Compra Record➛Valor da oferta","reference":"","reference_display":"Valor da oferta","type":"currency","base_type":"currency","parent_table_name":"x_1863045_detran_0_oferta","column_name":"valor_oferta","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":[null]}},{"name":"Created_1.current.comprador","label":"Trigger - Record Created➛Oferta de Compra Record➛Comprador","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1863045_detran_0_oferta","column_name":"comprador","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":[null]}},{"name":"Created_1.current.info_carro","label":"Trigger - Record Created➛Oferta de Compra Record➛Dados do carro","reference":"","reference_display":"Dados do carro","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"info_carro","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":[null]}},{"name":"Created_1.current.number","label":"Trigger - Record Created➛Oferta de Compra Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"number","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":["ah_subject",null]}},{"name":"Created_1.current.vendedor.email","label":"Trigger - Record Created➛Oferta de Compra Record➛Vendedor➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":["ah_to"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Oferta de Compra Record","reference":"x_1863045_detran_0_oferta","reference_display":"Oferta de Compra","type":"reference","base_type":"reference","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":["record"],"9c397ac8-481a-433c-aa0d-f1d9f613f1ed":["record"]},"attributes":{}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.valor_contraproposta","label":"3 - Look Up Record➛Oferta de Compra Record➛Valor da contraproposta","reference":"","reference_display":"Valor da contraproposta","type":"currency","base_type":"currency","parent_table_name":"x_1863045_detran_0_oferta","column_name":"valor_contraproposta","usedInstances":{"d4fba822-39ad-4318-afa6-71eb5c2b5f26":["work_notes"],"8709da66-9049-484b-91bd-199de80227a6":["approval_reason"],"e48ce409-bcdc-411f-a752-16b6aa8e6f76":["valor_oferta","work_notes"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.comprador","label":"3 - Look Up Record➛Oferta de Compra Record➛Comprador","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1863045_detran_0_oferta","column_name":"comprador","usedInstances":{"8709da66-9049-484b-91bd-199de80227a6":["approval_conditions"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.uf","label":"3 - Look Up Record➛Oferta de Compra Record➛UF","reference":"","reference_display":"UF","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"uf","usedInstances":{"1a3c5d75-221f-4527-b6e1-164166b945d0":["u_uf"]}},{"name":"1a3c5d75-221f-4527-b6e1-164166b945d0.answer.result_elements.u_gerente_do_estado","label":"14➛sys_decision_multi_result Record➛Result elements➛Gerente do estado","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"var__m_sys_decision_multi_result_element_d03737063b415b90c0cdb10f23e45ab1","column_name":"u_gerente_do_estado","usedInstances":{"4e60a1a2-9bb1-4023-b3fd-c05f86f6ff12":["condition"],"5a37471c-5bf8-4642-b9e5-eeafc4c45752":["gerente_estado"],"ebe4bc8e-cb97-474b-ab1a-ce1c9098a8b6":["approval_conditions"]}}]</label_cache>
+        <label_cache>[{"name":"1a3c5d75-221f-4527-b6e1-164166b945d0.answer.result_elements.u_gerente_do_estado","label":"14➛sys_decision_multi_result Record➛Result elements➛Gerente do estado","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"var__m_sys_decision_multi_result_element_d03737063b415b90c0cdb10f23e45ab1","column_name":"u_gerente_do_estado","usedInstances":{"4e60a1a2-9bb1-4023-b3fd-c05f86f6ff12":["condition"],"5a37471c-5bf8-4642-b9e5-eeafc4c45752":["gerente_estado"],"ebe4bc8e-cb97-474b-ab1a-ce1c9098a8b6":["approval_conditions"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.uf","label":"3 - Look Up Record➛Oferta de Compra Record➛UF","reference":"","reference_display":"UF","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"uf","usedInstances":{"1a3c5d75-221f-4527-b6e1-164166b945d0":["u_uf"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.comprador","label":"3 - Look Up Record➛Oferta de Compra Record➛Comprador","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1863045_detran_0_oferta","column_name":"comprador","usedInstances":{"8709da66-9049-484b-91bd-199de80227a6":["approval_conditions"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.valor_contraproposta","label":"3 - Look Up Record➛Oferta de Compra Record➛Valor da contraproposta","reference":"","reference_display":"Valor da contraproposta","type":"currency","base_type":"currency","parent_table_name":"x_1863045_detran_0_oferta","column_name":"valor_contraproposta","usedInstances":{"d4fba822-39ad-4318-afa6-71eb5c2b5f26":["work_notes"],"8709da66-9049-484b-91bd-199de80227a6":["approval_reason"],"e48ce409-bcdc-411f-a752-16b6aa8e6f76":["valor_oferta","work_notes"]}},{"name":"Created_1.current","label":"Trigger - Record Created➛Oferta de Compra Record","reference":"x_1863045_detran_0_oferta","reference_display":"Oferta de Compra","type":"reference","base_type":"reference","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":["record"],"9c397ac8-481a-433c-aa0d-f1d9f613f1ed":["record"]},"attributes":{}},{"name":"Created_1.current.vendedor.email","label":"Trigger - Record Created➛Oferta de Compra Record➛Vendedor➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":["ah_to"]}},{"name":"Created_1.current.number","label":"Trigger - Record Created➛Oferta de Compra Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"number","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":["ah_subject",null]}},{"name":"Created_1.current.info_carro","label":"Trigger - Record Created➛Oferta de Compra Record➛Dados do carro","reference":"","reference_display":"Dados do carro","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"info_carro","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":[null]}},{"name":"Created_1.current.comprador","label":"Trigger - Record Created➛Oferta de Compra Record➛Comprador","reference":"sys_user","reference_display":"User","type":"reference","base_type":"reference","parent_table_name":"x_1863045_detran_0_oferta","column_name":"comprador","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":[null]}},{"name":"Created_1.current.valor_oferta","label":"Trigger - Record Created➛Oferta de Compra Record➛Valor da oferta","reference":"","reference_display":"Valor da oferta","type":"currency","base_type":"currency","parent_table_name":"x_1863045_detran_0_oferta","column_name":"valor_oferta","usedInstances":{"87dea0d9-adcd-4467-bf47-c59af2da4be7":[null]}},{"name":"undefined","label":" - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email - Send Email","usedInstances":{"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f":[null]},"attributes":{}},{"name":"Created_1.current.sys_id","label":"Trigger - Record Created➛Oferta de Compra Record➛Sys ID","reference":"","reference_display":"Sys ID","type":"GUID","base_type":"GUID","parent_table_name":"x_1863045_detran_0_oferta","column_name":"sys_id","usedInstances":{"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f":[null,"conditions"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.decisao_vendedor","label":"3 - Look Up Record➛Oferta de Compra Record➛Decisão do proprietário","reference":"","reference_display":"Decisão do proprietário","type":"choice","base_type":"choice","parent_table_name":"x_1863045_detran_0_oferta","column_name":"decisao_vendedor","choices":[{"label":"-- None --","sequence":-1.0,"used":false,"selected":false,"image":"","rawLabel":"-- None --","missing":false,"reference":false,"value":""},{"parameters":{"name":"x_1863045_detran_0_oferta","dependent_values":[""],"dependent_values_map":{"":"Aceitar a oferta"}},"sequence":0.0,"label":"Aceitar a oferta","used":false,"selected":false,"image":"","rawLabel":"Aceitar a oferta","missing":false,"reference":false,"value":"aceitar"},{"parameters":{"name":"x_1863045_detran_0_oferta","dependent_values":[""],"dependent_values_map":{"":"Recusar a oferta"}},"sequence":1.0,"label":"Recusar a oferta","used":false,"selected":false,"image":"","rawLabel":"Recusar a oferta","missing":false,"reference":false,"value":"recusar"},{"parameters":{"name":"x_1863045_detran_0_oferta","dependent_values":[""],"dependent_values_map":{"":"Fazer contraproposta"}},"sequence":2.0,"label":"Fazer contraproposta","used":false,"selected":false,"image":"","rawLabel":"Fazer contraproposta","missing":false,"reference":false,"value":"contraproposta"}],"usedInstances":{"42617b2e-a36d-4721-a546-fb93a5352019":["condition"],"03cc7726-e95d-4997-a234-6d74353a4d46":["condition"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record","label":"3 - Look Up Record➛Oferta de Compra Record","reference":"x_1863045_detran_0_oferta","reference_display":"Oferta de Compra","type":"reference","base_type":"reference","usedInstances":{"197b6f1a-746d-4561-bc93-a33c9530a47a":["oferta"],"d4fba822-39ad-4318-afa6-71eb5c2b5f26":["record"],"8709da66-9049-484b-91bd-199de80227a6":["record"],"5ac38a92-f98e-4b7f-9fc9-7d56fadd75d1":["oferta"],"e48ce409-bcdc-411f-a752-16b6aa8e6f76":["record"],"ddf75b16-57dc-4013-864a-d95118505d9b":["record"],"5a37471c-5bf8-4642-b9e5-eeafc4c45752":["record"],"ebe4bc8e-cb97-474b-ab1a-ce1c9098a8b6":["record"],"ccaaf4f0-205a-4d30-81d7-6241194e8612":["oferta"],"e1e336ef-c9e9-4a03-b88e-6f1b40a908f5":["record"],"72d9a192-b0d0-4fed-a8ce-de865f1bfef1":["record"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"8709da66-9049-484b-91bd-199de80227a6.approval_state","label":"9 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"629ecbd5-1247-4e29-9e24-1829067024c8":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.nome_carro","label":"3 - Look Up Record➛Oferta de Compra Record➛Nome do carro","reference":"","reference_display":"Nome do carro","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"nome_carro","usedInstances":{"ebe4bc8e-cb97-474b-ab1a-ce1c9098a8b6":["approval_reason"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.chassi","label":"3 - Look Up Record➛Oferta de Compra Record➛Chassi","reference":"","reference_display":"Chassi","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"chassi","usedInstances":{"ebe4bc8e-cb97-474b-ab1a-ce1c9098a8b6":["approval_reason"]}},{"name":"ebe4bc8e-cb97-474b-ab1a-ce1c9098a8b6.approval_state","label":"19 - Ask For Approval➛Approval State","reference_display":"Approval State","type":"choice","base_type":"choice","choices":[{"label":"-- None --","value":"","order":0.0},{"label":"Not Yet Requested","value":"not requested","order":1.0},{"label":"Requested","value":"requested","order":2.0},{"label":"Approved","value":"approved","order":3.0},{"label":"Rejected","value":"rejected","order":4.0},{"label":"Cancelled","value":"cancelled","order":5.0},{"label":"No Longer Required","value":"not_required","order":6.0},{"label":"Skipped","value":"skipped","order":7.0}],"usedInstances":{"265d7571-6ac5-47da-bbd8-fbc766943636":["condition"]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper"}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.comprador.email","label":"3 - Look Up Record➛Oferta de Compra Record➛Comprador➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"72d9a192-b0d0-4fed-a8ce-de865f1bfef1":["ah_to"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.vendedor.email","label":"3 - Look Up Record➛Oferta de Compra Record➛Vendedor➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"72d9a192-b0d0-4fed-a8ce-de865f1bfef1":["ah_cc"]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.number","label":"3 - Look Up Record➛Oferta de Compra Record➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"number","usedInstances":{"72d9a192-b0d0-4fed-a8ce-de865f1bfef1":["ah_subject",null]}},{"name":"2f7d5ea5-e9dc-42b3-9113-7f8d416e207f.Record.info_carro","label":"3 - Look Up Record➛Oferta de Compra Record➛Dados do carro","reference":"","reference_display":"Dados do carro","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"info_carro","usedInstances":{"72d9a192-b0d0-4fed-a8ce-de865f1bfef1":[null]}}]</label_cache>
         <master>true</master>
         <name>Oferta de Compra de Veículo</name>
         <natlang/>
@@ -1096,7 +1096,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>973e48523b055b90c0cdb10f23e45a71</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_name/>
         <sys_overrides/>
         <sys_package/>
@@ -1104,7 +1104,7 @@
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:46</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:31</sys_updated_on>
         <type>flow</type>
         <version>2</version>
     </sys_hub_flow_snapshot>
@@ -1129,7 +1129,7 @@
         <active>true</active>
         <array>false</array>
         <array_denormalized>false</array_denormalized>
-        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id,uiTypeLabel=Document ID</attributes>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=document_id</attributes>
         <audit>false</audit>
         <calculation><![CDATA[(function calculatedFieldValue(current) {
 
@@ -1189,14 +1189,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:14:46</sys_created_on>
         <sys_id>533e48523b055b90c0cdb10f23e45a75</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>5</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:46</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:29</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -1214,7 +1214,7 @@
         <active>true</active>
         <array>false</array>
         <array_denormalized>false</array_denormalized>
-        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name,uiTypeLabel=Table Name</attributes>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,test_input_hidden=true,uiType=table_name</attributes>
         <audit>false</audit>
         <calculation><![CDATA[(function calculatedFieldValue(current) {
 
@@ -1274,14 +1274,14 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:14:46</sys_created_on>
         <sys_id>d73e48523b055b90c0cdb10f23e45a9b</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>5</sys_mod_count>
         <sys_name/>
         <sys_package/>
         <sys_policy/>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_update_name/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:46</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:29</sys_updated_on>
         <table_reference>false</table_reference>
         <text_index>false</text_index>
         <unique>false</unique>
@@ -1503,13 +1503,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:14:47</sys_created_on>
         <sys_id>ab3e48523b055b90c0cdb10f23e45ad0</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:47</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:30</sys_updated_on>
         <ui_id>d4fba822-39ad-4318-afa6-71eb5c2b5f26</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+VV207jMBD9lSjax7bKpS1t31ZUSCuxVCorXliIJvEErHXsrO0AperH7LfwYztJnFIuYkHipdpIefCMZ3zmeM74fO1z5s/8IbIgnIbjLA7jOAqCaDIM03GchhGLATH0e76EAmmnxkxpRusbEFVtWK+j/ICNEEZ9nLKsP4zSuD8Nw7h/kE/YMBxjFBzkg2UTt9lQJOOmFLA6cwnIkl1zwTRKf3Z+0fNL0HSWRe3P1s9c7wUrIEVBW5cd2ufo7aqs10xlVYHSJrwzHrvIufN43+bkoaAaThj0fLyzKBkSkByEwZ5fgGRglV75M6srMmgEtpBitd1xzaVtCy3gzvB7OnkY1PtypMoyR8J2mTiCWnM+BwunlDmzld7ypXiGpuWEYQ6VsIe7tnbDorRcyTbEQiq6aCWqQp60jPjbBDv3URkCgWVdZ428LSs/vVa3yw7kEZcNJa5EoTIQ2xVYq3la2RrO2keBDccFlCWXV0mp1Q1vgglKMbgStBjkQt3SmYZfyQFkNe4BsQqDI7LPG/MZaF4X8Z3SUPCm55uVORRgzGMpxGHyu6qRtIW5EpKGhYaCpOmEOjjTvLRf6agbdMA3PSeHdPRWh2XTx4bayfkoibsknIzjYDiigqwGmQSJItosvGz+RWP3GHqHqig1fFgM74DaieFH0wKvQ3d6eGE73o31TlqHU8Po09Qw2Sc1uDL2Xg7/EkEQvTlmdzqp6XuzIwDDbQUZqJ9VEMQsU5JUQGWWyli4pN9i64kub5X+lUhF1LSWhVfv0xztwx/NlZfjvVcV4D3NUetl+cX70NMzIHBKJ08TvfYe7Rf4j02Ld9xpNy2OOApmXrnkblRgQaxZTNpLfzYunNM7c87tA/ppMyMcB823R5Pjv3lHL/4CakL/+lgKAAA=</values>
+        <values>H4sIAAAAAAAA/+VV207jMBD9lSjPbZRLW9q+raiQVmKpBCteWIgm9gSsdeys4wCl6sfst+yP7SRxSrmIBYmXaiPlwTOe8ZnjOeOLtS+4P/dHyMNoFk1YEiVJHIbxdBRlkySLYp4AYuQPfAUF0k6DTBtO61uQdWNYr+P8gI8RxkOccTYcxVkynEVRMjzIp3wUTTAOD/LgtI3bbCiSi6qUsDp3CcjCboTkBpU/v7gc+CUYOsui8efrZ673gpWQoaStpz3a5+jtqmzWXLO6QGVT0RuPXeTCebyvC/JQUAMnCgc+3ltUHAlIDrLCgV+A4mC1Wflza2oyGAS+VHK13XEjlO0KLeC+Eg908ihs9uVIlTFHwnaZOoI6c74AC2eUmdnabPnSgmHVccIxh1raw11bt2FZWqFVF2Ihk320lnWhTjpG/G2CnfuoKwKBZVNng7wrKz+70XenPcgjoVpKXIlSM5DbFVhrRFbbBs7aR4ktxwWUpVDXaWn0rWiDCUoRXEtaBLnUd3RmJa5VAKzBHRCrEByRfdGaz8GIpohvlIaCNwO/WlWHEqrqsRTiMP1VN0i6wlwJactCS0HadkITzIwo7Rc66hYd8M3AySEbv9VhbPbYUDs5HyVxn0bTSRKOxlSQNaDSMNVEm4WXzb9s7R5H71AXpYEPi+EdUHsxfG9b4HXoTg8vbMe7sd5J53BqGH+aGqb7pAZXxt7L4V8iCOM3x+xOJ7V9X+0IoBK2Bgb6Rx2GCWdakQqozFJXFq7ot9h54qs7bX6mShM1nWXpNfuMQPvntxHay/HBqwvwnuZo9PKhdycgZNqkT7O89hjtEfKPzYl33GY/J44ESl69cr39kMCCKLOYdtf9bFA4p3funNun89OmRTQJ22+PZsb/8oL2RgK92Vz+BRyvGhheCgAA</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=ab3e48523b055b90c0cdb10f23e45ad0"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -1527,13 +1527,13 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:14:47</sys_created_on>
         <sys_id>af3e48523b055b90c0cdb10f23e45ad2</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:47</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:30</sys_updated_on>
         <ui_id>e48ce409-bcdc-411f-a752-16b6aa8e6f76</ui_id>
         <updation_source/>
-        <values>H4sIAAAAAAAA/+1V30/bMBD+V6xoj22UH21p+zZRIU1iVCoTLxtEV/sC1hw7OE6hq/q/75K4pQPEQOIFbX2pfOe7++7Lfefvm0CKYBoMUETxJB7xNE7TJIqS8SBejtJlnIgUEOOgF2gokG5a5MYKOq9A1Y1hs0nyIzFEGPZxInh/kCzT/iSO0/5RPhaDeIRJdJSHizZuu6VIIatSwfrCJyALv5FKWNTB9PtlLyjBUi2HNphuHrleC1bBEhVdXezQPkbv1mVzFobXBWqXyZ3x1EfOvId9mZGHgho4cdQL8N6hFkhAclAV9oICtABn7DqYOluTwSKIuVbr/Y0bqV3XaAH3lfxFlQdRcy9H6ox7EvbHzBPUmfMZODinzNzVds+XkRyrjhOBOdTKHR/augvz0kmjuxAHS7WLNqou9FnHSLBPcPA96opAYNn02SDv2srPb8zdYgfyROqWEt+iMhzU/gTOWbmsXQNnE6DCluMCylLq66y0ZiXbYIJShNeKDmGuzB3VrOS1DoE3uENiFcITss9a8wVY2TTxldJQ8LYXVOvqWEFVPbRCHGa3dYOka8y3kLUstBRk7SQ0wdzK0n2mUiv0wLc9L4fl8KUJ45OHgTrI+SCJ+ywej9JoMKSGnAWdRZkh2hw8Hf55a2cC2bEpSgtvFsMroO7E8K0dgeehez08sZ0exrKzzuHVMHw3NYw/khp8Gx9eDn8TQZS8uGYPJqmd++pAAPRvrJ/5H3UUpeJNr0TYxXOjST1ET2kqB9vtFXVKXIHqUmrjmMVbquxQXN0Z+zMjE1add854KyhhLAOO0pmaAfszZcjOzMqwthoTwDrAU7b4xN4D71O1/+fF8/K2HfeKSdztuBOJSlTPjOZuwWFBH8Rh1o3qoyXnnezCO/fP/rttungUtb8PtO/+mdf/8jeSFlt2DgsAAA==</values>
+        <values>H4sIAAAAAAAA/+1VUU/bMBD+K1ae2yhp2lL6NlEhTWJUgokXBtHVvoA1xw6OU+iq/PddEqd0gBhIvKCtL5XvfHfffbnvfLkNpAjmwRhFFB/GU57ESTKKotFsHK+mySoeiQQQ42AQaMiRblrkxgo6r0FVjWG7HWUHYoIwGeKh4MPxaJUMD+M4GR5kMzGOpziKDrLwrI2ra4oUsiwUbC58ArLwW6mERR3ML68GQQGWajm0wXz7xPVWsApWqOjqWY/2KXq3KZqzMLzKUbtU9sYTH7nwHvZ1QR4KauDE0SDAB4daIAHJQJU4CHLQApyxm2DubEUGiyCWWm12N26ldl2jOTyU8hdVHkfNvQypM+5J2B1TT1Bnzhbg4Jwyc1fZHV9Gciw7TgRmUCl3tG/rLiwLJ43uQhysVB9tVJXr046RYJdg73tUJYHAoumzQd61lZ3fmvuzHuSx1C0lvkVlOKjdCZyzclW5Bs42QIUtxzkUhdQ3aWHNWrbBBCUPbxQdwkyZe6pZyhsdAm9wh8QqhMdkX7TmC7CyaeIbpaHgehCUm/JIQVk+tkIcpndVg6RrzLeQtiy0FKTtJDTB3MrCfaFSa/TA64GXw2ry2oTxw8eB2sv5KImHNJ5Nk2g8oYacBZ1GqSHaHDwf/mVrZwLZkckLC+8Wwxug9mL43o7Ay9C9Hp7ZTvZj2Wnn8GqYfJgaZp9JDb6NTy+Hv4kgGr26ZvcmqZ37ck8A9G+sn/kfVRQl4l2vRNjFc6NJPURPYUoHdX1NnRJXoLqU2jhm8Y4qOxTX98b+TMmEZeddMt4KShjLgKN0pmLA/kwZslOzNqytxgSwDvCcfQTY51L/T0r97u32hhnst9uxRCXKF4ayX22Y09dwmHZD+mS9eSe78M7dg/9hOy6eRu3vE226f+Xd740Euq6vfgOuLTmzFAsAAA==</values>
     </sys_hub_action_instance_v2>
     <sys_hub_alias_mapping action="delete_multiple" query="source_id=af3e48523b055b90c0cdb10f23e45ad2"/>
     <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
@@ -1673,10 +1673,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:14:46</sys_created_on>
         <sys_id>533e48523b055b90c0cdb10f23e45aae</sys_id>
-        <sys_mod_count>1</sys_mod_count>
-        <sys_scope/>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:46</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:30</sys_updated_on>
         <ui_id>42617b2e-a36d-4721-a546-fb93a5352019</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1V207bQBD9FbTPjuVLHAgvFQpCqkRLBYiXFlnj3XGy6sbr7iWQRvmYfkt/rLO2E1Choqg89i17dnbmnOM5yoZp71rv7LU+sVbOG3b8+TZisgkY/d6wBpbIjhnXjZBO6qbsgIitQPlw8cno1kh0P38YqQ8Mcm+1f0cFQtpWwfrmpTq+kEoYHCa3YKi/Q8OON79dSUFt6gTqdMpTnmeTPEuS7GicVpO8SjORA0JODRVUqKh0tqN8cN4h0R+1uHUbcOuMbObD+XzocrUDtRGBVZpEDO8dNgKJTw3KYsSW0Ahw2qz3iEEQF416ABaycdSOheJ7K7/TwKwoQmGNJJFjf7k/loN/PVyfggOi4rnzZijlCy052t4cgTV45WaPsb7gog1S+ycOKrV7rZVfNh97R9i+we5zEeItkcA2KA3UBx311ULfXe5Ynsmmc2W4VJqD2p/AkXeVd4HPhqHCJTUql9C25GjZGr2S3WPisoznig5xrfQdDQ2bGAMPxGMyFuIzwk87+AaMDCo+UBt63NOswEpedltL7cgmZNuI2bWdKbD2QSS5W37zgWIveRBX9v6EJ9zI1p3Q5BUOOrbR0xA82v/NJqsPRYFQjHAq+GicVflomqb56LA+EuN0gllyWMeXyGmBYoFcWtDlqtsfbbbbLz5JctHlAczT2Lx1+9elbQpFXaRJ8XzaxpPn0vZMzl4ZseyFiIXv+5cJS5Lkf8T+OWLSln0wBm3d8DdM2G2IUz9z7zUtMlG7Dtj73b9RuFjTckn+GLrT5msQ9YBtfwH8cOOE1wYAAA==</values>
@@ -1700,10 +1700,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:14:47</sys_created_on>
         <sys_id>573e48523b055b90c0cdb10f23e45ab5</sys_id>
-        <sys_mod_count>1</sys_mod_count>
-        <sys_scope/>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:47</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:30</sys_updated_on>
         <ui_id>1a3c5d75-221f-4527-b6e1-164166b945d0</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+VY33PaOBD+V3x+JkS2AUNeOrkk3HSm106Tti93rUfWj6A5YXOSHJJj+N9vZdngYEhKBnrXyRNoV1p9u/vtascLPy/MrDD6U36utbjN/LM/vnZ8kVkZ/F/4GZ4y/8ynjAgt8iyROGXS7/h3WBZW8bHA0rtlimWGeTT3mDYYfvBM5Xf4DWykQs8kfvjyvfvJREgKaodkhhUAMEz5Z4sNlaBgLqQDHBIcozSMggihEUKwTEdRPIgjzDkYdIjP/MvKBe9d5cIu18zDzMq1USK7rdbvKiM3tTBX1ILqd3x2b1hGGaDhWGrW8ac4o9jk6mElUQzTD5lcCyYiM2DNt5vvtfgH7gv7fbuR29AQ5pSrZVJF0Yn5JTYYkBTEFKraSia5IEy70FDGcSHNRVPmNnyYGXDVHTE4lfXpXBbT7L0LiL8yUCcNJIUGEGxmPbXQKz/4zSSfX9coxyIrg1IpZU6wXK2wgdClhbF4Fj6TbAqGkimezSCgiU2/KA8Dlmn3VsKiy2U+h0stL7uYWOBdCCzujkF+WYq/YCWsF7+DGTi87Pj6QV9IrPXaFwhi8ndhkTjPKh8SFwZ7hCgxM+dwwR2r4C47bea7cK2ZT1EURzEaRGkv6KcjRBChaYB4GLFeH6dBm/u/rWl/5Wg/y5X3ebw36/EIo5SE6XbWk8E21n+q4O9yq2L9moGPiX/dkFfcD9DT5AeCfif3o/Ax9SGJSQ1wRxm0/Popi4LfMKzIZCyYtHktc/NjSgWyeMeUgrNJoWyCT7N8floH3Vli6nSST9kbZ/DPAqGIikwzZSxIShORJRmbJ3NwMZ+DDZtxUDEqzC6dhtgkcHZDoss4bAgVk9gwmkihTa16rsRxWcYOqz3wzXKJ2O2Jje4vTtMkGPyRBn+7+viS7sDuGSmMo2ndGLhQ2qbLgEOtHjC2Sq++2zMTbLxyKyR73zYwJINBNMR8exuImo/fVQPnFuhV8bty2Kj8i1pYl/3h3rweOsyTt1j5+XR4t2eo8gvZtNZ2rovMw1KuLOmGqYYhVWQJbGsEZ7mt0xwEX3AIfOGy3fWivdreBrud8nIfkr/aUQJnes5Ua5B41IymEE0BnU/Db7t7PLV1v97RIylN+ahHov4whN4RDntBCrNMENIIs7Q5QpyXsDcHiA1nqg5SLpPqHWt2kfK0994pVgPEMxNEq5W4kWJLJxkeqJP8T+eEHzMR3AGvbPrg6eaWI+XlR6mECdZJqnC20fdQm/EOw77sjnnI+3wUxBEKEQoQSTkjIxpGPT7A8ShtsPuzZt6vayjbAVbsTvNcMpxtUhtIeTqucL6Y2sd/JY/A7WDnE1DNcYdl/jGoKDIiC5iCczNhai40OwYfo94gjRCOELTY9qTWZw0+vnV4vA8NPE9A3ZuZ4etg5s/SdQ9H6a+Wt872KqZuUijf3rfrb3qOkoNhHAEvd3y+wGvaFUnBG0WxWIQ8pn2G+ydsRMlJL0yjk1EQRCcxH9JeMGAhinn3mhFgXLfgy2W7il5k49kie96jVdMft9zb56vfK+nu/1ENPf405ernsknlY5YQfQBaCLKqFhDNc/WXreu1bPkvw3cztTgXAAA=</values>
@@ -1727,10 +1727,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:14:47</sys_created_on>
         <sys_id>d33e48523b055b90c0cdb10f23e45ab0</sys_id>
-        <sys_mod_count>1</sys_mod_count>
-        <sys_scope/>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:47</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:30</sys_updated_on>
         <ui_id>600ca3a2-2eb1-46bd-9490-51064c0e2cff</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
@@ -1754,10 +1754,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:14:47</sys_created_on>
         <sys_id>d33e48523b055b90c0cdb10f23e45ab8</sys_id>
-        <sys_mod_count>1</sys_mod_count>
-        <sys_scope/>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:47</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:30</sys_updated_on>
         <ui_id>4e60a1a2-9bb1-4023-b3fd-c05f86f6ff12</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1VXU/bMBT9K8jPaZSkTRi8TAiGhARjGgxpmlB0Y9+01hw7sx1KV/W/7zpJCxqgDW1721vvuV/nnvioa2Y633beXZsj5+Rcs8MvtxGTOmD0e800NMgOGTdaSC+NLnsgYnegupD4dLrnsNmbo0Xt8S1lhHStgtXNiwV8IZWgaNjVgqWJHi07XP+UkoL66wTq9ICnfJoV0yxJsjeztCqmVZqJKSBMaaCCChWVHm9J7p33SPQie79qA+68lXo+xufjlKstaKwIrNIkYnjvUQskPjUohxFrQAvwxq52iEUQl1o9AAupPY1jofjeye+0MMvzUFgHLTgOyV1YjsINcH0CHohKx31nx1K+MJKjG8QRWEOn/PFjbCi4bMOpQ4uHSm27jeoa/X5QhO0GbL8TIZ0jEtiGSwP18Y76amGWH7csT6XuVRmTynBQuwg8aVd1PvBZM1TY0KCygbYlRcvWmjvZNxOXJp4rCuJamSUtDW8vBh6IxyQsxKeEn/TwDVgZrrigMdQ80KzASV7275TGkUzINhFzK3eswLmHI0nd8lsXKA4nj8eVgz6hhVvZ+iPafIfjHZvo6bN/9OLX6xSmPBf7+STL0noyy7P9SVVgOkmLWVoU1cEsF0kM2i3RxhYdiVyOWri4K0cnlMKU6DwIs9mcXb27+HD9+al5/umu1/nwAPI6T5P8eR/Oiud8+IwDX2m+7BfmC1/+N72XJMl/8/2x+aQrB8uMt/XL/6L3boPRhp07rbl0RO06YGfbf6aQWNHjkvwxtDT2azjqAdv8AEnqmdXjBgAA</values>
@@ -1781,10 +1781,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:14:47</sys_created_on>
         <sys_id>d73e48523b055b90c0cdb10f23e45ab1</sys_id>
-        <sys_mod_count>1</sys_mod_count>
-        <sys_scope/>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:47</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:30</sys_updated_on>
         <ui_id>03cc7726-e95d-4997-a234-6d74353a4d46</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1V207bQBD9FbTPjuVLHEheKgRCqkRLBYiXFlnj3Vmy6sbr7q4DIcrH9Fv4sc7aTqCFqkVt3/qWPXM7ZzxHWTPT+qb17tIcOqduajb7eB0xVQeMfq9ZDQtkM8ZNLZRXpi47IGJL0G0IfLCmsQr9w1erzJ7E+z1K9RYawo3z8IZyhXKNhtXVK0r4XGlhceDTgKWpHi2brX8IKUEdZQIynfKU59kkz5IkOxin1SSv0kzkgJBTQw0Vako92grZO+2Q6KcK/aoJuPNW1TfD+3TocrEFjRWBVZpEDO881gKJjwTtMGILqAV4Y1c7xCKIs1o/AnNVe2rHQvKdU/c0MCuKkCiRJHLsg7tnOayyh+UxeCAqLfetHVL53CiOrl+OQAmt9kdPsT7hrAlS+xIPld5WG90u6vf9RtiuwfbLEdI6IoFNUBqoDzrkxdzcnm9Znqi628oQ1IaD3r3A0+6q1gc+a4YaF9SoXEDT0EZLuoGl6oqJyyK+0fSIpTa3NDTcZww8EI9psRCfEH7cwVdgVVDxjtpQcU+zAqd42d0ytaM1IdtEzK3ckQbnHkXSdssvbaDYSx7Elf1+Qgm3qvGHNHmJg45N9NwaT1yxXmdyXxQIxQingo/GWZWPpmmaj/blgRinE8ySfRmfI6cDigVy5cCUy+5+jN1sPrVJkovvbfHcSP9oyuu8N4VCFmlSvOy98eQl773gulcaLvuF4cLX/k2/JUny33B/bDjlyt4mg7Zu+F/023UwVz9zt2u6Z6J2GbC323+sEFjRcSn+FLo19nMQ9YhtvgFcPfS6+wYAAA==</values>
@@ -1808,10 +1808,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:14:47</sys_created_on>
         <sys_id>d73e48523b055b90c0cdb10f23e45ab9</sys_id>
-        <sys_mod_count>1</sys_mod_count>
-        <sys_scope/>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:47</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:30</sys_updated_on>
         <ui_id>3c95c16d-4619-4b99-93e7-2991eb8802b6</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
@@ -1835,10 +1835,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:14:47</sys_created_on>
         <sys_id>db3e48523b055b90c0cdb10f23e45ab2</sys_id>
-        <sys_mod_count>1</sys_mod_count>
-        <sys_scope/>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:47</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:30</sys_updated_on>
         <ui_id>629ecbd5-1247-4e29-9e24-1829067024c8</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1VyW7bMBD9FYNn2aDkJZYvReAgQIG0AZoglzYQRiRls6VElYsd1/C/dyjJCxoXrdEcezPfbO+N5sFbor2rvbOP+tpauajI7PNzRGQVMPy9JRWUgswI0xWXTuoqa4CIrED5EJjrsjbAtekZwbzVvgc9THYGaqNrbR28w2wuba1g83RREVtKxY3oONVgcLIThsy2v4Qkx54FhSJOWcyGyWSYUJpMR3E+GeZxwocgYIgNFeRCNeM7Mb27Bol+q9Jt6oBbZ2S16N53XZeHPagND6xiGhHx4kTFBfIpQFkRkRIqDk6bzQExAvh9pY7AUlYO25GQ/GLlDxyYjMchsRAokYk2eHhm3TJbuLgBB0jFM+dNl8qWWjJh2+VwUYBXbn6KtQn3dZDaljjI1b5aK19WH9uNkEOD/bdDxFskIeqgNFDvdBQPS73+tGd5K6tmK11QaQbq8AKHu8u9C3y2RChRYqOshLrGjWZ4AyvZFCOXcrBQ+BgUSq9xaLjRAbBAfICLhcEt4jcN/ARGBhUfsA0WtzRzsJJlzT1jO1yTILuI2I2dK7D2KBK3m333gWIruROXtfsJJczI2l3j5JXodOyi1/Y4ccZ2O72iKYfJpJ/SUdofTUd5P41z3o/TlIspTZIrmAyQLeoFleHVO7HbffGUDvG2vwrm8JBeeeet2l7mrhTGxTim4/PuGk3OueuMry60VPIHS4Xv+ZeOopT+t9Q/W0rarDVCp60Z/oaOeg72aWceds2kRWqPAXu//18KgQ0el2Sn0Fqbb0HUEdv9BFY9TLvhBgAA</values>
@@ -1862,10 +1862,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:14:47</sys_created_on>
         <sys_id>db3e48523b055b90c0cdb10f23e45aba</sys_id>
-        <sys_mod_count>1</sys_mod_count>
-        <sys_scope/>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:47</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:30</sys_updated_on>
         <ui_id>265d7571-6ac5-47da-bbd8-fbc766943636</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/+1Vy27bMBD8lYBnWZD8iu1LEThIUSBtgCbIpQ2EFbWy2dKkSlJOXMP/3qUo2UbjPoLm2Js5S+7OjHbgLdO1q2pn7/SFtWKh2OzTQ8SE8hj93jIFK2QzxrUqhBNaZQ0QsTXI2hfeokHl8MxgZfRa12+oVghbSdjc/+YKXwpZEBzmVWCoq0PDZtufSqKgDmUCZTrlKR/0x4N+kvQnwzQfD/K0XwwAYUANJeQo6eq8I3p23SDRLxW4TeVx64xQi/Z83Xa57UBtCs8qTSKGTw5VgcSnBGkxYitQBThtNnvEIBQ3Sh6ApVCO2jF/+cmK7zSwPxr5i6U3hWMo7o9Za12Ay0twQFRq7mrTXuVLLTjaYE6BJdTSzY+xcOGm8lLDEwe57F5rWa/Uh+AI2zfovhQhtSUSWHmlnnqro7xd6sePHcsroRpX2qLUHOT+BI68y2vn+WwZSlxRo2wFVUWOZn4DRPOYuKzihaRDXEr9SEP9/sXAPfGYjIX4ivDLBr4HI7yK99SGHgeaOVjBs2ZXqR3ZhGwXMbuxcwnWHkSSu9m32lMMkltxWfDHP+FGVO6CJq+x1bGLnq/+0dZvt5jjMOcT7PF8et4bng/zHuQp9DimfJpMJzDJxzGxJb0gM+vA4W73uU6SAe32F+SOFulZUl6r7cvSNYVROUqT0el0Dcen0nUiVy+MVP8PkfLf8y8TlSTJ/0j9c6SEzUIQWm3N8FdM1IOPT5i595oLS9TuPPau+8/xhQ0tl+DH0KM2X72oA7b7AWwvghG9BgAA</values>
@@ -1889,10 +1889,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:14:47</sys_created_on>
         <sys_id>df3e48523b055b90c0cdb10f23e45ab3</sys_id>
-        <sys_mod_count>1</sys_mod_count>
-        <sys_scope/>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:47</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:30</sys_updated_on>
         <ui_id>65dabdc5-b9cf-40a5-ac07-e57134526281</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
@@ -1916,10 +1916,10 @@
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:14:47</sys_created_on>
         <sys_id>df3e48523b055b90c0cdb10f23e45abb</sys_id>
-        <sys_mod_count>1</sys_mod_count>
-        <sys_scope/>
+        <sys_mod_count>8</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:47</sys_updated_on>
+        <sys_updated_on>2026-12-11 05:44:30</sys_updated_on>
         <ui_id>0c30a6b3-27ec-45e6-99fd-265a0b1c6ecd</ui_id>
         <updation_source/>
         <values>H4sIAAAAAAAA/6tWyi8tKSgtKQ7JdywuzkzPU7KKjtVRyswDiUHYZYlFmYlJOalQbkpqcmZxZn5eCEjME0ldSmVeYm5mMrJQeX5RdlpOfjlCrBYAD1ouqHEAAAA=</values>
@@ -2081,26 +2081,26 @@
     <sys_hub_flow action="UPDATE">
         <sys_id>a90244de3b415b90c0cdb10f23e45ad8</sys_id>
         <latest_snapshot>973e48523b055b90c0cdb10f23e45a71</latest_snapshot>
-        <compiler_build/>
+        <compiler_build>glide-australia-02-11-2026__patch7-09-17-2026_10-06-2026_0905.zip</compiler_build>
         <version_record/>
     </sys_hub_flow>
     <sys_flow_trigger_plan action="delete_multiple" query="plan_id=a90244de3b415b90c0cdb10f23e45ad8^sys_idNOT IN8c4e88523b055b90c0cdb10f23e45a65"/>
     <sys_flow_trigger_plan action="INSERT_OR_UPDATE">
         <binding_strategy>com.snc.process_flow.engine.binding.OncePerRecord</binding_strategy>
-        <plan/>
+        <plan>{"@class":"com.snc.process_flow.engine.serialization.plan_data.ChunkingPlanData","chunk_data":{"table":"sys_flow_trigger_plan","id":"8c4e88523b055b90c0cdb10f23e45a65","name":"plan","plan_signature":null},"plan_data":"CHUNKING_PLAN"}</plan>
         <plan_id>a90244de3b415b90c0cdb10f23e45ad8</plan_id>
-        <snapshot>973e48523b055b90c0cdb10f23e45a71</snapshot>
+        <snapshot>23d038963b095b90c0cdb10f23e45a53</snapshot>
         <sys_created_by>admin</sys_created_by>
         <sys_created_on>2026-12-11 03:14:49</sys_created_on>
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>8c4e88523b055b90c0cdb10f23e45a65</sys_id>
-        <sys_mod_count>0</sys_mod_count>
+        <sys_mod_count>3</sys_mod_count>
         <sys_overrides/>
         <sys_scope/>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 03:14:49</sys_updated_on>
-        <trigger display_value="">c04e88523b055b90c0cdb10f23e45a63</trigger>
+        <sys_updated_on>2026-12-11 05:44:32</sys_updated_on>
+        <trigger display_value="">1580f8563b095b90c0cdb10f23e45aed</trigger>
     </sys_flow_trigger_plan>
     <sys_flow_subflow_plan action="delete_multiple" query="plan_id=a90244de3b415b90c0cdb10f23e45ad8"/>
 </record_update>

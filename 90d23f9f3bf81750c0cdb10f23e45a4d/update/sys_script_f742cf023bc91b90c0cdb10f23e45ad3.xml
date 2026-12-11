@@ -15,7 +15,8 @@
         <condition/>
         <description/>
         <execute_function>false</execute_function>
-        <filter_condition table="x_1863045_detran_0_oferta">decisao_vendedor=contraproposta^EQ<item display_value="Fazer contraproposta" endquery="false" field="decisao_vendedor" goto="false" newquery="false" operator="=" or="false" value="contraproposta"/>
+        <filter_condition table="x_1863045_detran_0_oferta">decisao_vendedor=contraproposta^situacao=aguardando_vendedor^EQ<item display_value="Fazer contraproposta" endquery="false" field="decisao_vendedor" goto="false" newquery="false" operator="=" or="false" value="contraproposta"/>
+            <item display_value="Aguardando o vendedor" endquery="false" field="situacao" goto="false" newquery="false" operator="=" or="false" value="aguardando_vendedor"/>
             <item endquery="true" field="" goto="false" newquery="false" operator="=" or="false" value=""/>
         </filter_condition>
         <is_rest>false</is_rest>
@@ -50,7 +51,7 @@
         <sys_domain>global</sys_domain>
         <sys_domain_path>/</sys_domain_path>
         <sys_id>f742cf023bc91b90c0cdb10f23e45ad3</sys_id>
-        <sys_mod_count>1</sys_mod_count>
+        <sys_mod_count>2</sys_mod_count>
         <sys_name>Oferta: validar contraproposta</sys_name>
         <sys_overrides/>
         <sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package>
@@ -58,7 +59,7 @@
         <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
         <sys_update_name>sys_script_f742cf023bc91b90c0cdb10f23e45ad3</sys_update_name>
         <sys_updated_by>admin</sys_updated_by>
-        <sys_updated_on>2026-12-11 01:07:09</sys_updated_on>
+        <sys_updated_on>2026-12-11 06:18:41</sys_updated_on>
         <template/>
         <when>before</when>
     </sys_script>
