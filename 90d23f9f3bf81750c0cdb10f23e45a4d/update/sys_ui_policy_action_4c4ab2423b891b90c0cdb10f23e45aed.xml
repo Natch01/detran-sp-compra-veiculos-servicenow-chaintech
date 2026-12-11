@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update table="sys_ui_policy_action">
+    <sys_ui_policy_action action="INSERT_OR_UPDATE">
+        <cleared>false</cleared>
+        <disabled>ignore</disabled>
+        <field>valor_contraproposta</field>
+        <field_message/>
+        <field_message_type>none</field_message_type>
+        <mandatory>true</mandatory>
+        <sys_class_name>sys_ui_policy_action</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-10 21:08:13</sys_created_on>
+        <sys_id>4c4ab2423b891b90c0cdb10f23e45aed</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>valor_contraproposta</sys_name>
+        <sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name>sys_ui_policy_action_4c4ab2423b891b90c0cdb10f23e45aed</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-10 21:08:13</sys_updated_on>
+        <table>x_1863045_detran_0_oferta</table>
+        <ui_policy display_value="Oferta: valor da contraproposta">e31ab6023b891b90c0cdb10f23e45af4</ui_policy>
+        <value/>
+        <value_action>ignore</value_action>
+        <visible>true</visible>
+    </sys_ui_policy_action>
+    <sys_translated_text action="delete_multiple" query="documentkey=4c4ab2423b891b90c0cdb10f23e45aed"/>
+</record_update>

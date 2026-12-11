@@ -1,0 +1,68 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_form_sections form_id="11b162c23bc51b90c0cdb10f23e45a8c" sys_domain="global" table="x_1863045_detran_0_oferta" version="3">
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 19:20:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>d1b162c23bc51b90c0cdb10f23e45a8e</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1863045_detran_0_oferta" name="x_1863045_detran_0_oferta" sys_domain="global" view="Default view">11b162c23bc51b90c0cdb10f23e45a8c</sys_ui_form>
+            <sys_ui_section caption="NULL" display_value="" name="x_1863045_detran_0_oferta" sys_domain="global" view="Default view">b1e040eb3b7c1750c0cdb10f23e45a76</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 19:20:35</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 19:20:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>11b162c23bc51b90c0cdb10f23e45a92</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1863045_detran_0_oferta" name="x_1863045_detran_0_oferta" sys_domain="global" view="Default view">11b162c23bc51b90c0cdb10f23e45a8c</sys_ui_form>
+            <sys_ui_section caption="Decisão do proprietário" display_value="Decisão do proprietário" name="x_1863045_detran_0_oferta" sys_domain="global" view="Default view">95b162c23bc51b90c0cdb10f23e45a8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 19:20:35</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form_section action="INSERT_OR_UPDATE">
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 19:21:46</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>2af16ac23bc51b90c0cdb10f23e45ae9</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_overrides/>
+            <sys_ui_form display_value="x_1863045_detran_0_oferta" name="x_1863045_detran_0_oferta" sys_domain="global" view="Default view">11b162c23bc51b90c0cdb10f23e45a8c</sys_ui_form>
+            <sys_ui_section caption="Detalhes da análise" display_value="Detalhes da análise" name="x_1863045_detran_0_oferta" sys_domain="global" view="Default view">e6f16ac23bc51b90c0cdb10f23e45a37</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 19:21:46</sys_updated_on>
+        </sys_ui_form_section>
+        <sys_ui_form action="INSERT_OR_UPDATE">
+            <name>x_1863045_detran_0_oferta</name>
+            <roles/>
+            <sys_class_name>sys_ui_form</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 19:20:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>11b162c23bc51b90c0cdb10f23e45a8c</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1863045_detran_0_oferta</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+            <sys_update_name>sys_ui_form_sections_11b162c23bc51b90c0cdb10f23e45a8c</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 19:20:35</sys_updated_on>
+            <sys_user/>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_form>
+    </sys_ui_form_sections>
+</record_update>

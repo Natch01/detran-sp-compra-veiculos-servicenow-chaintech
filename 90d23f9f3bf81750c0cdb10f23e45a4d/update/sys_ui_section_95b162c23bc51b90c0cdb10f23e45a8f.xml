@@ -1,0 +1,99 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update>
+    <sys_ui_section caption="Decisão do proprietário" section_id="95b162c23bc51b90c0cdb10f23e45a8f" sys_domain="global" table="x_1863045_detran_0_oferta" version="3" view="">
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>decisao_vendedor</element>
+            <position>0</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 19:21:30</sys_created_on>
+            <sys_id>66e162c23bc51b90c0cdb10f23e45aa2</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Decisão do proprietário" display_value="Decisão do proprietário" name="x_1863045_detran_0_oferta" sys_domain="global" view="Default view">95b162c23bc51b90c0cdb10f23e45a8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 19:21:30</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>valor_contraproposta</element>
+            <position>1</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 19:21:30</sys_created_on>
+            <sys_id>26e162c23bc51b90c0cdb10f23e45aa3</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Decisão do proprietário" display_value="Decisão do proprietário" name="x_1863045_detran_0_oferta" sys_domain="global" view="Default view">95b162c23bc51b90c0cdb10f23e45a8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 19:21:30</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>banco</element>
+            <position>2</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 19:21:30</sys_created_on>
+            <sys_id>6ee1e6c23bc51b90c0cdb10f23e45ab6</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Decisão do proprietário" display_value="Decisão do proprietário" name="x_1863045_detran_0_oferta" sys_domain="global" view="Default view">95b162c23bc51b90c0cdb10f23e45a8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 19:21:30</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>agencia</element>
+            <position>3</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 19:21:30</sys_created_on>
+            <sys_id>eae1e6c23bc51b90c0cdb10f23e45ab7</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Decisão do proprietário" display_value="Decisão do proprietário" name="x_1863045_detran_0_oferta" sys_domain="global" view="Default view">95b162c23bc51b90c0cdb10f23e45a8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 19:21:30</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_element action="INSERT_OR_UPDATE">
+            <element>conta</element>
+            <position>4</position>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 19:21:30</sys_created_on>
+            <sys_id>6ae1e6c23bc51b90c0cdb10f23e45ab8</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_ui_formatter/>
+            <sys_ui_section caption="Decisão do proprietário" display_value="Decisão do proprietário" name="x_1863045_detran_0_oferta" sys_domain="global" view="Default view">95b162c23bc51b90c0cdb10f23e45a8f</sys_ui_section>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 19:21:30</sys_updated_on>
+            <sys_user/>
+            <type/>
+        </sys_ui_element>
+        <sys_ui_section action="INSERT_OR_UPDATE">
+            <caption>Decisão do proprietário</caption>
+            <header>false</header>
+            <name>x_1863045_detran_0_oferta</name>
+            <roles/>
+            <sys_class_name>sys_ui_section</sys_class_name>
+            <sys_created_by>admin</sys_created_by>
+            <sys_created_on>2026-12-10 19:20:35</sys_created_on>
+            <sys_domain>global</sys_domain>
+            <sys_domain_path>/</sys_domain_path>
+            <sys_id>95b162c23bc51b90c0cdb10f23e45a8f</sys_id>
+            <sys_mod_count>0</sys_mod_count>
+            <sys_name>x_1863045_detran_0_oferta</sys_name>
+            <sys_overrides/>
+            <sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package>
+            <sys_policy/>
+            <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+            <sys_update_name>sys_ui_section_95b162c23bc51b90c0cdb10f23e45a8f</sys_update_name>
+            <sys_updated_by>admin</sys_updated_by>
+            <sys_updated_on>2026-12-10 19:20:35</sys_updated_on>
+            <sys_user/>
+            <title>false</title>
+            <view display_value="Default view" name="NULL">Default view</view>
+            <view_name/>
+        </sys_ui_section>
+    </sys_ui_section>
+</record_update>
