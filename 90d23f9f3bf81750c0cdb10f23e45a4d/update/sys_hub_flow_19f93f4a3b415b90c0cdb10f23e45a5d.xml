@@ -1,0 +1,1443 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_hub_flow">
+    <sys_hub_flow action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,timeFromCreateToActivate=1148000,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Encerra a oferta como Closed Incomplete, registra o motivo e avisa as partes</description>
+        <display_name_after_preview/>
+        <flow_priority>MEDIUM</flow_priority>
+        <generation_source/>
+        <internal_name>encerrar_oferta</internal_name>
+        <label_cache>[{"name":"subflow.oferta.info_carro","label":"Input➛Oferta➛Dados do carro","reference":"","reference_display":"Dados do carro","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"info_carro","usedInstances":{"05845614-5e76-429b-b6e2-af09bed894b3":[null]}},{"name":"subflow.avisar_vendedor","label":"Input➛Avisar vendedor","reference":"","reference_display":"","type":"boolean","base_type":"boolean","column_name":"","choices":[{"order":0.0}],"usedInstances":{"409e6f2e-c59f-4140-ab8e-b948f5cf6758":["condition"]},"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":"","uiUniqueId":"c1910533-a45e-4733-95eb-512167a60a6f"}},{"name":"subflow.motivo","label":"Input➛Motivo","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","usedInstances":{"6a4e39c2-8430-4769-beec-24591980f506":["work_notes","close_notes"],"05845614-5e76-429b-b6e2-af09bed894b3":[null]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"0caee705-f88a-435e-b20d-97d464699393","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"subflow.oferta","label":"Input➛Oferta","reference":"x_1863045_detran_0_oferta","reference_display":"Oferta de Compra","type":"reference","base_type":"reference","column_name":"","usedInstances":{"c40130d1-fe36-441e-a8fb-50222aff45a7":["record"],"b43e092d-9315-4ed8-b009-4eb2570f5601":["record"],"6a4e39c2-8430-4769-beec-24591980f506":["record"],"05845614-5e76-429b-b6e2-af09bed894b3":["record"]},"attributes":{"uiType":"reference","uiTypeLabel":"Reference","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"0f2309c1-76bb-41da-ab9d-cae584ab068b","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"subflow.oferta.number","label":"Input➛Oferta➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"number","choices":[{"order":0.0}],"usedInstances":{"b43e092d-9315-4ed8-b009-4eb2570f5601":["ah_subject"]}},{"name":"subflow.situacao","label":"Input➛Situação","type":"string","base_type":"string","choices":[{"order":0.0}],"usedInstances":{"6a4e39c2-8430-4769-beec-24591980f506":["situacao"]},"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":"","uiUniqueId":"1784d8dc-0e12-4396-9181-c13371075977"}},{"name":"subflow.oferta.vendedor.email","label":"Input➛Oferta➛Vendedor➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"c40130d1-fe36-441e-a8fb-50222aff45a7":["ah_to"],"05845614-5e76-429b-b6e2-af09bed894b3":["ah_to"]}},{"name":"subflow.oferta.comprador.email","label":"Input➛Oferta➛Comprador➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","choices":[{"order":0.0}],"usedInstances":{"b43e092d-9315-4ed8-b009-4eb2570f5601":["ah_to"]}}]</label_cache>
+        <master_snapshot>a95e37823b815b90c0cdb10f23e45ab9</master_snapshot>
+        <master_snapshot_digest/>
+        <name>Encerrar Oferta</name>
+        <natlang/>
+        <outputs/>
+        <pre_compiled>false</pre_compiled>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <show_draft_actions>false</show_draft_actions>
+        <show_triggered_flows>false</show_triggered_flows>
+        <status>published</status>
+        <substatus/>
+        <sys_class_name>sys_hub_flow</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 01:46:09</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>19f93f4a3b415b90c0cdb10f23e45a5d</sys_id>
+        <sys_mod_count>16</sys_mod_count>
+        <sys_name>Encerrar Oferta</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name>sys_hub_flow_19f93f4a3b415b90c0cdb10f23e45a5d</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:19</sys_updated_on>
+        <type>subflow</type>
+        <updation_source/>
+        <version>2</version>
+        <version_record>8e5eb7823b815b90c0cdb10f23e45a1a</version_record>
+    </sys_hub_flow>
+    <sys_translated_text action="delete_multiple" query="documentkey=19f93f4a3b415b90c0cdb10f23e45a5d"/>
+    <sys_variable_value action="delete_multiple" query="document_key=19f93f4a3b415b90c0cdb10f23e45a5d"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=19f93f4a3b415b90c0cdb10f23e45a5d"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=19f93f4a3b415b90c0cdb10f23e45a5d^sys_idNOT INd9f93f4a3b415b90c0cdb10f23e45a62"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>19f93f4a3b415b90c0cdb10f23e45a5d</id>
+        <name>Encerrar Oferta</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 01:46:09</sys_created_on>
+        <sys_id>d9f93f4a3b415b90c0cdb10f23e45a62</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 01:46:09</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=d9f93f4a3b415b90c0cdb10f23e45a62"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=19f93f4a3b415b90c0cdb10f23e45a5d^sys_idNOT IN596a7b8a3b415b90c0cdb10f23e45a48,996a7b8a3b415b90c0cdb10f23e45a5e,d96a7b8a3b415b90c0cdb10f23e45a42,dd6a3b8a3b415b90c0cdb10f23e45a1c"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=c1910533-a45e-4733-95eb-512167a60a6f</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>false</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>avisar_vendedor</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Avisar vendedor</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Encerrar Oferta">19f93f4a3b415b90c0cdb10f23e45a5d</model>
+        <model_id>19f93f4a3b415b90c0cdb10f23e45a5d</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_19f93f4a3b415b90c0cdb10f23e45a5d</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 01:48:04</sys_created_on>
+        <sys_id>596a7b8a3b415b90c0cdb10f23e45a48</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:16</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=596a7b8a3b415b90c0cdb10f23e45a48"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=0f2309c1-76bb-41da-ab9d-cae584ab068b</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>x_1863045_detran_0_oferta</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>oferta</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Oferta</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Encerrar Oferta">19f93f4a3b415b90c0cdb10f23e45a5d</model>
+        <model_id>19f93f4a3b415b90c0cdb10f23e45a5d</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_19f93f4a3b415b90c0cdb10f23e45a5d</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="x_1863045_detran_0_oferta">x_1863045_detran_0_oferta</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 01:48:04</sys_created_on>
+        <sys_id>996a7b8a3b415b90c0cdb10f23e45a5e</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 01:48:04</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=996a7b8a3b415b90c0cdb10f23e45a5e"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=0caee705-f88a-435e-b20d-97d464699393</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>motivo</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Motivo</label>
+        <mandatory>true</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Encerrar Oferta">19f93f4a3b415b90c0cdb10f23e45a5d</model>
+        <model_id>19f93f4a3b415b90c0cdb10f23e45a5d</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_19f93f4a3b415b90c0cdb10f23e45a5d</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 01:48:04</sys_created_on>
+        <sys_id>d96a7b8a3b415b90c0cdb10f23e45a42</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:00:38</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=d96a7b8a3b415b90c0cdb10f23e45a42"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=1784d8dc-0e12-4396-9181-c13371075977</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>situacao</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Situação</label>
+        <mandatory>true</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Encerrar Oferta">19f93f4a3b415b90c0cdb10f23e45a5d</model>
+        <model_id>19f93f4a3b415b90c0cdb10f23e45a5d</model_id>
+        <model_table>sys_hub_flow</model_table>
+        <name>var__m_sys_hub_flow_input_19f93f4a3b415b90c0cdb10f23e45a5d</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 01:48:04</sys_created_on>
+        <sys_id>dd6a3b8a3b415b90c0cdb10f23e45a1c</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:00:38</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=dd6a3b8a3b415b90c0cdb10f23e45a1c"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=19f93f4a3b415b90c0cdb10f23e45a5d"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=19f93f4a3b415b90c0cdb10f23e45a5d"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=19f93f4a3b415b90c0cdb10f23e45a5d"/>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=19f93f4a3b415b90c0cdb10f23e45a5d^sys_idNOT IN3cca37ca3b415b90c0cdb10f23e45aaf,797afb8a3b415b90c0cdb10f23e45acd,9f0d7bce3b415b90c0cdb10f23e45a3c"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Encerrar Oferta">19f93f4a3b415b90c0cdb10f23e45a5d</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 01:49:41</sys_created_on>
+        <sys_id>3cca37ca3b415b90c0cdb10f23e45aaf</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:00:38</sys_updated_on>
+        <ui_id>b43e092d-9315-4ed8-b009-4eb2570f5601</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=3cca37ca3b415b90c0cdb10f23e45aaf"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent/>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Encerrar Oferta">19f93f4a3b415b90c0cdb10f23e45a5d</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 01:48:23</sys_created_on>
+        <sys_id>797afb8a3b415b90c0cdb10f23e45acd</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:00:38</sys_updated_on>
+        <ui_id>6a4e39c2-8430-4769-beec-24591980f506</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VTWvbQBD9K0ZnISTLNo5vpcbQQ2NISy5pIkbasb10tauuVv6o0X/vrLSyXacxJqSEQnWb2fl48+YNeth7nHkTb4AsjG6iURZHcdwPw/54EKWjOI36LAbEyPM9CTlSpMZMaUb2GkRlHft9WaULoTaBWqA2UNf0yHhZCNjduxjyZCsumEbpTR4efa8ATeUMam+yP3syuwITASkKSpyqrMpRmt6nKdW4FmqXfddhPcdue5DNXPWEWyc9WTxR6Hu4NSgZUrsFiBJ9LwfJwCi98yZGV+TQCGwuxe4QseLStJPmsC35T6o/CG0ckYIycywczMQx1JGjeIbzwnAlW4+BVHTMKVHl8rYdwXKLC6iEOeG2KqkeFhayBdEiXHxZqc1d12/GZTOdQytUBuJggTGap5XB0q4DBTak5FAUXC6TQqs1b5IJSh4sBRmBXTj1LPlSBpBZ3AERBMGM/NPGfQ+a2yE+UxlKrpvhkx+V7duO4QAnzczNwEmzKAotM80L84EKr9HBrH2n1bB/UQB43Hcj0fJEqyU3FWSgvlVhGLOjcjt/XT+VBgy274OnjdLfE6mImPOMXBE0G58JRexfjHl+D++G43VX+BVzQm+w1+L3r95DV2DGUbDyD4txh2hcg2TtGhxu8c2OMRqFzff/JP/CSabDS1LIbo6bP6l5PMttEo1HcTgYEnyjQSZh0v5Lnl/OvPH3GPY+qrzQ8HpNWyC92xbItUP8lvzCUJ2kT31OzsM3U/P4nXTsEP1jQn5Jvo+/AFFa+yX/CAAA</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=797afb8a3b415b90c0cdb10f23e45acd"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot/>
+        <display_text/>
+        <flow display_value="Encerrar Oferta">19f93f4a3b415b90c0cdb10f23e45a5d</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>409e6f2e-c59f-4140-ab8e-b948f5cf6758</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 01:59:41</sys_created_on>
+        <sys_id>9f0d7bce3b415b90c0cdb10f23e45a3c</sys_id>
+        <sys_mod_count>2</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:00:38</sys_updated_on>
+        <ui_id>05845614-5e76-429b-b6e2-af09bed894b3</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=9f0d7bce3b415b90c0cdb10f23e45a3c"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=19f93f4a3b415b90c0cdb10f23e45a5d"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=19f93f4a3b415b90c0cdb10f23e45a5d^sys_idNOT IN0d7c378e3b415b90c0cdb10f23e45a43"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">497c378e3b415b90c0cdb10f23e45a42</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Encerrar Oferta">19f93f4a3b415b90c0cdb10f23e45a5d</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 01:57:04</sys_created_on>
+        <sys_id>0d7c378e3b415b90c0cdb10f23e45a43</sys_id>
+        <sys_mod_count>5</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:16</sys_updated_on>
+        <ui_id>409e6f2e-c59f-4140-ab8e-b948f5cf6758</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1UXWvbMBT9K0HPxthxE9a8jLBRGGwrrKUvWzHXkpyIyZInyUmzkP++e2U7DU3GPtjj3qRzv865OmjPbBfaLvh7u/RerQxbfH5MmDKE4XnPDDSSLRi3RqigrGEJ24DuCNvvfVfV2m5T2CgPrtxII6Sw7nD40mVZIYLDvIQJ5VsNu4c/LONrpYWTA6UWHDIJ0rHF/kUo7FpZaqikxu53wSmzwnIl8HYNs3qWZzNeTOfFNMumr67yal5U+VQUIK/mmDcWvjlReEE0DUHIj+2tE8RlmiVMPoWogC1q0F4mrAEjIFi3YwvSkjAnQdwavTtmrJUJ2I1R7pNX3yV1yjLKrCUK47KPHq/lsMQe5muruLxtI7eIBKj0UMOt7hrzsZdA65c1dDqM60ek89hPtkSaaAyc6ru13X4aB94oEwUOQW056OMNAq6h6oL09BpSywYblQ20LS6nbJ3dqFiMXJp0pfGS0oPjUPJYCpyIp7gjSG8QfxvhB3CKVHzANliML+hLz51qR21xODvErZTfOuLT6xuUlP0yMKEvW+KYjRxIH5JzL5cReDb0MvpxYiejI1+fu/dizr+wap1BnV/z/LJVobhk1cn7iJwbdlT2E9fmv3DtgPyWbWez/649dS3RrMArXsZfFNvF/+xvbftI9uxH+N5DQnLlkck9Ye/Gn5oCO3x1xU+hrXVfScMzdvgBa2onsPMFAAA=</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=19f93f4a3b415b90c0cdb10f23e45a5d^sys_idNOT IN0edc7b8e3b415b90c0cdb10f23e45ae4,2c3dffce3b415b90c0cdb10f23e45abc,306cf38e3b415b90c0cdb10f23e45ae5,42dc7b8e3b415b90c0cdb10f23e45ae5,603dffce3b415b90c0cdb10f23e45abc,706cf38e3b415b90c0cdb10f23e45ae4"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>19f93f4a3b415b90c0cdb10f23e45a5d</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{subflow.oferta.info_carro}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 01:58:46</sys_created_on>
+        <sys_id>0edc7b8e3b415b90c0cdb10f23e45ae4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 01:58:46</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>70a6f52e-a88c-4665-9f35-25bc034827a8</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>19f93f4a3b415b90c0cdb10f23e45a5d</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{subflow.oferta.info_carro}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:00:19</sys_created_on>
+        <sys_id>2c3dffce3b415b90c0cdb10f23e45abc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:00:19</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>67a28927-da90-431b-8e76-1c41f552dccd</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>19f93f4a3b415b90c0cdb10f23e45a5d</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{subflow.oferta.info_carro}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 01:56:46</sys_created_on>
+        <sys_id>306cf38e3b415b90c0cdb10f23e45ae5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 01:56:46</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>4d0f17a8-1b38-44e5-88ea-e4ac74083ca2</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>19f93f4a3b415b90c0cdb10f23e45a5d</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{subflow.motivo}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 01:58:46</sys_created_on>
+        <sys_id>42dc7b8e3b415b90c0cdb10f23e45ae5</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 01:58:46</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>d9c1060e-2df2-4f4c-9cc6-7f0247242221</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>19f93f4a3b415b90c0cdb10f23e45a5d</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{subflow.motivo}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:00:19</sys_created_on>
+        <sys_id>603dffce3b415b90c0cdb10f23e45abc</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:00:19</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>4ae8e33b-efb1-4843-b39b-a94f8a4da7b4</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>19f93f4a3b415b90c0cdb10f23e45a5d</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{subflow.motivo}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 01:56:46</sys_created_on>
+        <sys_id>706cf38e3b415b90c0cdb10f23e45ae4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 01:56:46</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>732e74ec-9277-4ff5-8383-67a04bbc962b</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=19f93f4a3b415b90c0cdb10f23e45a5d"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_19f93f4a3b415b90c0cdb10f23e45a5d"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>oferta</element>
+        <help/>
+        <hint/>
+        <label>Oferta</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_19f93f4a3b415b90c0cdb10f23e45a5d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 01:48:04</sys_created_on>
+        <sys_id>156a7b8a3b415b90c0cdb10f23e45a64</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 01:48:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>avisar_vendedor</element>
+        <help/>
+        <hint/>
+        <label>Avisar vendedor</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_19f93f4a3b415b90c0cdb10f23e45a5d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 01:48:04</sys_created_on>
+        <sys_id>196a7b8a3b415b90c0cdb10f23e45a5c</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 01:48:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>situacao</element>
+        <help/>
+        <hint/>
+        <label>Situação</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_19f93f4a3b415b90c0cdb10f23e45a5d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 01:48:04</sys_created_on>
+        <sys_id>996a7b8a3b415b90c0cdb10f23e45a40</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 01:48:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>motivo</element>
+        <help/>
+        <hint/>
+        <label>Motivo</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_19f93f4a3b415b90c0cdb10f23e45a5d</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 01:48:04</sys_created_on>
+        <sys_id>d56a7b8a3b415b90c0cdb10f23e45a46</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 01:48:04</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_19f93f4a3b415b90c0cdb10f23e45a5d"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_19f93f4a3b415b90c0cdb10f23e45a5d"/>
+    <sys_hub_flow_snapshot action="INSERT_OR_UPDATE">
+        <access>package_private</access>
+        <acls/>
+        <active>true</active>
+        <allow_high_security_roles>false</allow_high_security_roles>
+        <annotation/>
+        <attributes>browserActivatedIn=chrome,integrationActivatedIn=standalone,labelCacheCleanUpExecuted=true,viewActivatedIn=naturalLanguage</attributes>
+        <authored_on_release_version>29000</authored_on_release_version>
+        <callable_by_client_api>false</callable_by_client_api>
+        <category/>
+        <copied_from/>
+        <copied_from_name/>
+        <description>Encerra a oferta como Closed Incomplete, registra o motivo e avisa as partes</description>
+        <flow_priority>MEDIUM</flow_priority>
+        <internal_name>encerrar_oferta</internal_name>
+        <label_cache>[{"name":"subflow.oferta.info_carro","label":"Input➛Oferta➛Dados do carro","reference":"","reference_display":"Dados do carro","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"info_carro","usedInstances":{"05845614-5e76-429b-b6e2-af09bed894b3":[null]}},{"name":"subflow.avisar_vendedor","label":"Input➛Avisar vendedor","reference":"","reference_display":"","type":"boolean","base_type":"boolean","column_name":"","choices":[{"order":0.0}],"usedInstances":{"409e6f2e-c59f-4140-ab8e-b948f5cf6758":["condition"]},"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":"","uiUniqueId":"c1910533-a45e-4733-95eb-512167a60a6f"}},{"name":"subflow.motivo","label":"Input➛Motivo","reference":"","reference_display":"","type":"string","base_type":"string","column_name":"","usedInstances":{"6a4e39c2-8430-4769-beec-24591980f506":["work_notes","close_notes"],"05845614-5e76-429b-b6e2-af09bed894b3":[null]},"attributes":{"element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiType":"string","uiUniqueId":"0caee705-f88a-435e-b20d-97d464699393","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"subflow.oferta","label":"Input➛Oferta","reference":"x_1863045_detran_0_oferta","reference_display":"Oferta de Compra","type":"reference","base_type":"reference","column_name":"","usedInstances":{"c40130d1-fe36-441e-a8fb-50222aff45a7":["record"],"b43e092d-9315-4ed8-b009-4eb2570f5601":["record"],"6a4e39c2-8430-4769-beec-24591980f506":["record"],"05845614-5e76-429b-b6e2-af09bed894b3":["record"]},"attributes":{"uiType":"reference","uiTypeLabel":"Reference","element_mapping_provider":"com.glide.flow_design.action.data.FlowDesignVariableMapper","uiUniqueId":"0f2309c1-76bb-41da-ab9d-cae584ab068b","sourceUiUniqueId":"","sourceType":"","sourceId":""}},{"name":"subflow.oferta.number","label":"Input➛Oferta➛Number","reference":"","reference_display":"Number","type":"string","base_type":"string","parent_table_name":"x_1863045_detran_0_oferta","column_name":"number","choices":[{"order":0.0}],"usedInstances":{"b43e092d-9315-4ed8-b009-4eb2570f5601":["ah_subject"]}},{"name":"subflow.situacao","label":"Input➛Situação","type":"string","base_type":"string","choices":[{"order":0.0}],"usedInstances":{"6a4e39c2-8430-4769-beec-24591980f506":["situacao"]},"attributes":{"sourceId":"","sourceUiUniqueId":"","sourceType":"","uiUniqueId":"1784d8dc-0e12-4396-9181-c13371075977"}},{"name":"subflow.oferta.vendedor.email","label":"Input➛Oferta➛Vendedor➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","usedInstances":{"c40130d1-fe36-441e-a8fb-50222aff45a7":["ah_to"],"05845614-5e76-429b-b6e2-af09bed894b3":["ah_to"]}},{"name":"subflow.oferta.comprador.email","label":"Input➛Oferta➛Comprador➛Email","reference":"","reference_display":"Email","type":"email","base_type":"email","parent_table_name":"sys_user","column_name":"email","choices":[{"order":0.0}],"usedInstances":{"b43e092d-9315-4ed8-b009-4eb2570f5601":["ah_to"]}}]</label_cache>
+        <master>true</master>
+        <name>Encerrar Oferta</name>
+        <natlang/>
+        <outputs/>
+        <parent_flow display_value="Encerrar Oferta">19f93f4a3b415b90c0cdb10f23e45a5d</parent_flow>
+        <remote_trigger_id/>
+        <run_as>system</run_as>
+        <run_with_roles/>
+        <sc_callable>false</sc_callable>
+        <status>published</status>
+        <sys_class_name>sys_hub_flow_snapshot</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:05:17</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>a95e37823b815b90c0cdb10f23e45ab9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_overrides/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:17</sys_updated_on>
+        <type>subflow</type>
+        <version>2</version>
+    </sys_hub_flow_snapshot>
+    <sys_translated_text action="delete_multiple" query="documentkey=a95e37823b815b90c0cdb10f23e45ab9"/>
+    <sys_variable_value action="delete_multiple" query="document_key=a95e37823b815b90c0cdb10f23e45ab9"/>
+    <sys_hub_flow_stage action="delete_multiple" query="flow=a95e37823b815b90c0cdb10f23e45ab9"/>
+    <sys_flow_cat_variable_model action="delete_multiple" query="id=a95e37823b815b90c0cdb10f23e45ab9^sys_idNOT IN695e37823b815b90c0cdb10f23e45abb"/>
+    <sys_flow_cat_variable_model action="INSERT_OR_UPDATE">
+        <id>a95e37823b815b90c0cdb10f23e45ab9</id>
+        <name>Encerrar Oferta</name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:05:17</sys_created_on>
+        <sys_id>695e37823b815b90c0cdb10f23e45abb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:17</sys_updated_on>
+    </sys_flow_cat_variable_model>
+    <sys_flow_cat_variable action="delete_multiple" query="flow_catalog_model=695e37823b815b90c0cdb10f23e45abb"/>
+    <sys_hub_flow_input action="delete_multiple" query="model=a95e37823b815b90c0cdb10f23e45ab9^sys_idNOT IN215e37823b815b90c0cdb10f23e45aec,255e37823b815b90c0cdb10f23e45ae0,655e37823b815b90c0cdb10f23e45abd,a95e37823b815b90c0cdb10f23e45ad4"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=boolean,uiTypeLabel=True/False,uiUniqueId=c1910533-a45e-4733-95eb-512167a60a6f</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value>false</default_value>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>avisar_vendedor</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="">boolean</internal_type>
+        <label>Avisar vendedor</label>
+        <mandatory>false</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Encerrar Oferta">a95e37823b815b90c0cdb10f23e45ab9</model>
+        <model_id>a95e37823b815b90c0cdb10f23e45ab9</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_a95e37823b815b90c0cdb10f23e45ab9</name>
+        <next_element/>
+        <order>4</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:05:18</sys_created_on>
+        <sys_id>215e37823b815b90c0cdb10f23e45aec</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=215e37823b815b90c0cdb10f23e45aec"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=0caee705-f88a-435e-b20d-97d464699393</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>motivo</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Motivo</label>
+        <mandatory>true</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Encerrar Oferta">a95e37823b815b90c0cdb10f23e45ab9</model>
+        <model_id>a95e37823b815b90c0cdb10f23e45ab9</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_a95e37823b815b90c0cdb10f23e45ab9</name>
+        <next_element/>
+        <order>3</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:05:18</sys_created_on>
+        <sys_id>255e37823b815b90c0cdb10f23e45ae0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=255e37823b815b90c0cdb10f23e45ae0"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=reference,uiTypeLabel=Reference,uiUniqueId=0f2309c1-76bb-41da-ab9d-cae584ab068b</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table>x_1863045_detran_0_oferta</choice_table>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>oferta</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="Reference">reference</internal_type>
+        <label>Oferta</label>
+        <mandatory>true</mandatory>
+        <max_length>32</max_length>
+        <model display_value="Encerrar Oferta">a95e37823b815b90c0cdb10f23e45ab9</model>
+        <model_id>a95e37823b815b90c0cdb10f23e45ab9</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_a95e37823b815b90c0cdb10f23e45ab9</name>
+        <next_element/>
+        <order>1</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference display_value="" name="x_1863045_detran_0_oferta">x_1863045_detran_0_oferta</reference>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:05:17</sys_created_on>
+        <sys_id>655e37823b815b90c0cdb10f23e45abd</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=655e37823b815b90c0cdb10f23e45abd"/>
+    <sys_hub_flow_input action="INSERT_OR_UPDATE">
+        <active>true</active>
+        <array>false</array>
+        <array_denormalized>false</array_denormalized>
+        <attributes>element_mapping_provider=com.glide.flow_design.action.data.FlowDesignVariableMapper,uiType=string,uiTypeLabel=String,uiUniqueId=1784d8dc-0e12-4396-9181-c13371075977</attributes>
+        <audit>false</audit>
+        <calculation><![CDATA[(function calculatedFieldValue(current) {
+
+	// Add your code here
+	return '';  // return the calculated value
+
+})(current);]]></calculation>
+        <choice/>
+        <choice_field/>
+        <choice_table/>
+        <column_label/>
+        <comments/>
+        <create_roles/>
+        <default_value/>
+        <defaultsort/>
+        <delete_roles/>
+        <dependent/>
+        <dependent_on_field/>
+        <display>false</display>
+        <dynamic_creation>false</dynamic_creation>
+        <dynamic_creation_script/>
+        <dynamic_default_value/>
+        <dynamic_ref_qual/>
+        <element>situacao</element>
+        <element_reference>false</element_reference>
+        <foreign_database/>
+        <formula/>
+        <function_definition/>
+        <function_field>false</function_field>
+        <help/>
+        <hint/>
+        <internal_type display_value="String">string</internal_type>
+        <label>Situação</label>
+        <mandatory>true</mandatory>
+        <max_length>65000</max_length>
+        <model display_value="Encerrar Oferta">a95e37823b815b90c0cdb10f23e45ab9</model>
+        <model_id>a95e37823b815b90c0cdb10f23e45ab9</model_id>
+        <model_table>sys_hub_flow_snapshot</model_table>
+        <name>var__m_sys_hub_flow_input_a95e37823b815b90c0cdb10f23e45ab9</name>
+        <next_element/>
+        <order>2</order>
+        <primary>false</primary>
+        <read_only>false</read_only>
+        <read_only_option/>
+        <read_roles/>
+        <reference/>
+        <reference_cascade_rule/>
+        <reference_floats>false</reference_floats>
+        <reference_key/>
+        <reference_qual/>
+        <reference_qual_condition/>
+        <reference_type/>
+        <sizeclass/>
+        <spell_check>false</spell_check>
+        <staged>false</staged>
+        <sys_class_name>sys_hub_flow_input</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:05:18</sys_created_on>
+        <sys_id>a95e37823b815b90c0cdb10f23e45ad4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package/>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:18</sys_updated_on>
+        <table_reference>false</table_reference>
+        <text_index>false</text_index>
+        <unique>false</unique>
+        <use_dependent_field>false</use_dependent_field>
+        <use_dynamic_default>false</use_dynamic_default>
+        <use_reference_qualifier>simple</use_reference_qualifier>
+        <virtual>false</virtual>
+        <virtual_type>script</virtual_type>
+        <widget/>
+        <write_roles/>
+        <xml_view>false</xml_view>
+    </sys_hub_flow_input>
+    <sys_hub_action_input_action_instance action="delete_multiple" query="action_input=a95e37823b815b90c0cdb10f23e45ad4"/>
+    <sys_hub_flow_output action="delete_multiple" query="model=a95e37823b815b90c0cdb10f23e45ab9"/>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=a95e37823b815b90c0cdb10f23e45ab9"/>
+    <sys_hub_trigger_instance_v2 action="delete_multiple" query="flow=a95e37823b815b90c0cdb10f23e45ab9"/>
+    <sys_hub_action_instance_v2 action="delete_multiple" query="flow=a95e37823b815b90c0cdb10f23e45ab9^sys_idNOT IN755e77823b815b90c0cdb10f23e45a08,755e77823b815b90c0cdb10f23e45a0b,755e77823b815b90c0cdb10f23e45a0d"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Update Record">f9d01dd2c31332002841b63b12d3aea1</action_type>
+        <action_type_parent display_value="Update Record">baf174c8c3c232002841b63b12d3aee4</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>f9d01dd2c31332002841b63b12d3aea1</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Encerrar Oferta">a95e37823b815b90c0cdb10f23e45ab9</flow>
+        <generation_source/>
+        <order>1</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:05:18</sys_created_on>
+        <sys_id>755e77823b815b90c0cdb10f23e45a08</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:18</sys_updated_on>
+        <ui_id>6a4e39c2-8430-4769-beec-24591980f506</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1VYU/bMBD9K5U/V1XSlAr6baJCmsRAAsQXBtHFvhZrjp3ZDtBV/e87J05bCkNFQtqQ1m9+d2e/e3lPvVkyKdiEjVAk6VE65lmaZcMkGR6O0mKcFelQZICYsj7TUCJ1WuTGCjo/gKoDsFy6upgp8zgwM7QeVisqCukqBYvr2EMIv5dKWNRscnPbZxVYus6jZZPlTmlfPgoKVNR60RHaJegXVTgLw+sStc9lB57GyWms9L5OqUJDgU6a9Bk+edQCicgMlMM+K0EL8MYu2MTbmgCLIM61Wqw77qX27aIlPDn5i14eJaGPNEHNowjrYx4FauHZFDxc0s3c13atl5EcXauJwBnUyh9vY23DeeWl0e2Ih0J100bVpT5rFWHrC7a+R+2IBFZhz8C8XWt2eW8eLzqSJ1I3ksQVleGg1ifw3sqi9oHOkqHCRuMSqkrqeV5Z8yCbYaJSDuaKDoNgEnrTybkeAA+8B6QqDE4InzbwNVgZlvhG19Dwqs/cwh0rcG6zCmmY/6wDk3axuELeqNBIkDdOCMPcysp/oaceMBJf9aPjk+GbDsONoRqjuy3HO+lr4GC+10mSiY3/O3y1unMePLb10d2jsT9ybUiq3YnSELXQz5Wh7/Fmz8tU/TUe78vyHkp3WT6RqIR7RfqYZY8lCeAxbz/F8zhfxWLvOhbXif6wSKfjpPn9D/a/G+zi4C278aONu7bu3IT7KU8Px1kyOqCFvAWdJ3n7v/Yyf+cN3hPYOzZlZeHdydiDapeMq8YCr1PvwrGLnW7P9s7aQgzFwYdl4vAzpSGu8enj8KcQ3P4Gfq0ZitEJAAA=</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=755e77823b815b90c0cdb10f23e45a08"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Encerrar Oferta">a95e37823b815b90c0cdb10f23e45ab9</flow>
+        <generation_source/>
+        <order>2</order>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:05:18</sys_created_on>
+        <sys_id>755e77823b815b90c0cdb10f23e45a0b</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:18</sys_updated_on>
+        <ui_id>b43e092d-9315-4ed8-b009-4eb2570f5601</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=755e77823b815b90c0cdb10f23e45a0b"/>
+    <sys_hub_action_instance_v2 action="INSERT_OR_UPDATE">
+        <action_type display_value="Send Email">c1806bf4a70323008299b39f087901cb</action_type>
+        <action_type_parent display_value="Send Email">98c181d20b100300d97d8bf637673ab5</action_type_parent>
+        <attributes/>
+        <comment/>
+        <compiled_snapshot>c1806bf4a70323008299b39f087901cb</compiled_snapshot>
+        <display_text/>
+        <flow display_value="Encerrar Oferta">a95e37823b815b90c0cdb10f23e45ab9</flow>
+        <generation_source/>
+        <order>4</order>
+        <parent_ui_id>409e6f2e-c59f-4140-ab8e-b948f5cf6758</parent_ui_id>
+        <sys_class_name>sys_hub_action_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:05:18</sys_created_on>
+        <sys_id>755e77823b815b90c0cdb10f23e45a0d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:18</sys_updated_on>
+        <ui_id>05845614-5e76-429b-b6e2-af09bed894b3</ui_id>
+        <updation_source/>
+        <values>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</values>
+    </sys_hub_action_instance_v2>
+    <sys_hub_alias_mapping action="delete_multiple" query="source_id=755e77823b815b90c0cdb10f23e45a0d"/>
+    <sys_hub_sub_flow_instance_v2 action="delete_multiple" query="flow=a95e37823b815b90c0cdb10f23e45ab9"/>
+    <sys_hub_flow_logic_instance_v2 action="delete_multiple" query="flow=a95e37823b815b90c0cdb10f23e45ab9^sys_idNOT INbd5e77823b815b90c0cdb10f23e45a05"/>
+    <sys_hub_flow_logic_instance_v2 action="INSERT_OR_UPDATE">
+        <attributes/>
+        <block display_value="">497c378e3b415b90c0cdb10f23e45a42</block>
+        <comment/>
+        <connected_to/>
+        <decision_table/>
+        <display_text/>
+        <flow display_value="Encerrar Oferta">a95e37823b815b90c0cdb10f23e45ab9</flow>
+        <flow_variables_assigned/>
+        <generation_source/>
+        <logic_definition display_value="If">af4e1945c3e232002841b63b12d3ae3e</logic_definition>
+        <order>3</order>
+        <outputs_assigned/>
+        <parent_ui_id/>
+        <sys_class_name>sys_hub_flow_logic_instance_v2</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:05:18</sys_created_on>
+        <sys_id>bd5e77823b815b90c0cdb10f23e45a05</sys_id>
+        <sys_mod_count>1</sys_mod_count>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:18</sys_updated_on>
+        <ui_id>409e6f2e-c59f-4140-ab8e-b948f5cf6758</ui_id>
+        <updation_source/>
+        <values>H4sIAAAAAAAA/+1V0WrbMBT9laBnY+y4CWteRkgpDLYV1tKXrZhrSU7EZMmT5KSeyb/vSraT0AS2sD3uzTq69+qc4yO7I7pxdePsk15aK9aKLL6+REQoj+FzRxRUnCwI1YoJJ7QiEdmCbDzWdbYpSql3MWyFBZNvuWKcabPff2uSJGPOYF1EmLC1hPb5yja6EZIZPlCqwSATxw1ZdG+2BMOptzArZ2kyo9l0nk2TZPruJi3mWZFOWQb8Zo4DJRRcYunqRMsFea6tPWSdEWo9rD8OrY8jqA3zVKZJRPirCwLIogRpeUQqUAycNi1ZeCkRMRzYg5LtoWIjlMNpxNe+WvGT+0lJ4itLjroo73cPy3zwsIfLO3CAVBrqGjOU0o0WlNveEcZLaKRbnWJ9wUMdVIYWB4Ucu7VsKvW5N4McBoyvDJHGIglee6We+yCkfNzo3ZeR5b1QwZVhU2oK8rACh94VjfN8OsIlr3BQXkFdo6N5bfRWhGbkUsVriYvYhwQP9bmMgXriMRoL8T3idwF+BiO8ik84BpsxCza31Ih61BYOJ/uI2NauJFh71Ijm5j8az7BXPGjLe3t8Sxi0xIO3fJCxj85vRB6A47VYhlRP9GTM9fvzO3Cx5rrAlwmU6S1NLwceskuBn/Q5Po/9qOGa7Ke/yf6A/FH4Z7P/2f/r7HuaBVhB8/D9xnHhS/rvwv/iQ94fejCbCovcnjz2Yfxr+I0WEyXoKbTT5rtXdcT2vwCtfv/+fwYAAA==</values>
+        <workflow_reference/>
+    </sys_hub_flow_logic_instance_v2>
+    <sys_hub_pill_compound action="delete_multiple" query="attached_to=a95e37823b815b90c0cdb10f23e45ab9^sys_idNOT IN355e77823b815b90c0cdb10f23e45a0e,715e77823b815b90c0cdb10f23e45a0e,b95e77823b815b90c0cdb10f23e45a0e,bd5e77823b815b90c0cdb10f23e45a0d,f55e77823b815b90c0cdb10f23e45a0e,f95e77823b815b90c0cdb10f23e45a0d"/>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>a95e37823b815b90c0cdb10f23e45ab9</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{subflow.oferta.info_carro}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:05:18</sys_created_on>
+        <sys_id>355e77823b815b90c0cdb10f23e45a0e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:18</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>70a6f52e-a88c-4665-9f35-25bc034827a8</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>a95e37823b815b90c0cdb10f23e45ab9</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{subflow.oferta.info_carro}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:05:18</sys_created_on>
+        <sys_id>715e77823b815b90c0cdb10f23e45a0e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:18</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>4d0f17a8-1b38-44e5-88ea-e4ac74083ca2</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>a95e37823b815b90c0cdb10f23e45ab9</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{subflow.motivo}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:05:18</sys_created_on>
+        <sys_id>b95e77823b815b90c0cdb10f23e45a0e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:18</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>d9c1060e-2df2-4f4c-9cc6-7f0247242221</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>a95e37823b815b90c0cdb10f23e45ab9</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{subflow.motivo}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:05:18</sys_created_on>
+        <sys_id>bd5e77823b815b90c0cdb10f23e45a0d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:18</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>732e74ec-9277-4ff5-8383-67a04bbc962b</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>a95e37823b815b90c0cdb10f23e45ab9</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{subflow.oferta.info_carro}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:05:18</sys_created_on>
+        <sys_id>f55e77823b815b90c0cdb10f23e45a0e</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:18</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>67a28927-da90-431b-8e76-1c41f552dccd</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_pill_compound action="INSERT_OR_UPDATE">
+        <attached_to>a95e37823b815b90c0cdb10f23e45ab9</attached_to>
+        <extra_info/>
+        <order>0</order>
+        <prescription>{{subflow.motivo}}</prescription>
+        <source_ui_id/>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:05:18</sys_created_on>
+        <sys_id>f95e77823b815b90c0cdb10f23e45a0d</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:18</sys_updated_on>
+        <transform_compositions>[]</transform_compositions>
+        <transform_definition_id/>
+        <ui_id>4ae8e33b-efb1-4843-b39b-a94f8a4da7b4</ui_id>
+    </sys_hub_pill_compound>
+    <sys_hub_flow_variable action="delete_multiple" query="model=a95e37823b815b90c0cdb10f23e45ab9"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_variable_a95e37823b815b90c0cdb10f23e45ab9"/>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>motivo</element>
+        <help/>
+        <hint/>
+        <label>Motivo</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_a95e37823b815b90c0cdb10f23e45ab9</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:05:18</sys_created_on>
+        <sys_id>295e37823b815b90c0cdb10f23e45ae7</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>situacao</element>
+        <help/>
+        <hint/>
+        <label>Situação</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_a95e37823b815b90c0cdb10f23e45ab9</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:05:18</sys_created_on>
+        <sys_id>2d5e37823b815b90c0cdb10f23e45adb</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>oferta</element>
+        <help/>
+        <hint/>
+        <label>Oferta</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_a95e37823b815b90c0cdb10f23e45ab9</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:05:18</sys_created_on>
+        <sys_id>a15e37823b815b90c0cdb10f23e45ad0</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_documentation action="INSERT_OR_UPDATE">
+        <element>avisar_vendedor</element>
+        <help/>
+        <hint/>
+        <label>Avisar vendedor</label>
+        <language>en</language>
+        <name>var__m_sys_hub_flow_input_a95e37823b815b90c0cdb10f23e45ab9</name>
+        <plural/>
+        <sys_class_name>sys_documentation</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:05:18</sys_created_on>
+        <sys_id>f55e37823b815b90c0cdb10f23e45af9</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name/>
+        <sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:18</sys_updated_on>
+        <url/>
+        <url_target/>
+    </sys_documentation>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_input_a95e37823b815b90c0cdb10f23e45ab9"/>
+    <sys_choice action="delete_multiple" query="name=var__m_sys_hub_flow_output_a95e37823b815b90c0cdb10f23e45ab9"/>
+    <sys_hub_flow action="UPDATE">
+        <sys_id>19f93f4a3b415b90c0cdb10f23e45a5d</sys_id>
+        <latest_snapshot>a95e37823b815b90c0cdb10f23e45ab9</latest_snapshot>
+        <compiler_build/>
+        <version_record/>
+    </sys_hub_flow>
+    <sys_flow_trigger_plan action="delete_multiple" query="plan_id=19f93f4a3b415b90c0cdb10f23e45a5d"/>
+    <sys_flow_subflow_plan action="delete_multiple" query="plan_id=19f93f4a3b415b90c0cdb10f23e45a5d^sys_idNOT IN355e77823b815b90c0cdb10f23e45a67"/>
+    <sys_flow_subflow_plan action="INSERT_OR_UPDATE">
+        <plan>com.snc.process_flow.engine.ProcessPlan@6853c008</plan>
+        <plan_id display_value="Encerrar Oferta">19f93f4a3b415b90c0cdb10f23e45a5d</plan_id>
+        <snapshot>a95e37823b815b90c0cdb10f23e45ab9</snapshot>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 02:05:19</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>355e77823b815b90c0cdb10f23e45a67</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_overrides/>
+        <sys_scope/>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 02:05:19</sys_updated_on>
+    </sys_flow_subflow_plan>
+</record_update>
