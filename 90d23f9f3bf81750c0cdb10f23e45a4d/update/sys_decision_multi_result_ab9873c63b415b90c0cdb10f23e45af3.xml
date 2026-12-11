@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="UTF-8"?><record_update sys_domain="global" table="sys_decision_multi_result">
+    <sys_decision_multi_result action="INSERT_OR_UPDATE">
+        <decision_table display_value="Gerente do Estado por UF">d03737063b415b90c0cdb10f23e45ab1</decision_table>
+        <label>Gerente do estado: George Washington</label>
+        <result_elements/>
+        <sys_class_name>sys_decision_multi_result</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 01:40:18</sys_created_on>
+        <sys_domain>global</sys_domain>
+        <sys_domain_path>/</sys_domain_path>
+        <sys_id>ab9873c63b415b90c0cdb10f23e45af3</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_name>Gerente do estado: George Washington</sys_name>
+        <sys_overrides/>
+        <sys_package display_value="Detran SP - Compra de Veículos - ChainTech" source="x_1863045_detran_0">90d23f9f3bf81750c0cdb10f23e45a4d</sys_package>
+        <sys_policy/>
+        <sys_scope display_value="Detran SP - Compra de Veículos - ChainTech">90d23f9f3bf81750c0cdb10f23e45a4d</sys_scope>
+        <sys_update_name>sys_decision_multi_result_ab9873c63b415b90c0cdb10f23e45af3</sys_update_name>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 01:40:18</sys_updated_on>
+    </sys_decision_multi_result>
+    <sys_variable_value action="delete_multiple" query="document_key=ab9873c63b415b90c0cdb10f23e45af3"/>
+    <sys_variable_value action="INSERT_OR_UPDATE">
+        <document>sys_decision_multi_result</document>
+        <document_key>ab9873c63b415b90c0cdb10f23e45af3</document_key>
+        <order>100</order>
+        <sys_class_name>sys_variable_value</sys_class_name>
+        <sys_created_by>admin</sys_created_by>
+        <sys_created_on>2026-12-11 01:40:18</sys_created_on>
+        <sys_id>639873c63b415b90c0cdb10f23e45af4</sys_id>
+        <sys_mod_count>0</sys_mod_count>
+        <sys_updated_by>admin</sys_updated_by>
+        <sys_updated_on>2026-12-11 01:40:18</sys_updated_on>
+        <value>67484bb0eb32010045e1a5115206fee6</value>
+        <variable display_value="Gerente do estado">479873c63b415b90c0cdb10f23e45a6b</variable>
+    </sys_variable_value>
+</record_update>
